@@ -175,6 +175,16 @@
   .tag-edit{ display:inline-block; font-size:10px; font-weight:700; letter-spacing:0.06em; color:#5B21B6; background:#EDE9FE; padding:2px 6px; border-radius:4px; margin-left:8px; vertical-align:1px; }
   .fact.edited{ background:#F5F3FF !important; box-shadow:inset 0 -2px 0 #8B5CF6; }
   .edited-price{ text-decoration:underline; text-decoration-color:#8B5CF6; text-decoration-thickness:2px; text-underline-offset:4px; }
+  .side-btns{ display:flex; gap:6px; align-items:center; }
+  .cmt-btn{ font-size:14px; line-height:1; background:#F5F3FF; border:1px solid #DDD6FE; border-radius:6px; padding:4px 8px; cursor:pointer; }
+  .cmt-btn:hover, .cmt-btn.on{ background:#EDE9FE; border-color:#8B5CF6; }
+  .cmt-box{ grid-column:1 / -1; background:#F5F3FF; border:1px solid #DDD6FE; border-radius:8px; padding:12px 14px; }
+  .cmt-head{ display:flex; justify-content:space-between; gap:10px; font-size:11.5px; font-weight:700; color:#5B21B6; margin-bottom:6px; }
+  .cmt-edit{ font-family:inherit; font-size:11.5px; font-weight:600; color:#5B21B6; background:none; border:none; padding:0; cursor:pointer; text-decoration:underline; }
+  .cmt-text{ font-size:13.5px; color:var(--text); white-space:pre-wrap; line-height:1.55; }
+  textarea{ font-family:inherit; font-size:13px; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px 12px; width:100%; box-sizing:border-box; resize:vertical; }
+  textarea:focus{ outline:2px solid rgba(37,99,235,0.35); border-color:var(--teal); }
+  .m-count{ display:block; text-align:right; font-size:11px; color:var(--text-faint); margin-top:3px; }
   .mynote{ font-size:12px; color:#5B21B6; background:#F5F3FF; border-radius:6px; padding:4px 8px; margin-top:6px; display:inline-block; }
   .edit-btn{ font-family:inherit; font-size:12px; font-weight:600; color:var(--text-dim); background:none; border:1px solid var(--line); border-radius:6px; padding:4px 10px; cursor:pointer; }
   .edit-btn:hover{ color:var(--teal); border-color:var(--teal); }
@@ -345,7 +355,7 @@
         <label class="m-field"><span class="rt-lab">Negociável</span><select id="edNeg"><option>Sim</option><option>Não</option><option>Não indicado</option></select></label>
       </div>
       <label class="m-field"><span class="rt-lab">Aceita retoma</span><select id="edRetoma"><option>Sim</option><option>Não</option><option>Não indicado</option></select></label>
-      <label class="m-field"><span class="rt-lab">As minhas notas</span><input type="text" id="edNote" maxlength="200" placeholder="Ex.: falei com o vendedor a 9/12, aceita 400 €"></label>
+      <label class="m-field"><span class="rt-lab">Comentário</span><textarea id="edNote" maxlength="1000" rows="4" placeholder="Ex.: Falei com o vendedor a 9/12. Não tem fatura nem garantia, aceita 650 €."></textarea><span class="m-count" id="edNoteN"></span></label>
       <div id="edError" class="rt-error" hidden></div>
       <div class="m-actions"><button type="button" class="rt-clear" id="edReset">Repor original</button><span style="flex:1"></span><button type="button" class="rt-clear" id="edCancel">Cancelar</button><button type="button" class="rt-sim" id="edSave">Guardar</button></div>
     </div>
@@ -458,7 +468,7 @@
 
     <h3>Favoritos e edições</h3>
     <details><summary>Como funcionam os favoritos?</summary><p>Carrega na estrela ☆ de qualquer anúncio (em Anúncios, nas páginas de comparação ou na Análise) para o guardar no separador <b>Favoritos</b>. Carrega outra vez para o tirar.</p></details>
-    <details><summary>Posso corrigir a informação de um anúncio?</summary><p>Sim. Em "✎ Editar" podes mudar o preço, o estado, a fatura, a garantia, os danos, se é negociável e se aceita retoma, e juntar uma nota tua (por exemplo, o que o vendedor te disse). O anúncio fica com a etiqueta <b>EDITADO</b>, os campos alterados ficam assinalados, e a comparação com a média, a pontuação da Análise e os filtros passam a usar os teus dados. "Repor original" volta aos dados recolhidos do OLX.</p></details>
+    <details><summary>Posso corrigir a informação de um anúncio?</summary><p>Sim. Em "✎ Editar" podes mudar o preço, o estado, a fatura, a garantia, os danos, se é negociável e se aceita retoma, e escrever um comentário (por exemplo, o que o vendedor te disse). Os anúncios com comentário têm um botão 💬 ao lado de "Editar", que abre o comentário por baixo do card. O anúncio fica com a etiqueta <b>EDITADO</b>, os campos alterados ficam assinalados, e a comparação com a média, a pontuação da Análise e os filtros passam a usar os teus dados. "Repor original" volta aos dados recolhidos do OLX.</p></details>
     <details><summary>Os favoritos e as edições são partilhados?</summary><p>Não. Ficam guardados só no browser onde os fizeste: não aparecem noutro computador ou telemóvel, nem a outras pessoas que abram o site. Se limpares os dados do browser, perdem-se.</p></details>
 
     <h3>Filtros</h3>
@@ -519,7 +529,7 @@ const ALL_ADS = (() => { const m = new Map(); for (const i of DATA.items) m.set(
 const store = { get(k, d){ try { return JSON.parse(localStorage.getItem(k)) || d; } catch(e) { return d; } }, set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} } };
 const FAVS = store.get('techugo-favs', {});
 const EDITS = store.get('techugo-edits', {});
-const EDIT_FIELDS = ['price','estado','negociavel','retoma','fatura','garantia','danos','myNote'];
+const EDIT_FIELDS = ['price','estado','negociavel','retoma','fatura','garantia','danos','myNote','myNoteAt'];
 const sameUrl = (url) => [...DATA.items, ...Object.values(DATA.groups || {}).flatMap(g => g.members)].filter(i => i.url === url);
 const ORIG = {};
 for (const i of [...DATA.items, ...Object.values(DATA.groups || {}).flatMap(g => g.members)]) if (!ORIG[i.url]) ORIG[i.url] = Object.fromEntries(EDIT_FIELDS.map(f => [f, i[f]]));
@@ -528,7 +538,7 @@ function applyEdit(url){
   if (!o) return;
   for (const i of sameUrl(url)){
     for (const f of EDIT_FIELDS) i[f] = f in e ? e[f] : o[f];
-    i.edited = Object.keys(e).filter(f => f !== 'myNote' && e[f] !== o[f]);
+    i.edited = Object.keys(e).filter(f => f !== 'myNote' && f !== 'myNoteAt' && e[f] !== o[f]);
     if (i.cmp && i.price != null) i.cmp.pct = Math.round((i.price - i.cmp.avg) / i.cmp.avg * 100);
   }
 }
@@ -624,7 +634,6 @@ function cardHtml(i, o = {}){
         ${o.top || ''}<div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
         <div class="device"><button type="button" class="star${FAVS[i.url] ? ' on' : ''}" data-fav="${esc(i.url)}" aria-label="${FAVS[i.url] ? 'Tirar dos favoritos' : 'Adicionar aos favoritos'}" title="${FAVS[i.url] ? 'Tirar dos favoritos' : 'Adicionar aos favoritos'}">${FAVS[i.url] ? '★' : '☆'}</button>${esc(i.device)}${o.current ? '<span class="tag-current">ESTE ANÚNCIO</span>' : ''}${isMine(i) ? '<span class="tag-mine">HUGO</span>' : ''}${i.edited && i.edited.length ? '<span class="tag-edit">EDITADO</span>' : ''}</div>
         ${i.seller ? `<div class="seller">👤 Anunciante: <b>${esc(i.seller)}</b></div>` : ''}
-        ${i.myNote ? `<div class="mynote">📝 ${esc(i.myNote)}</div>` : ''}
         ${i.note ? `<div class="note" style="margin-top:5px">${esc(i.note)}</div>` : ''}
         ${[i.location, i.date].filter(Boolean).length ? `<div class="meta">📍 ${[i.location, i.date].filter(Boolean).map(esc).join(' · ')}</div>` : ''}
         ${i.cmp ? (o.grp ? `<div class="avg">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b></div>` : `<div class="avg"><a class="avg-link" href="#media=${encodeURIComponent(i.cmp.g)}&de=${encodeURIComponent(i.url)}">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b> · ver os ${i.cmp.n} anúncios →</a></div>`) : (i.price != null ? `<div class="avg">Poucos anúncios parecidos para calcular a média.</div>` : '')}
@@ -641,10 +650,12 @@ function cardHtml(i, o = {}){
         ${i.price != null ? `<div class="price${ed(i,'price') ? ' edited-price' : ''}">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
         ${o.side || ''}${vsHtml(i)}
         <a href="${esc(i.url)}" target="_blank" rel="noopener">Ver no OLX →</a>
-        <button type="button" class="edit-btn" data-edit="${esc(i.url)}">✎ Editar</button>
+        <div class="side-btns"><button type="button" class="edit-btn" data-edit="${esc(i.url)}">✎ Editar</button>${i.myNote ? `<button type="button" class="cmt-btn${OPEN_CMT.has(i.url) ? ' on' : ''}" data-cmt="${esc(i.url)}" aria-expanded="${OPEN_CMT.has(i.url)}" aria-label="Ver comentário" title="Ver comentário">💬</button>` : ''}</div>
       </div>
+      ${i.myNote && OPEN_CMT.has(i.url) ? `<div class="cmt-box"><div class="cmt-head"><span>💬 O teu comentário${i.myNoteAt ? ' · ' + new Date(i.myNoteAt).toLocaleString('pt-PT', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'}) : ''}</span><button type="button" class="cmt-edit" data-edit="${esc(i.url)}">Editar comentário</button></div><div class="cmt-text">${esc(i.myNote)}</div></div>` : ''}
     </div>`;
 }
+const OPEN_CMT = new Set();
 const ed = (i, f) => i.edited && i.edited.includes(f) ? ' edited' : '';
 function vsHtml(i){
   if (!i.cmp) return '';
@@ -1014,6 +1025,8 @@ function refreshAll(){
 document.addEventListener('click', e => {
   const st = e.target.closest('[data-fav]');
   if (st){ const u = st.dataset.fav; if (FAVS[u]) delete FAVS[u]; else FAVS[u] = Date.now(); store.set('techugo-favs', FAVS); refreshAll(); return; }
+  const cb = e.target.closest('[data-cmt]');
+  if (cb){ const u = cb.dataset.cmt; OPEN_CMT.has(u) ? OPEN_CMT.delete(u) : OPEN_CMT.add(u); refreshAll(); return; }
   const eb = e.target.closest('[data-edit]');
   if (eb){ openEdit(eb.dataset.edit); return; }
   if (e.target.id === 'favClearBtn' && confirm('Tirar todos os anúncios dos favoritos?')){ for (const k of Object.keys(FAVS)) delete FAVS[k]; store.set('techugo-favs', FAVS); refreshAll(); }
@@ -1030,11 +1043,13 @@ function openEdit(url){
   edEl('edEstado').value = ['Novo','Usado','Recondicionado','Para peças'].includes(i.estado) ? i.estado : 'Não indicado';
   edEl('edFatura').value = triVal(i.fatura); edEl('edGarantia').value = triVal(i.garantia); edEl('edDanos').value = triVal(i.danos);
   edEl('edNeg').value = triVal(i.negociavel); edEl('edRetoma').value = triVal(i.retoma);
-  edEl('edNote').value = i.myNote || '';
+  edEl('edNote').value = i.myNote || ''; edCount();
   edEl('edReset').hidden = !EDITS[url];
   edEl('edError').hidden = true;
   edEl('edModal').hidden = false; edEl('edPrice').focus();
 }
+function edCount(){ const n = edEl('edNote').value.length; edEl('edNoteN').textContent = n ? `${n}/1000` : ''; }
+edEl('edNote').addEventListener('input', edCount);
 function closeEdit(){ edEl('edModal').hidden = true; editingUrl = null; }
 edEl('edCancel').addEventListener('click', closeEdit);
 edEl('edModal').addEventListener('click', e => { if (e.target.id === 'edModal') closeEdit(); });
@@ -1048,7 +1063,11 @@ edEl('edSave').addEventListener('click', () => {
   const norm = (f, x) => (['fatura','garantia','danos','negociavel','retoma'].includes(f) ? triVal(x) : x);
   const e = {};
   for (const [f, val] of Object.entries(v)) if (f === 'myNote' ? val : val !== norm(f, o[f])) e[f] = val;
+  const prev = EDITS[editingUrl] || {};
+  if (e.myNote) e.myNoteAt = e.myNote === prev.myNote && prev.myNoteAt ? prev.myNoteAt : Date.now();
   if (Object.keys(e).length) EDITS[editingUrl] = e; else delete EDITS[editingUrl];
+  if (e.myNote && e.myNote !== prev.myNote) OPEN_CMT.add(editingUrl);
+  if (!e.myNote) OPEN_CMT.delete(editingUrl);
   store.set('techugo-edits', EDITS); applyEdit(editingUrl); closeEdit(); refreshAll();
 });
 edEl('edReset').addEventListener('click', () => { delete EDITS[editingUrl]; store.set('techugo-edits', EDITS); applyEdit(editingUrl); closeEdit(); refreshAll(); });
