@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>OLX Tracker — Odivelas +20 km</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --void:#0A0E16; --panel:#111827; --panel-2:#151E30; --line:#232F45;
+    --gold:#C9AA71; --gold-dim:#8A7550; --teal:#0AC8B9;
+    --win:#5CC9A0; --loss:#C7565B; --warn:#D9A441;
+    --text:#E9E7E1; --text-dim:#8791A3; --text-faint:#565F72;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:
+      radial-gradient(1200px 600px at 15% -10%, rgba(10,200,185,0.06), transparent),
+      radial-gradient(1000px 500px at 100% 0%, rgba(201,170,113,0.05), transparent),
+      var(--void);
+    color:var(--text); font-family:'IBM Plex Sans', sans-serif; min-height:100vh;
+  }
+  .wrap{ max-width:1180px; margin:0 auto; padding:0 clamp(16px,4vw,40px); }
+
+  .topbar{ display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:36px 0 22px; border-bottom:1px solid var(--line); }
+  .wordmark{ font-family:'Bebas Neue', sans-serif; font-size:40px; letter-spacing:0.02em; line-height:1; }
+  .wordmark span{ color:var(--teal); }
+  .topbar-meta{ text-align:right; color:var(--text-dim); font-size:13px; line-height:1.6; }
+  .topbar-meta b{ color:var(--gold); font-weight:600; }
+
+  .controls{ display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:18px 0; border-bottom:1px solid var(--line); }
+  .seg{ display:flex; border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+  .seg button, .toggle, select, input[type=search]{
+    font-family:inherit; font-size:12.5px; color:var(--text-dim); background:var(--panel);
+    border:none; padding:8px 12px; cursor:pointer;
+  }
+  .seg button + button{ border-left:1px solid var(--line); }
+  .seg button.on{ background:var(--teal); color:var(--void); font-weight:600; }
+  .toggle{ border:1px solid var(--line); border-radius:6px; }
+  .toggle.on{ background:rgba(10,200,185,0.14); color:var(--teal); border-color:var(--teal); }
+  select{ border:1px solid var(--line); border-radius:6px; }
+  input[type=search]{ border:1px solid var(--line); border-radius:6px; cursor:text; flex:1; min-width:180px; color:var(--text); }
+  input[type=search]:focus, select:focus{ outline:1px solid var(--teal); }
+  .count{ font-size:12.5px; color:var(--text-dim); margin-left:auto; }
+  .count b{ color:var(--teal); font-family:'Bebas Neue', sans-serif; font-size:17px; font-weight:400; margin-right:3px; }
+
+  .list{ display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:14px; padding:22px 0 60px; }
+
+  .card{
+    display:flex; flex-direction:column; gap:12px;
+    background:linear-gradient(180deg, var(--panel-2), var(--panel));
+    border:1px solid var(--line); border-radius:10px; padding:18px;
+    clip-path:polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+  }
+  .card-top{ display:flex; justify-content:space-between; gap:10px; align-items:flex-start; }
+  .type{ font-size:10.5px; letter-spacing:0.08em; font-weight:700; color:var(--text-faint); margin-bottom:5px; }
+  .device{ font-size:15px; font-weight:600; line-height:1.35; }
+  .price{ font-family:'Bebas Neue', sans-serif; font-size:28px; color:var(--gold); line-height:1; white-space:nowrap; }
+  .price.trade{ color:var(--teal); font-size:22px; }
+
+  .facts{ display:grid; grid-template-columns:repeat(3, 1fr); border:1px solid var(--line); border-radius:7px; overflow:hidden; }
+  .fact{ padding:9px 10px; background:rgba(0,0,0,0.18); }
+  .fact + .fact{ border-left:1px solid var(--line); }
+  .fact-label{ font-size:9.5px; letter-spacing:0.07em; color:var(--text-faint); margin-bottom:4px; }
+  .fact-value{ font-size:12.5px; font-weight:600; }
+  .yes{ color:var(--win); } .no{ color:var(--loss); } .unk{ color:var(--text-faint); font-weight:500; }
+  .st-novo{ color:var(--teal); } .st-usado{ color:var(--text); } .st-recon{ color:var(--gold); } .st-pecas{ color:var(--loss); }
+
+  .card-foot{ display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:11.5px; color:var(--text-faint); margin-top:auto; }
+  .card-foot a{ color:var(--teal); text-decoration:none; font-weight:600; white-space:nowrap; }
+  .card-foot a:hover{ text-decoration:underline; }
+  .note{ font-size:11px; color:var(--text-dim); font-style:italic; }
+
+  .empty{ grid-column:1/-1; text-align:center; color:var(--text-faint); padding:50px 0; }
+  @media (max-width:600px){ .topbar-meta{ text-align:left; } }
+  footer{ border-top:1px solid var(--line); padding:20px 0 40px; font-size:11.5px; color:var(--text-faint); line-height:1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="wordmark">OLX<span>TRACKER</span></div>
+    <div class="topbar-meta">Odivelas <b>+20 km</b> · Telemóveis e portáteis<br>Recolhido a <b id="updated"></b></div>
+  </div>
+
+  <div class="controls">
+    <div class="seg" id="typeSeg">
+      <button data-v="all" class="on">Tudo</button>
+      <button data-v="telemovel">Telemóveis</button>
+      <button data-v="portatil">Portáteis</button>
+    </div>
+    <button class="toggle" id="fRetoma">Aceita retoma</button>
+    <button class="toggle" id="fNeg">Negociável</button>
+    <select id="fEstado">
+      <option value="">Qualquer estado</option>
+      <option>Novo</option><option>Usado</option><option>Recondicionado</option><option>Para peças</option><option>Não indicado</option>
+    </select>
+    <select id="sort">
+      <option value="recent">Mais recentes</option>
+      <option value="asc">Preço ↑</option>
+      <option value="desc">Preço ↓</option>
+    </select>
+    <input type="search" id="q" placeholder="Procurar (ex.: iPhone 13, ThinkPad)">
+    <div class="count"><b id="count">0</b>anúncios</div>
+  </div>
+
+  <div class="list" id="list"></div>
+
+  <footer>
+    Dados recolhidos das páginas públicas do OLX.pt (pesquisa “Odivelas, +20 km”). O estado, a retoma e a negociação vêm dos campos do anúncio
+    ou do texto que o vendedor escreveu; “Não indicado” quer dizer que o anúncio não fala nisso. Confirma sempre com o vendedor.
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+const DATA = window.OLX_DATA || {items:[], updated:''};
+document.getElementById('updated').textContent = DATA.updated;
+
+const state = { type:'all', retoma:false, neg:false, estado:'', sort:'recent', q:'' };
+const eur = (n) => n.toLocaleString('pt-PT') + ' €';
+const esc = (s) => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function yn(v){
+  if (v === 'Sim') return '<span class="yes">Sim</span>';
+  if (v === 'Não') return '<span class="no">Não</span>';
+  return '<span class="unk">Não indicado</span>';
+}
+function estadoClass(e){
+  return {Novo:'st-novo', Usado:'st-usado', Recondicionado:'st-recon', 'Para peças':'st-pecas'}[e] || 'unk';
+}
+
+function render(){
+  const q = state.q.trim().toLowerCase();
+  let items = DATA.items.filter(i =>
+    (state.type === 'all' || i.type === state.type) &&
+    (!state.retoma || i.retoma === 'Sim') &&
+    (!state.neg || i.negociavel === 'Sim') &&
+    (!state.estado || i.estado === state.estado) &&
+    (!q || i.device.toLowerCase().includes(q))
+  );
+  if (state.sort === 'asc') items = items.slice().sort((a,b) => (a.price ?? 1e9) - (b.price ?? 1e9));
+  if (state.sort === 'desc') items = items.slice().sort((a,b) => (b.price ?? -1) - (a.price ?? -1));
+
+  document.getElementById('count').textContent = items.length;
+  document.getElementById('list').innerHTML = items.length ? items.map(i => `
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
+          <div class="device">${esc(i.device)}</div>
+        </div>
+        ${i.price != null ? `<div class="price">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="fact-label">ESTADO</div><div class="fact-value ${estadoClass(i.estado)}">${esc(i.estado)}</div></div>
+        <div class="fact"><div class="fact-label">NEGOCIÁVEL</div><div class="fact-value">${yn(i.negociavel)}</div></div>
+        <div class="fact"><div class="fact-label">RETOMA</div><div class="fact-value">${yn(i.retoma)}</div></div>
+      </div>
+      ${i.note ? `<div class="note">${esc(i.note)}</div>` : ''}
+      <div class="card-foot">
+        <span>📍 ${esc(i.location)} · ${esc(i.date)}</span>
+        <a href="${esc(i.url)}" target="_blank" rel="noopener">Ver no OLX →</a>
+      </div>
+    </div>`).join('') : '<div class="empty">Nenhum anúncio com estes filtros.</div>';
+}
+
+document.getElementById('typeSeg').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  state.type = b.dataset.v;
+  document.querySelectorAll('#typeSeg button').forEach(x => x.classList.toggle('on', x === b));
+  render();
+});
+document.getElementById('fRetoma').addEventListener('click', e => { state.retoma = !state.retoma; e.target.classList.toggle('on', state.retoma); render(); });
+document.getElementById('fNeg').addEventListener('click', e => { state.neg = !state.neg; e.target.classList.toggle('on', state.neg); render(); });
+document.getElementById('fEstado').addEventListener('change', e => { state.estado = e.target.value; render(); });
+document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
+document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; render(); });
+render();
+</script>
+</body>
+</html>
