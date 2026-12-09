@@ -56,7 +56,7 @@
   .dd-foot button, .clear{ font-family:inherit; font-size:12px; font-weight:600; color:var(--teal); background:none; border:none; cursor:pointer; padding:4px 6px; }
   .clear{ height:38px; padding:0 4px; }
   .clear:hover{ text-decoration:underline; }
-  @media (max-width:600px){ .filters{ grid-template-columns:1fr 1fr; } }
+  @media (max-width:600px){ .filters{ grid-template-columns:1fr 1fr; } .tabs a{ padding:14px 12px 12px; } }
   .count b{ color:var(--teal); font-family:'Sora', sans-serif; font-size:15px; font-weight:700; margin-right:4px; }
 
   .list{ display:flex; flex-direction:column; gap:10px; padding:22px 0 18px; }
@@ -113,8 +113,65 @@
   .d-sub{ margin:34px 0 4px; font-size:16px; font-family:'Sora', sans-serif; }
   .d-subp{ margin:0 0 4px; font-size:13px; color:var(--text-dim); }
   @media (max-width:1020px){ .card.drop{ grid-template-columns:1fr auto; } .card.drop .spark-wrap{ grid-column:1 / -1; grid-row:2; } .card.drop.gone .avg{ grid-column:1 / -1; grid-row:2; } }
-  .tabs{ display:flex; gap:4px; border-bottom:1px solid var(--line); margin-top:4px; }
-  .tabs a{ padding:14px 18px 12px; font-size:14px; font-weight:600; color:var(--text-dim); text-decoration:none; border-bottom:3px solid transparent; margin-bottom:-1px; }
+  .rt-grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:16px; }
+  @media (max-width:860px){ .rt-grid{ grid-template-columns:1fr; } }
+  .rt-col{ background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:10px; }
+  .rt-h{ margin:0 0 2px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-faint); }
+  .rt-lab{ display:block; font-size:10.5px; font-weight:700; letter-spacing:0.07em; text-transform:uppercase; color:var(--text-faint); margin-bottom:5px; }
+  .rt-dev{ display:flex; justify-content:space-between; gap:10px; align-items:flex-start; border:1px solid var(--line); border-radius:10px; padding:12px 14px; background:#FBFCFE; }
+  .rt-dev .device{ font-size:14px; }
+  .rt-chips{ display:flex; flex-wrap:wrap; gap:5px; margin-top:6px; }
+  .rt-chips span{ font-size:11px; color:var(--text-dim); background:#EEF2F7; padding:2px 7px; border-radius:4px; }
+  .rt-btns{ display:flex; gap:4px; flex-shrink:0; }
+  .rt-btns button{ font-family:inherit; font-size:12px; font-weight:600; color:var(--teal); background:none; border:1px solid var(--line); border-radius:6px; padding:5px 9px; cursor:pointer; }
+  .rt-btns button.del{ color:var(--loss); }
+  .rt-add{ font-family:inherit; font-size:13px; font-weight:600; color:var(--teal); background:none; border:1.5px dashed #BFD0EE; border-radius:10px; padding:12px; cursor:pointer; }
+  .rt-add:hover{ border-color:var(--teal); background:rgba(37,99,235,0.04); }
+  .rt-cash{ border-top:1px solid var(--line); padding-top:12px; margin-top:4px; }
+  .rt-cash-row{ display:flex; gap:8px; }
+  .rt-eur{ position:relative; flex:1; }
+  .rt-eur input{ width:100%; padding-right:28px; }
+  .rt-eur span{ position:absolute; right:12px; top:50%; transform:translateY(-50%); color:var(--text-faint); font-size:13px; }
+  input[type=number], input[type=text]{ font-family:inherit; font-size:13px; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:8px; height:38px; padding:0 12px; box-sizing:border-box; }
+  input[type=number]:focus, input[type=text]:focus{ outline:2px solid rgba(37,99,235,0.35); border-color:var(--teal); }
+  .rt-actions{ display:flex; justify-content:flex-end; gap:10px; margin:16px 0; }
+  .rt-sim{ font-family:inherit; font-size:14px; font-weight:700; color:#FFFFFF; background:var(--teal); border:none; border-radius:8px; padding:0 22px; height:42px; cursor:pointer; }
+  .rt-sim:hover{ background:#1D4ED8; }
+  .rt-clear{ font-family:inherit; font-size:13px; font-weight:600; color:var(--text-dim); background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:0 16px; height:42px; cursor:pointer; }
+  .rt-error{ font-size:13px; color:var(--loss); margin:4px 0 8px; }
+  .verdict{ border-radius:12px; padding:20px; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; align-items:center; border:1px solid; }
+  .verdict.good{ background:rgba(4,120,87,0.07); border-color:rgba(4,120,87,0.3); }
+  .verdict.even{ background:#F1F5F9; border-color:#CBD5E1; }
+  .verdict.bad{ background:rgba(185,28,28,0.06); border-color:rgba(185,28,28,0.28); }
+  .verdict h3{ margin:0 0 4px; font-family:'Sora', sans-serif; font-size:20px; }
+  .verdict.good h3{ color:var(--win); } .verdict.bad h3{ color:var(--loss); }
+  .verdict p{ margin:0; font-size:13.5px; color:var(--text-dim); max-width:560px; line-height:1.5; }
+  .verdict .big{ font-family:'Sora', sans-serif; font-weight:700; font-size:30px; text-align:right; }
+  .verdict.good .big{ color:var(--win); } .verdict.bad .big{ color:var(--loss); }
+  .verdict .big small{ display:block; font-family:'Manrope', sans-serif; font-size:12px; font-weight:500; color:var(--text-faint); }
+  .rt-sum{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; margin:12px 0; }
+  @media (max-width:700px){ .rt-sum{ grid-template-columns:1fr; } }
+  .rt-line{ border:1px solid var(--line); border-radius:10px; background:var(--panel); padding:14px 16px; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:6px 16px; margin-bottom:8px; }
+  .rt-line .side{ font-size:10.5px; font-weight:700; letter-spacing:0.07em; color:var(--text-faint); text-transform:uppercase; }
+  .rt-line .val{ font-family:'Sora', sans-serif; font-weight:700; font-size:20px; text-align:right; }
+  .rt-line .rt-how{ grid-column:1 / -1; font-size:12px; color:var(--text-dim); line-height:1.6; }
+  .rt-line .rt-how b{ color:var(--text); }
+  .conf{ display:inline-block; font-size:10.5px; font-weight:700; padding:2px 7px; border-radius:4px; margin-left:6px; vertical-align:1px; }
+  .conf.alta{ background:rgba(4,120,87,0.12); color:var(--win); } .conf.media{ background:#FEF3C7; color:#92400E; } .conf.baixa{ background:rgba(185,28,28,0.1); color:var(--loss); }
+  .rt-note{ font-size:12px; color:var(--text-faint); line-height:1.6; margin-top:10px; }
+  .modal-bg{ position:fixed; inset:0; background:rgba(15,23,42,0.45); display:flex; align-items:center; justify-content:center; padding:16px; z-index:100; }
+  .modal-bg[hidden]{ display:none; }
+  .modal{ background:#FFFFFF; border-radius:14px; width:min(560px, 100%); max-height:calc(100vh - 32px); overflow:auto; padding:22px; box-shadow:0 20px 50px rgba(15,23,42,0.25); display:flex; flex-direction:column; gap:12px; }
+  .modal h3{ margin:0 0 4px; font-family:'Sora', sans-serif; font-size:18px; }
+  .modal select, .modal input{ width:100%; }
+  .m-row{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .m-field{ display:block; }
+  .m-field[hidden]{ display:none; }
+  .m-hint{ font-size:12px; color:var(--text-dim); background:#F1F5F9; border-radius:8px; padding:8px 10px; }
+  .m-hint:empty{ display:none; }
+  .m-actions{ display:flex; justify-content:flex-end; gap:8px; margin-top:4px; }
+  .tabs{ display:flex; gap:4px; overflow-x:auto; scrollbar-width:none; border-bottom:1px solid var(--line); margin-top:4px; }
+  .tabs a{ white-space:nowrap; flex-shrink:0; padding:14px 18px 12px; font-size:14px; font-weight:600; color:var(--text-dim); text-decoration:none; border-bottom:3px solid transparent; margin-bottom:-1px; }
   .tabs a:hover{ color:var(--text); }
   .tabs a.on{ color:var(--teal); border-bottom-color:var(--teal); }
   .placeholder{ padding:40px 0 60px; }
@@ -202,6 +259,7 @@
     <a href="#" id="tabAnuncios" class="on">Anúncios</a>
     <a href="#analise" id="tabAnalise">Análise</a>
     <a href="#descidas" id="tabDescidas">Descidas</a>
+    <a href="#retoma" id="tabRetoma">Retoma</a>
     <a href="#qa" id="tabQa">Q&amp;A</a>
   </nav>
 
@@ -251,13 +309,76 @@
     <div class="list" id="dList"></div>
   </div>
 
+  <div id="viewRetoma" hidden>
+    <div class="an-head">
+      <div>
+        <h2>Simulador de retoma</h2>
+        <p>Indica o equipamento que dás, o que recebes em troca e o dinheiro envolvido. O simulador estima o valor de cada equipamento com os anúncios da zona de Odivelas (+20 km) e diz se o negócio compensa.</p>
+      </div>
+    </div>
+
+    <div class="rt-grid">
+      <section class="rt-col">
+        <h3 class="rt-h">O que dou</h3>
+        <div id="rtGive"></div>
+      </section>
+      <section class="rt-col">
+        <h3 class="rt-h">O que recebo</h3>
+        <div id="rtGet"></div>
+        <button type="button" class="rt-add" id="rtAddGet">+ Adicionar equipamento</button>
+        <div class="rt-cash">
+          <label for="rtCashDir" class="rt-lab">Dinheiro neste negócio</label>
+          <div class="rt-cash-row">
+            <select id="rtCashDir"><option value="1">Recebo</option><option value="-1">Pago</option></select>
+            <div class="rt-eur"><input type="number" id="rtCash" min="0" step="5" placeholder="0" inputmode="numeric"><span>€</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="rt-actions">
+      <button type="button" class="rt-clear" id="rtReset">Limpar tudo</button>
+      <button type="button" class="rt-sim" id="rtSim">Simular</button>
+    </div>
+    <div id="rtError" class="rt-error" hidden></div>
+    <div id="rtResult"></div>
+  </div>
+
+  <div class="modal-bg" id="rtModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="rtModalTitle">
+      <h3 id="rtModalTitle">Adicionar equipamento</h3>
+      <div class="m-field">
+        <span class="rt-lab">Tipo</span>
+        <div class="seg-lite" id="mType"><button type="button" data-v="telemovel" class="on">Telemóvel</button><button type="button" data-v="portatil">Portátil</button></div>
+      </div>
+      <div class="m-row">
+        <label class="m-field"><span class="rt-lab">Marca</span><select id="mBrand"></select></label>
+        <label class="m-field"><span class="rt-lab">Modelo</span><select id="mModel"></select></label>
+      </div>
+      <label class="m-field" id="mCapWrap"><span class="rt-lab">Capacidade</span><select id="mCap"></select></label>
+      <label class="m-field" id="mManualWrap" hidden><span class="rt-lab">Nome e valor estimado (modelo sem anúncios suficientes)</span>
+        <div class="m-row"><input type="text" id="mManualName" placeholder="Ex.: Google Pixel 8"><div class="rt-eur"><input type="number" id="mManualVal" min="0" step="5" placeholder="Valor"><span>€</span></div></div>
+      </label>
+      <div class="m-row">
+        <label class="m-field"><span class="rt-lab">Estado</span><select id="mEstado"><option>Usado</option><option>Novo</option><option>Recondicionado</option><option>Para peças</option></select></label>
+        <label class="m-field"><span class="rt-lab">Danos</span><select id="mDanos"><option value="Não">Não</option><option value="Sim">Sim</option><option value="?">Não sei</option></select></label>
+      </div>
+      <div class="m-row">
+        <label class="m-field"><span class="rt-lab">Fatura</span><select id="mFatura"><option value="?">Não sei</option><option value="Sim">Sim</option><option value="Não">Não</option></select></label>
+        <label class="m-field"><span class="rt-lab">Garantia</span><select id="mGarantia"><option value="?">Não sei</option><option value="Sim">Sim</option><option value="Não">Não</option></select></label>
+      </div>
+      <div id="mHint" class="m-hint"></div>
+      <div id="mError" class="rt-error" hidden></div>
+      <div class="m-actions"><button type="button" class="rt-clear" id="mCancel">Cancelar</button><button type="button" class="rt-sim" id="mSave">Adicionar</button></div>
+    </div>
+  </div>
+
   <div id="viewQa" class="qa" hidden>
     <h2>Perguntas e respostas</h2>
     <p class="qa-intro">Tudo o que precisas de saber sobre o TecHugo: de onde vêm os dados, como são calculadas as médias e a pontuação, e o que ainda não faz.</p>
 
     <h3>Sobre o TecHugo</h3>
     <details open><summary>O que é o TecHugo?</summary><p>É uma lista de telemóveis e portáteis à venda no OLX.pt, num raio de 20 km de Odivelas. Para cada anúncio mostra o preço, o estado, se é negociável, se aceita retoma, se tem fatura, garantia ou danos, e se o preço está acima ou abaixo da média de anúncios parecidos.</p></details>
-    <details><summary>Que separadores existem?</summary><p><b>Anúncios</b>: a lista principal, com filtros e pesquisa. <b>Análise</b>: os melhores negócios ordenados por pontuação. <b>Descidas</b>: anúncios que baixaram de preço. <b>Q&amp;A</b>: esta página.</p></details>
+    <details><summary>Que separadores existem?</summary><p><b>Anúncios</b>: a lista principal, com filtros e pesquisa. <b>Análise</b>: os melhores negócios ordenados por pontuação. <b>Descidas</b>: anúncios que baixaram de preço. <b>Retoma</b>: simulador para saber se uma troca compensa. <b>Q&amp;A</b>: esta página.</p></details>
     <details><summary>Que zona e que categorias cobre?</summary><p>Odivelas e tudo o que o OLX considera num raio de 20 km (por exemplo Lisboa, Loures, Amadora, Oeiras, Almada, Sintra e Vila Franca de Xira). Só as categorias Telemóveis e Portáteis.</p></details>
 
     <h3>Dados</h3>
@@ -287,6 +408,11 @@
     <details><summary>Como são registadas as descidas de preço?</summary><p>O OLX não mostra o histórico de preços, por isso o TecHugo guarda o preço de cada anúncio em cada atualização e compara com as anteriores. Quando um preço desce, o anúncio aparece no separador <b>Descidas</b>, com o preço antigo, o novo, quanto baixou e um gráfico da evolução.</p></details>
     <details><summary>Porque é que o separador Descidas está vazio?</summary><p>O registo começou a 9 de dezembro de 2026, com os preços desse dia como ponto de partida. Para haver uma descida é preciso pelo menos uma segunda recolha.</p></details>
     <details><summary>Para que serve o botão "Pedir atualização"?</summary><p>Abre a conversa no Claude onde o TecHugo é mantido, para pedir uma nova recolha dos anúncios. Só funciona para quem tem acesso a essa conversa. O site não se atualiza sozinho porque é estático: a recolha tem de ser feita a partir do browser, no computador do dono.</p></details>
+
+    <h3>Simulador de retoma</h3>
+    <details><summary>Como funciona o simulador de retoma?</summary><p>Indicas o equipamento que dás, os equipamentos que recebes e o dinheiro que recebes ou pagas. Para cada equipamento, o simulador usa a <b>mediana dos preços pedidos</b> nos anúncios desse modelo na zona (por capacidade e estado, quando há anúncios suficientes) e ajusta: Novo +15%, Recondicionado −8%, Para peças −70%, com danos −15%, com garantia +5%, com fatura +3%. Depois tira 10% de negociação para chegar a um valor de revenda realista. O negócio <b>compensa</b> se o que recebes vale mais de 5% acima do que dás, é <b>equilibrado</b> se a diferença for menor do que 5%, e <b>não compensa</b> abaixo disso.</p></details>
+    <details><summary>O que é a "confiança" da estimativa?</summary><p>Depende de quantos anúncios parecidos existem: alta com 8 ou mais, média com 4 a 7, baixa com menos ou quando o modelo é genérico (as versões variam muito de preço). Se o modelo não estiver na lista, podes indicar tu um valor, e a confiança fica baixa.</p></details>
+    <details><summary>O que preencho no simulador fica guardado?</summary><p>Fica guardado só no teu browser, para não teres de voltar a preencher. Ninguém mais o vê. "Limpar tudo" apaga.</p></details>
 
     <h3>Filtros</h3>
     <details><summary>Como funcionam os filtros?</summary><p>Em cada filtro podes escolher um ou vários valores. Sem nenhum valor escolhido, ou com todos escolhidos, o filtro fica em "Todos" e não restringe nada. Com um ou mais valores (mas não todos), só aparecem os anúncios com um desses valores. Nos filtros Sim/Não, os anúncios "Não indicado" só aparecem quando o filtro está em "Todos".</p></details>
@@ -333,6 +459,7 @@
   </footer>
 </div>
 
+<script src="market.js?v=20261209-1130"></script>
 <script src="data.js?v=20261209-1115"></script>
 <script>
 const DATA = window.OLX_DATA || {items:[], updated:''};
@@ -653,17 +780,165 @@ document.getElementById('dPeriod').addEventListener('click', e => {
 });
 document.getElementById('dSort').addEventListener('change', e => { dState.sort = e.target.value; renderDescidas(); });
 
+// ---------- Simulador de retoma ----------
+const MARKET = window.OLX_MARKET || {telemovel:{}, portatil:{}};
+const OTHER = '__outro__';
+const rt = { give: null, get: [], editing: null };
+try { const saved = JSON.parse(localStorage.getItem('techugo-retoma') || 'null'); if (saved){ rt.give = saved.give; rt.get = saved.get || []; } } catch(e) {}
+const rtSave = () => { try { localStorage.setItem('techugo-retoma', JSON.stringify({give: rt.give, get: rt.get, cash: document.getElementById('rtCash').value, dir: document.getElementById('rtCashDir').value})); } catch(e) {} };
+const brandsFor = (t) => { const c = {}; for (const [m, s] of Object.entries(MARKET[t])) c[s.brand] = (c[s.brand] || 0) + s.n; return Object.keys(c).sort((a, b) => (a === 'Outra') - (b === 'Outra') || c[b] - c[a]); };
+const modelsFor = (t, b) => Object.entries(MARKET[t]).filter(([m, s]) => s.brand === b).sort((a, b2) => b2[1].n - a[1].n).map(([m]) => m);
+
+const EST_MULT = {Novo: 1.15, Recondicionado: 0.92, Usado: 1, 'Para peças': 0.3};
+// Estima o valor de revenda: mediana dos anúncios do modelo (capacidade e estado quando há dados), ajustada pelo estado, danos, fatura e garantia.
+function valuate(d){
+  if (d.model === OTHER) return {value: Math.round(d.manual || 0), market: Math.round(d.manual || 0), n: 0, conf: 'baixa', how: ['Valor indicado por ti (modelo sem anúncios suficientes na zona)']};
+  const m = MARKET[d.type][d.model]; const how = [];
+  let src = m, srcLabel = d.model;
+  if (d.cap && m.caps && m.caps[d.cap]){ src = m.caps[d.cap]; srcLabel = d.model + ' ' + d.cap; }
+  let base, mult = 1, estAdj = false;
+  const condSrc = (src === m ? m.cond : null) || {};
+  if (condSrc[d.estado] && d.estado !== 'Para peças'){ base = condSrc[d.estado].med; how.push(`Mediana de <b>${condSrc[d.estado].n}</b> anúncios de ${esc(srcLabel)} (${d.estado.toLowerCase()}): <b>${eur(base)}</b>`); }
+  else {
+    base = (src === m && condSrc.Usado) ? condSrc.Usado.med : src.med;
+    how.push(`Mediana de <b>${src.n}</b> anúncios de ${esc(srcLabel)}: <b>${eur(base)}</b> (entre ${eur(src.p25)} e ${eur(src.p75)})`);
+    if (d.estado !== 'Usado'){ mult *= EST_MULT[d.estado]; estAdj = true; how.push(`${d.estado}: ${EST_MULT[d.estado] > 1 ? '+' : '−'}${Math.round(Math.abs(EST_MULT[d.estado] - 1) * 100)}%`); }
+  }
+  if (d.danos === 'Sim' && d.estado !== 'Para peças'){ mult *= 0.85; how.push('Com danos: −15%'); }
+  if (d.garantia === 'Sim'){ mult *= 1.05; how.push('Com garantia: +5%'); }
+  if (d.fatura === 'Sim'){ mult *= 1.03; how.push('Com fatura: +3%'); }
+  if (d.fatura === 'Não' && d.estado === 'Novo'){ mult *= 0.95; how.push('Novo sem fatura: −5%'); }
+  const market = Math.round(base * mult);
+  const value = Math.round(market * 0.9);
+  how.push(`Valor de mercado <b>${eur(market)}</b> → revenda realista (−10% de negociação): <b>${eur(value)}</b>`);
+  const n = src.n;
+  const conf = m.generic ? 'baixa' : n >= 8 ? 'alta' : n >= 4 ? 'media' : 'baixa';
+  if (m.generic) how.push('Modelo genérico: as versões variam muito de preço, a estimativa é pouco precisa');
+  return {value, market, n, conf, how};
+}
+const CONF_LABEL = {alta:'Confiança alta', media:'Confiança média', baixa:'Confiança baixa'};
+function devTitle(d){ return d.model === OTHER ? (d.manualName || 'Outro modelo') : d.model + (d.cap ? ' ' + d.cap : ''); }
+function devChips(d){
+  return [d.type === 'telemovel' ? 'Telemóvel' : 'Portátil', d.estado, 'Danos: ' + (d.danos === '?' ? 'não sei' : d.danos.toLowerCase()), 'Fatura: ' + (d.fatura === '?' ? 'não sei' : d.fatura.toLowerCase()), 'Garantia: ' + (d.garantia === '?' ? 'não sei' : d.garantia.toLowerCase())].map(x => `<span>${esc(x)}</span>`).join('');
+}
+function devCard(d, where, k){
+  return `<div class="rt-dev"><div><div class="device">${esc(devTitle(d))}</div><div class="rt-chips">${devChips(d)}</div></div>
+    <div class="rt-btns"><button type="button" data-act="edit" data-where="${where}" data-k="${k}">Editar</button>${where === 'get' ? `<button type="button" class="del" data-act="del" data-k="${k}">Remover</button>` : ''}</div></div>`;
+}
+function renderRetoma(){
+  document.getElementById('rtGive').innerHTML = rt.give ? devCard(rt.give, 'give', 0) : '<button type="button" class="rt-add" data-act="add-give">+ Escolher o equipamento que dou</button>';
+  document.getElementById('rtGet').innerHTML = rt.get.map((d, k) => devCard(d, 'get', k)).join('');
+}
+// ---- popup ----
+const mEl = (id) => document.getElementById(id);
+let mType = 'telemovel';
+function fillSelect(sel, opts, value){ sel.innerHTML = opts.map(o => `<option value="${esc(Array.isArray(o) ? o[0] : o)}">${esc(Array.isArray(o) ? o[1] : o)}</option>`).join(''); if (value != null && [...sel.options].some(x => x.value === value)) sel.value = value; }
+function mRefresh(keep){
+  document.querySelectorAll('#mType button').forEach(b => b.classList.toggle('on', b.dataset.v === mType));
+  fillSelect(mEl('mBrand'), brandsFor(mType), keep && keep.brand);
+  mModels(keep);
+}
+function mModels(keep){
+  const models = modelsFor(mType, mEl('mBrand').value);
+  fillSelect(mEl('mModel'), [...models.map(m => [m, `${m} (${MARKET[mType][m].n} anúncios)`]), [OTHER, 'Outro modelo (não está na lista)']], keep && keep.model);
+  mCaps(keep);
+}
+function mCaps(keep){
+  const model = mEl('mModel').value, isOther = model === OTHER;
+  mEl('mManualWrap').hidden = !isOther;
+  const caps = !isOther && mType === 'telemovel' ? Object.keys(MARKET[mType][model].caps || {}) : [];
+  mEl('mCapWrap').hidden = !caps.length;
+  fillSelect(mEl('mCap'), [['', 'Não sei / outra'], ...caps.sort((a, b) => parseInt(a) - parseInt(b)).map(c => [c, `${c} (${MARKET[mType][model].caps[c].n} anúncios)`])], keep && keep.cap);
+  if (isOther){ mEl('mHint').textContent = 'Este modelo não tem anúncios suficientes na zona. Indica tu um valor estimado para o simulador o usar.'; return; }
+  const s = MARKET[mType][model];
+  mEl('mHint').textContent = `Na zona há ${s.n} anúncios de ${model}, com preço mediano de ${eur(s.med)}.` + (s.generic ? ' Atenção: é um modelo genérico, as versões variam muito de preço.' : '');
+}
+function openModal(where, k){
+  rt.editing = {where, k};
+  const d = where === 'give' ? rt.give : (k != null ? rt.get[k] : null);
+  mEl('rtModalTitle').textContent = where === 'give' ? 'Equipamento que dou' : (d ? 'Editar equipamento' : 'Adicionar equipamento que recebo');
+  mEl('mSave').textContent = d ? 'Guardar' : 'Adicionar';
+  mType = d ? d.type : 'telemovel';
+  mRefresh(d);
+  mEl('mEstado').value = d ? d.estado : 'Usado'; mEl('mDanos').value = d ? d.danos : 'Não';
+  mEl('mFatura').value = d ? d.fatura : '?'; mEl('mGarantia').value = d ? d.garantia : '?';
+  mEl('mManualName').value = d && d.manualName || ''; mEl('mManualVal').value = d && d.manual || '';
+  mEl('mError').hidden = true;
+  mEl('rtModal').hidden = false; mEl('mBrand').focus();
+}
+function closeModal(){ mEl('rtModal').hidden = true; rt.editing = null; }
+document.getElementById('mType').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; mType = b.dataset.v; mRefresh(); });
+mEl('mBrand').addEventListener('change', () => mModels());
+mEl('mModel').addEventListener('change', () => mCaps());
+mEl('mCancel').addEventListener('click', closeModal);
+mEl('rtModal').addEventListener('click', e => { if (e.target.id === 'rtModal') closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !mEl('rtModal').hidden) closeModal(); });
+[mEl('mManualName'), mEl('mManualVal')].forEach(x => x.addEventListener('input', () => mEl('mError').hidden = true));
+mEl('mSave').addEventListener('click', () => {
+  const model = mEl('mModel').value;
+  const d = {type: mType, brand: mEl('mBrand').value, model, cap: mEl('mCap').value || '', estado: mEl('mEstado').value, danos: mEl('mDanos').value, fatura: mEl('mFatura').value, garantia: mEl('mGarantia').value};
+  if (model === OTHER){
+    const v = parseFloat(mEl('mManualVal').value);
+    if (!mEl('mManualName').value.trim() || !(v > 0)){ mEl('mError').textContent = 'Indica o nome do modelo e um valor estimado maior que 0 €.'; mEl('mError').hidden = false; return; }
+    d.manualName = mEl('mManualName').value.trim(); d.manual = v; d.cap = '';
+  }
+  if (rt.editing.where === 'give') rt.give = d;
+  else if (rt.editing.k != null) rt.get[rt.editing.k] = d; else rt.get.push(d);
+  closeModal(); rtSave(); renderRetoma(); document.getElementById('rtResult').innerHTML = '';
+});
+document.getElementById('viewRetoma').addEventListener('click', e => {
+  const a = e.target.closest('[data-act]'); if (!a) return;
+  if (a.dataset.act === 'add-give') openModal('give');
+  if (a.dataset.act === 'edit') openModal(a.dataset.where, +a.dataset.k);
+  if (a.dataset.act === 'del'){ rt.get.splice(+a.dataset.k, 1); rtSave(); renderRetoma(); document.getElementById('rtResult').innerHTML = ''; }
+});
+document.getElementById('rtAddGet').addEventListener('click', () => openModal('get'));
+['rtCash', 'rtCashDir'].forEach(id => document.getElementById(id).addEventListener('input', () => { rtSave(); document.getElementById('rtError').hidden = true; }));
+document.getElementById('rtReset').addEventListener('click', () => { rt.give = null; rt.get = []; document.getElementById('rtCash').value = ''; document.getElementById('rtCashDir').value = '1'; rtSave(); renderRetoma(); document.getElementById('rtResult').innerHTML = ''; document.getElementById('rtError').hidden = true; });
+try { const sv = JSON.parse(localStorage.getItem('techugo-retoma') || 'null'); if (sv){ document.getElementById('rtCash').value = sv.cash || ''; document.getElementById('rtCashDir').value = sv.dir || '1'; } } catch(e) {}
+
+document.getElementById('rtSim').addEventListener('click', () => {
+  const err = document.getElementById('rtError');
+  const cash = parseFloat(document.getElementById('rtCash').value || '0'), dir = +document.getElementById('rtCashDir').value;
+  if (!rt.give){ err.textContent = 'Escolhe primeiro o equipamento que dás.'; err.hidden = false; return; }
+  if (!rt.get.length && !(cash > 0)){ err.textContent = 'Adiciona pelo menos um equipamento que recebes ou um valor em dinheiro.'; err.hidden = false; return; }
+  if (cash < 0 || isNaN(cash)){ err.textContent = 'O valor em dinheiro tem de ser 0 € ou mais.'; err.hidden = false; return; }
+  err.hidden = true;
+  const g = valuate(rt.give), gets = rt.get.map(d => ({d, v: valuate(d)}));
+  const getDevices = gets.reduce((s, x) => s + x.v.value, 0), cashSigned = dir * cash;
+  const received = getDevices + cashSigned, diff = received - g.value, pct = g.value ? diff / g.value * 100 : 0;
+  const cls = pct > 5 ? 'good' : pct < -5 ? 'bad' : 'even';
+  const title = cls === 'good' ? 'Compensa' : cls === 'bad' ? 'Não compensa' : 'Negócio equilibrado';
+  const confs = [g, ...gets.map(x => x.v)].map(v => v.conf), conf = confs.includes('baixa') ? 'baixa' : confs.includes('media') ? 'media' : 'alta';
+  const text = cls === 'good' ? `Pelos anúncios da zona, recebes cerca de ${eur(Math.round(diff))} a mais do que vale o que dás.`
+    : cls === 'bad' ? `Pelos anúncios da zona, dás cerca de ${eur(Math.round(-diff))} a mais do que recebes. Para ficar equilibrado, precisarias de receber mais ${eur(Math.round(-diff))}${dir === -1 && cash ? ` ou pagar menos ${eur(Math.min(cash, Math.round(-diff)))}` : ''}.`
+    : 'A diferença está dentro de 5% do valor do que dás: na prática, é uma troca justa.';
+  const line = (side, d, v) => `<div class="rt-line"><div><div class="side">${side}</div><div class="device">${esc(devTitle(d))}<span class="conf ${v.conf}">${CONF_LABEL[v.conf]}</span></div></div><div class="val">${eur(v.value)}</div><div class="rt-how">${v.how.join(' · ')}</div></div>`;
+  document.getElementById('rtResult').innerHTML = `
+    <div class="verdict ${cls}"><div><h3>${title}</h3><p>${text}</p></div><div class="big">${diff >= 0 ? '+' : '−'}${eur(Math.abs(Math.round(diff)))}<small>${diff >= 0 ? '+' : '−'}${Math.abs(Math.round(pct))}% · ${CONF_LABEL[conf].toLowerCase()}</small></div></div>
+    <div class="rt-sum">
+      <div class="stat"><div class="stat-v">${eur(g.value)}</div><div class="stat-l">valor do que dou</div></div>
+      <div class="stat"><div class="stat-v">${eur(getDevices)}</div><div class="stat-l">valor dos equipamentos que recebo</div></div>
+      <div class="stat"><div class="stat-v ${cashSigned >= 0 ? 'good' : ''}">${cashSigned >= 0 ? '+' : '−'}${eur(Math.abs(cashSigned))}</div><div class="stat-l">${cashSigned >= 0 ? 'dinheiro que recebo' : 'dinheiro que pago'}</div></div>
+    </div>
+    ${line('Dou', rt.give, g)}
+    ${gets.map(x => line('Recebo', x.d, x.v)).join('')}
+    <div class="rt-note">Os valores são estimativas de revenda com base nos preços pedidos em ${Object.values(MARKET).reduce((s, t) => s + Object.values(t).reduce((a, m) => a + m.n, 0), 0)} anúncios da zona de Odivelas (+20 km), recolhidos a ${esc(DATA.updated)}, com 10% de desconto de negociação. Não é uma avaliação profissional: confirma o estado dos equipamentos antes de fechar o negócio.</div>`;
+  document.getElementById('rtResult').scrollIntoView({behavior:'smooth', block:'start'});
+});
+
 function setView(v){
+  if (v === 'retoma') renderRetoma();
   if (v === 'descidas') renderDescidas();
   if (v === 'analise') renderAnalise();
-  for (const [id, view] of [['Anuncios','anuncios'], ['Analise','analise'], ['Descidas','descidas'], ['Qa','qa']]){
+  for (const [id, view] of [['Anuncios','anuncios'], ['Analise','analise'], ['Descidas','descidas'], ['Retoma','retoma'], ['Qa','qa']]){
     document.getElementById('view' + id).hidden = v !== view;
     document.getElementById('tab' + id).classList.toggle('on', v === view);
   }
-  document.title = ({analise:'Análise', descidas:'Descidas', qa:'Q&A'}[v] || 'Anúncios') + ' — TecHugo';
+  document.title = ({analise:'Análise', descidas:'Descidas', retoma:'Retoma', qa:'Q&A'}[v] || 'Anúncios') + ' — TecHugo';
 }
 function fromHash(){
-  if (['#analise', '#descidas', '#qa'].includes(location.hash)){ setView(location.hash.slice(1)); window.scrollTo(0, 0); return; }
+  if (['#analise', '#descidas', '#retoma', '#qa'].includes(location.hash)){ setView(location.hash.slice(1)); window.scrollTo(0, 0); return; }
   setView('anuncios');
   const h = new URLSearchParams(location.hash.slice(1));
   openGroup(h.get('media'), h.get('de'));
