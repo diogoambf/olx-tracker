@@ -45,7 +45,7 @@
   .count b{ color:var(--teal); font-family:'Sora', sans-serif; font-size:15px; font-weight:700; margin-right:4px; }
 
   .list{ display:flex; flex-direction:column; gap:10px; padding:22px 0 18px; }
-  .card.card-row{ display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,2fr) 160px; gap:22px; align-items:center; }
+  .card.card-row{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,2.3fr) 160px; gap:22px; align-items:center; }
   .c-side{ display:flex; flex-direction:column; align-items:flex-end; gap:10px; }
   .c-side a{ color:var(--teal); text-decoration:none; font-weight:600; font-size:12px; white-space:nowrap; }
   .c-side a:hover{ text-decoration:underline; }
@@ -81,7 +81,13 @@
   .rank-n{ font-family:'Sora', sans-serif; font-weight:700; font-size:18px; color:var(--text-faint); line-height:1; }
   .score{ font-size:12px; font-weight:700; color:#FFFFFF; background:var(--teal); padding:3px 8px; border-radius:5px; }
   .pts{ display:flex; flex-wrap:wrap; gap:5px; }
+  .pts span.neg{ color:var(--loss); background:rgba(185,28,28,0.06); border-color:rgba(185,28,28,0.2); }
   .pts span{ font-size:10.5px; font-weight:600; color:var(--win); background:rgba(4,120,87,0.08); border:1px solid rgba(4,120,87,0.18); padding:2px 6px; border-radius:4px; }
+  .card.mine{ background:#FFF8EB; border-color:#F2C46D; box-shadow:0 0 0 1px #F2C46D inset; }
+  .card.mine .fact{ background:#FFFDF7; }
+  .tag-mine{ display:inline-block; font-size:10px; font-weight:700; letter-spacing:0.06em; color:#7A4B00; background:#FCE3B0; padding:2px 6px; border-radius:4px; margin-left:8px; vertical-align:1px; }
+  .seller{ font-size:11.5px; color:var(--text-dim); margin-top:4px; }
+  .seller b{ color:var(--text); font-weight:600; }
   .back{ font-family:inherit; font-size:12.5px; color:var(--teal); background:none; border:none; padding:0; cursor:pointer; font-weight:600; margin-top:18px; }
   .card.current{ border-color:var(--teal); box-shadow:0 0 0 2px rgba(37,99,235,0.15); }
   .tag-current{ display:inline-block; font-size:10px; font-weight:700; letter-spacing:0.06em; color:#FFFFFF; background:var(--teal); padding:2px 6px; border-radius:4px; margin-left:8px; vertical-align:1px; }
@@ -95,7 +101,6 @@
     .card-row .facts{ grid-column:1 / -1; grid-row:2; }
     .c-side{ grid-column:2; grid-row:1; align-self:start; }
     .card-row .facts{ grid-template-columns:repeat(3, 1fr); }
-    .card-row .fact:last-child{ grid-column:span 2; }
   }
   .pager{ display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:6px 0 40px; font-size:12.5px; color:var(--text-dim); }
   .pager-nav{ display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
@@ -116,7 +121,7 @@
   .price{ font-family:'Sora', sans-serif; font-weight:700; font-size:23px; letter-spacing:-0.01em; color:var(--gold); line-height:1; white-space:nowrap; }
   .price.trade{ color:var(--teal); font-size:19px; }
 
-  .facts{ display:grid; grid-template-columns:repeat(5, 1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:7px; overflow:hidden; }
+  .facts{ display:grid; grid-template-columns:repeat(6, 1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:7px; overflow:hidden; }
   .fact{ padding:9px 10px; background:#F8FAFC; }
   .fact-label{ font-size:9.5px; letter-spacing:0.07em; color:var(--text-faint); margin-bottom:4px; }
   .fact-value{ font-size:12.5px; font-weight:600; }
@@ -137,7 +142,7 @@
 <div class="wrap">
   <div class="topbar">
     <div class="wordmark">Tec<span>Hugo</span></div>
-    <div class="topbar-meta">Odivelas <b>+20 km</b> · Telemóveis e portáteis<br>Recolhido a <b id="updated"></b></div>
+    <div class="topbar-meta">Atualizado a <b id="updated"></b></div>
   </div>
 
   <nav class="tabs" aria-label="Secções">
@@ -149,7 +154,7 @@
     <div class="an-head">
       <div>
         <h2>Melhores negócios</h2>
-        <p>Anúncios abaixo da média do seu modelo, com o estado indicado, ordenados por pontuação. Garantia e fatura dão pontos extra.</p>
+        <p>Anúncios abaixo da média do seu modelo, com o estado indicado, ordenados por pontuação. Garantia e fatura dão pontos extra; danos tiram pontos.</p>
       </div>
       <details class="how">
         <summary>Como é calculada a pontuação?</summary>
@@ -158,6 +163,7 @@
           <li><b>Estado: até 25 pontos.</b> Novo 25 · Recondicionado 18 · Usado "como novo" 15 · Usado 10.</li>
           <li><b>Garantia: 18 pontos.</b></li>
           <li><b>Fatura: 12 pontos.</b></li>
+          <li><b>Danos referidos na descrição: menos 15 pontos.</b></li>
           <li>Só entram anúncios com o estado indicado (sem peças nem avarias) e pelo menos 3% abaixo da média.</li>
         </ul>
       </details>
@@ -189,6 +195,7 @@
     <button class="toggle" id="fFatura">Com fatura</button>
     <button class="toggle" id="fGarantia">Com garantia</button>
     <button class="toggle" id="fBelow">Abaixo da média</button>
+    <button class="toggle" id="fNoDmg">Sem danos</button>
     <select id="fEstado">
       <option value="">Qualquer estado</option>
       <option>Novo</option><option>Usado</option><option>Recondicionado</option><option>Para peças</option><option>Não indicado</option>
@@ -219,18 +226,20 @@
   </div>
 
   <footer>
-    Dados recolhidos das páginas públicas do OLX.pt (pesquisa “Odivelas, +20 km”). O estado, a retoma, a fatura, a garantia e a negociação vêm dos campos do anúncio
+    Dados recolhidos das páginas públicas do OLX.pt (pesquisa “Odivelas, +20 km”). O estado, os danos, a retoma, a fatura, a garantia e a negociação vêm dos campos do anúncio
     ou do texto que o vendedor escreveu; “Não indicado” quer dizer que o anúncio não fala nisso. A média compara cada anúncio com todos os anúncios do mesmo modelo (e capacidade, quando há anúncios suficientes) na mesma zona, sem contar peças, avarias e preços fora do normal. Confirma sempre com o vendedor.
   </footer>
 </div>
 
-<script src="data.js?v=20261209-0225"></script>
+<script src="data.js?v=20261209-0245"></script>
 <script>
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
 
-const state = { type:'all', retoma:false, neg:false, fatura:false, garantia:false, below:false, estado:'', sort:'recent', q:'', page:1, size:10, group:null, from:null };
+const state = { type:'all', retoma:false, neg:false, fatura:false, garantia:false, below:false, nodmg:false, estado:'', sort:'recent', q:'', page:1, size:10, group:null, from:null };
 const GROUPS = DATA.groups || {};
+const BROTHER = { name: 'Hugo Ferreira', ids: DATA.brotherIds || [] };
+const isMine = (i) => !!i.seller && (BROTHER.ids.includes(String(i.sellerId)) || i.seller.trim().toLowerCase() === BROTHER.name.toLowerCase());
 const eur = (n) => n.toLocaleString('pt-PT') + ' €';
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
@@ -241,10 +250,11 @@ function yn(v){
 }
 function cardHtml(i, o = {}){
   return `
-    <div class="card card-row${o.current ? ' current' : ''}">
+    <div class="card card-row${o.current ? ' current' : ''}${isMine(i) ? ' mine' : ''}">
       <div>
         ${o.top || ''}<div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
-        <div class="device">${esc(i.device)}${o.current ? '<span class="tag-current">ESTE ANÚNCIO</span>' : ''}</div>
+        <div class="device">${esc(i.device)}${o.current ? '<span class="tag-current">ESTE ANÚNCIO</span>' : ''}${isMine(i) ? '<span class="tag-mine">HUGO</span>' : ''}</div>
+        ${i.seller ? `<div class="seller">👤 Anunciante: <b>${esc(i.seller)}</b></div>` : ''}
         ${i.note ? `<div class="note" style="margin-top:5px">${esc(i.note)}</div>` : ''}
         ${[i.location, i.date].filter(Boolean).length ? `<div class="meta">📍 ${[i.location, i.date].filter(Boolean).map(esc).join(' · ')}</div>` : ''}
         ${i.cmp ? (o.grp ? `<div class="avg">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b></div>` : `<div class="avg"><a class="avg-link" href="#media=${encodeURIComponent(i.cmp.g)}&de=${encodeURIComponent(i.url)}">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b> · ver os ${i.cmp.n} anúncios →</a></div>`) : (i.price != null ? `<div class="avg">Poucos anúncios parecidos para calcular a média.</div>` : '')}
@@ -255,6 +265,7 @@ function cardHtml(i, o = {}){
         <div class="fact"><div class="fact-label">RETOMA</div><div class="fact-value">${yn(i.retoma)}</div></div>
         <div class="fact"><div class="fact-label">FATURA</div><div class="fact-value">${yn(i.fatura)}</div></div>
         <div class="fact"><div class="fact-label">GARANTIA</div><div class="fact-value">${yn(i.garantia)}</div></div>
+        <div class="fact"><div class="fact-label">DANOS</div><div class="fact-value">${ynBad(i.danos)}</div></div>
       </div>
       <div class="c-side">
         ${i.price != null ? `<div class="price">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
@@ -265,10 +276,15 @@ function cardHtml(i, o = {}){
 }
 function vsHtml(i){
   if (!i.cmp) return '';
-  const c = i.cmp, diff = i.price - c.avg, sign = diff > 0 ? '+' : '−';
-  if (Math.abs(c.pct) < 5) return `<div class="vs even">Na média<small>${sign}${Math.abs(c.pct)}% · ${sign}${eur(Math.abs(diff))}</small></div>`;
-  if (c.pct < 0) return `<div class="vs below">${Math.abs(c.pct)}% abaixo<small>−${eur(Math.abs(diff))} que a média</small></div>`;
-  return `<div class="vs above">${c.pct}% acima<small>+${eur(diff)} que a média</small></div>`;
+  const c = i.cmp, diff = Math.abs(i.price - c.avg);
+  if (Math.abs(c.pct) < 5) return `<div class="vs even">Preço normal<small>${diff ? (i.price < c.avg ? `${eur(diff)} abaixo` : `${eur(diff)} acima`) + ' da média' : 'igual à média'}</small></div>`;
+  if (c.pct < 0) return `<div class="vs below">${Math.abs(c.pct)}% mais barato<small>${eur(diff)} abaixo da média</small></div>`;
+  return `<div class="vs above">${c.pct}% mais caro<small>${eur(diff)} acima da média</small></div>`;
+}
+function ynBad(v){
+  if (v === 'Sim') return '<span class="no">Sim</span>';
+  if (v === 'Não') return '<span class="yes">Não</span>';
+  return '<span class="unk">Não indicado</span>';
 }
 function estadoClass(e){
   return {Novo:'st-novo', Usado:'st-usado', Recondicionado:'st-recon', 'Para peças':'st-pecas'}[e] || 'unk';
@@ -294,6 +310,7 @@ function render(){
     (!state.fatura || i.fatura === 'Sim') &&
     (!state.garantia || i.garantia === 'Sim') &&
     (!state.below || (i.cmp && i.cmp.pct <= -5)) &&
+    (!state.nodmg || i.danos === 'Não') &&
     (!state.estado || i.estado === state.estado) &&
     (!q || i.device.toLowerCase().includes(q))
   );
@@ -343,6 +360,7 @@ document.getElementById('fNeg').addEventListener('click', e => { state.neg = !st
 document.getElementById('fFatura').addEventListener('click', e => { state.fatura = !state.fatura; state.page = 1; e.target.classList.toggle('on', state.fatura); render(); });
 document.getElementById('fGarantia').addEventListener('click', e => { state.garantia = !state.garantia; state.page = 1; e.target.classList.toggle('on', state.garantia); render(); });
 document.getElementById('fBelow').addEventListener('click', e => { state.below = !state.below; state.page = 1; e.target.classList.toggle('on', state.below); render(); });
+document.getElementById('fNoDmg').addEventListener('click', e => { state.nodmg = !state.nodmg; state.page = 1; e.target.classList.toggle('on', state.nodmg); render(); });
 document.getElementById('fEstado').addEventListener('change', e => { state.estado = e.target.value; state.page = 1; render(); });
 document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; state.page = 1; render(); });
 document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; state.page = 1; render(); });
@@ -355,11 +373,11 @@ document.getElementById('pagerNav').addEventListener('click', e => {
   state.page = parseInt(b.dataset.p, 10); render();
   document.querySelector('.controls').scrollIntoView({behavior:'smooth'});
 });
-const FILTER_KEYS = ['type','retoma','neg','fatura','garantia','below','estado','sort','q','page'];
+const FILTER_KEYS = ['type','retoma','neg','fatura','garantia','below','nodmg','estado','sort','q','page'];
 let saved = null;
 function syncControls(){
   document.querySelectorAll('#typeSeg button').forEach(b => b.classList.toggle('on', b.dataset.v === state.type));
-  [['fRetoma','retoma'],['fNeg','neg'],['fFatura','fatura'],['fGarantia','garantia'],['fBelow','below']].forEach(([id,k]) => document.getElementById(id).classList.toggle('on', state[k]));
+  [['fRetoma','retoma'],['fNeg','neg'],['fFatura','fatura'],['fGarantia','garantia'],['fBelow','below'],['fNoDmg','nodmg']].forEach(([id,k]) => document.getElementById(id).classList.toggle('on', state[k]));
   document.getElementById('fEstado').value = state.estado;
   document.getElementById('sort').value = state.sort;
   document.getElementById('q').value = state.q;
@@ -368,7 +386,7 @@ function openGroup(gid, from){
   const g = gid && GROUPS[gid] ? gid : null;
   if (g && !state.group){
     saved = Object.fromEntries(FILTER_KEYS.map(k => [k, state[k]]));
-    Object.assign(state, {type:'all', retoma:false, neg:false, fatura:false, garantia:false, below:false, estado:'', q:''});
+    Object.assign(state, {type:'all', retoma:false, neg:false, fatura:false, garantia:false, below:false, nodmg:false, estado:'', q:''});
   }
   if (!g && state.group && saved){ Object.assign(state, saved); saved = null; }
   state.group = g;
@@ -391,11 +409,12 @@ function dealScore(i){
   if (est == null && i.estado === 'Usado') est = /como novo/i.test(i.note || '') ? 15 : 10;
   if (est == null) return null;
   const disc = Math.round(Math.min(-i.cmp.pct, 40) / 40 * 45);
-  const gar = i.garantia === 'Sim' ? 18 : 0, fat = i.fatura === 'Sim' ? 12 : 0;
+  const gar = i.garantia === 'Sim' ? 18 : 0, fat = i.fatura === 'Sim' ? 12 : 0, dmg = i.danos === 'Sim' ? -15 : 0;
   const parts = [[`${i.cmp.pct}% vs média`, disc], [i.estado === 'Usado' && est === 15 ? 'Usado como novo' : i.estado, est]];
   if (gar) parts.push(['Garantia', gar]);
   if (fat) parts.push(['Fatura', fat]);
-  return {total: disc + est + gar + fat, parts};
+  if (dmg) parts.push(['Com danos', dmg]);
+  return {total: disc + est + gar + fat + dmg, parts};
 }
 const DEALS = POOL.map(i => ({i, s: dealScore(i)})).filter(x => x.s)
   .sort((a, b) => b.s.total - a.s.total || a.i.cmp.pct - b.i.cmp.pct);
@@ -404,7 +423,7 @@ function renderAnalise(){
   const list = DEALS.filter(({i}) => (an.type === 'all' || i.type === an.type) && (!an.gar || i.garantia === 'Sim') && (!an.fat || i.fatura === 'Sim'));
   document.getElementById('anCount').textContent = list.length;
   document.getElementById('anList').innerHTML = list.length ? list.slice(0, an.shown).map(({i, s}, k) => cardHtml(i, {
-    top: `<div class="rank"><span class="rank-n">#${k + 1}</span><span class="score">${s.total} pontos</span><span class="pts">${s.parts.map(([l, p]) => `<span>${esc(l)} +${p}</span>`).join('')}</span></div>`
+    top: `<div class="rank"><span class="rank-n">#${k + 1}</span><span class="score">${s.total} pontos</span><span class="pts">${s.parts.map(([l, p]) => `<span class="${p < 0 ? 'neg' : ''}">${esc(l)} ${p < 0 ? '−' + Math.abs(p) : '+' + p}</span>`).join('')}</span></div>`
   })).join('') : '<div class="empty">Nenhum negócio com estes filtros.</div>';
   const more = document.getElementById('anMore');
   more.hidden = list.length <= an.shown;
