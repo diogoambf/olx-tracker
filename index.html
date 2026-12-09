@@ -44,12 +44,28 @@
   .count{ font-size:12.5px; color:var(--text-dim); margin-left:auto; }
   .count b{ color:var(--teal); font-family:'Bebas Neue', sans-serif; font-size:17px; font-weight:400; margin-right:3px; }
 
-  .list{ display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:14px; padding:22px 0 60px; }
+  .list{ display:flex; flex-direction:column; gap:10px; padding:22px 0 18px; }
+  .card.card-row{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1.3fr) 130px; gap:22px; align-items:center; }
+  .c-side{ display:flex; flex-direction:column; align-items:flex-end; gap:10px; }
+  .c-side a{ color:var(--teal); text-decoration:none; font-weight:600; font-size:12px; white-space:nowrap; }
+  .c-side a:hover{ text-decoration:underline; }
+  .meta{ font-size:11.5px; color:var(--text-faint); margin-top:6px; }
+  @media (max-width:760px){
+    .card.card-row{ grid-template-columns:1fr auto; gap:12px; }
+    .card-row .facts{ grid-column:1 / -1; grid-row:2; }
+    .c-side{ grid-column:2; grid-row:1; align-self:start; }
+  }
+  .pager{ display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:6px 0 40px; font-size:12.5px; color:var(--text-dim); }
+  .pager-nav{ display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
+  .pager button{ font-family:inherit; font-size:12.5px; min-width:34px; padding:7px 10px; border:1px solid var(--line); border-radius:6px; background:var(--panel); color:var(--text-dim); cursor:pointer; }
+  .pager button.on{ background:var(--teal); border-color:var(--teal); color:#FFFFFF; font-weight:600; }
+  .pager button:disabled{ opacity:.4; cursor:default; }
+  .pager select{ border:1px solid var(--line); }
 
   .card{
-    display:flex; flex-direction:column; gap:12px;
+    display:block;
     background:linear-gradient(180deg, var(--panel-2), var(--panel));
-    border:1px solid var(--line); border-radius:10px; padding:18px;
+    border:1px solid var(--line); border-radius:10px; padding:16px 18px;
     box-shadow:0 1px 2px rgba(15,23,42,0.05);
   }
   .card-top{ display:flex; justify-content:space-between; gap:10px; align-items:flex-start; }
@@ -106,6 +122,18 @@
 
   <div class="list" id="list"></div>
 
+  <div class="pager">
+    <div>A mostrar <b id="range">0</b> de <b id="total">0</b> ·
+      <select id="pageSize" aria-label="Registos por página">
+        <option value="10" selected>10 por página</option>
+        <option value="20">20 por página</option>
+        <option value="40">40 por página</option>
+        <option value="all">Mostrar tudo</option>
+      </select>
+    </div>
+    <div class="pager-nav" id="pagerNav"></div>
+  </div>
+
   <footer>
     Dados recolhidos das páginas públicas do OLX.pt (pesquisa “Odivelas, +20 km”). O estado, a retoma e a negociação vêm dos campos do anúncio
     ou do texto que o vendedor escreveu; “Não indicado” quer dizer que o anúncio não fala nisso. Confirma sempre com o vendedor.
@@ -117,7 +145,7 @@
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
 
-const state = { type:'all', retoma:false, neg:false, estado:'', sort:'recent', q:'' };
+const state = { type:'all', retoma:false, neg:false, estado:'', sort:'recent', q:'', page:1, size:10 };
 const eur = (n) => n.toLocaleString('pt-PT') + ' €';
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
@@ -143,39 +171,73 @@ function render(){
   if (state.sort === 'desc') items = items.slice().sort((a,b) => (b.price ?? -1) - (a.price ?? -1));
 
   document.getElementById('count').textContent = items.length;
-  document.getElementById('list').innerHTML = items.length ? items.map(i => `
-    <div class="card">
-      <div class="card-top">
-        <div>
-          <div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
-          <div class="device">${esc(i.device)}</div>
-        </div>
-        ${i.price != null ? `<div class="price">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
+  const total = items.length;
+  const size = state.size === 'all' ? Math.max(total, 1) : state.size;
+  const pages = Math.max(1, Math.ceil(total / size));
+  state.page = Math.min(Math.max(1, state.page), pages);
+  const start = (state.page - 1) * size;
+  const pageItems = items.slice(start, start + size);
+
+  document.getElementById('total').textContent = total;
+  document.getElementById('range').textContent = total ? `${start + 1}–${start + pageItems.length}` : '0';
+
+  document.getElementById('list').innerHTML = pageItems.length ? pageItems.map(i => `
+    <div class="card card-row">
+      <div>
+        <div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
+        <div class="device">${esc(i.device)}</div>
+        ${i.note ? `<div class="note" style="margin-top:5px">${esc(i.note)}</div>` : ''}
+        <div class="meta">📍 ${esc(i.location)} · ${esc(i.date)}</div>
       </div>
       <div class="facts">
         <div class="fact"><div class="fact-label">ESTADO</div><div class="fact-value ${estadoClass(i.estado)}">${esc(i.estado)}</div></div>
         <div class="fact"><div class="fact-label">NEGOCIÁVEL</div><div class="fact-value">${yn(i.negociavel)}</div></div>
         <div class="fact"><div class="fact-label">RETOMA</div><div class="fact-value">${yn(i.retoma)}</div></div>
       </div>
-      ${i.note ? `<div class="note">${esc(i.note)}</div>` : ''}
-      <div class="card-foot">
-        <span>📍 ${esc(i.location)} · ${esc(i.date)}</span>
+      <div class="c-side">
+        ${i.price != null ? `<div class="price">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
         <a href="${esc(i.url)}" target="_blank" rel="noopener">Ver no OLX →</a>
       </div>
     </div>`).join('') : '<div class="empty">Nenhum anúncio com estes filtros.</div>';
+
+  renderPager(pages);
+}
+
+function renderPager(pages){
+  const nav = document.getElementById('pagerNav');
+  if (pages <= 1){ nav.innerHTML = ''; return; }
+  const p = state.page;
+  const nums = [];
+  for (let n = 1; n <= pages; n++){
+    if (n === 1 || n === pages || Math.abs(n - p) <= 1) nums.push(n);
+    else if (nums[nums.length - 1] !== '…') nums.push('…');
+  }
+  nav.innerHTML =
+    `<button data-p="${p - 1}" ${p === 1 ? 'disabled' : ''}>‹ Anterior</button>` +
+    nums.map(n => n === '…' ? '<span>…</span>' : `<button data-p="${n}" class="${n === p ? 'on' : ''}">${n}</button>`).join('') +
+    `<button data-p="${p + 1}" ${p === pages ? 'disabled' : ''}>Seguinte ›</button>`;
 }
 
 document.getElementById('typeSeg').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
-  state.type = b.dataset.v;
+  state.type = b.dataset.v; state.page = 1;
   document.querySelectorAll('#typeSeg button').forEach(x => x.classList.toggle('on', x === b));
   render();
 });
-document.getElementById('fRetoma').addEventListener('click', e => { state.retoma = !state.retoma; e.target.classList.toggle('on', state.retoma); render(); });
-document.getElementById('fNeg').addEventListener('click', e => { state.neg = !state.neg; e.target.classList.toggle('on', state.neg); render(); });
-document.getElementById('fEstado').addEventListener('change', e => { state.estado = e.target.value; render(); });
-document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
-document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; render(); });
+document.getElementById('fRetoma').addEventListener('click', e => { state.retoma = !state.retoma; state.page = 1; e.target.classList.toggle('on', state.retoma); render(); });
+document.getElementById('fNeg').addEventListener('click', e => { state.neg = !state.neg; state.page = 1; e.target.classList.toggle('on', state.neg); render(); });
+document.getElementById('fEstado').addEventListener('change', e => { state.estado = e.target.value; state.page = 1; render(); });
+document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; state.page = 1; render(); });
+document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; state.page = 1; render(); });
+document.getElementById('pageSize').addEventListener('change', e => {
+  state.size = e.target.value === 'all' ? 'all' : parseInt(e.target.value, 10);
+  state.page = 1; render();
+});
+document.getElementById('pagerNav').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b || b.disabled) return;
+  state.page = parseInt(b.dataset.p, 10); render();
+  document.querySelector('.controls').scrollIntoView({behavior:'smooth'});
+});
 render();
 </script>
 </body>
