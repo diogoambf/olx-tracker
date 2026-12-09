@@ -31444,5 +31444,26 @@ window.OLX_DATA = {
   "2026-12-09T01:35",
   "2026-12-09T10:55",
   "2026-12-09T12:25"
+ ],
+ "extraAds": [
+  {
+   "type": "portatil",
+   "brand": "Microsoft",
+   "device": "Microsoft Surface Pro 7+ i7 16GB RAM 512GB SSD | 12.3\" 2K Tátil 2 em 1 | Windows 11 | Recondicionado c/ Garantia 18 Meses",
+   "price": 449,
+   "estado": "Recondicionado",
+   "negociavel": "Não",
+   "retoma": "Não indicado",
+   "fatura": "Não indicado",
+   "garantia": "Sim",
+   "danos": "Não indicado",
+   "note": "",
+   "location": "Algés, Linda-A-Velha E Cruz Quebrada-Dafundo",
+   "date": "27 novembro",
+   "ts": "2026-11-27T00:00",
+   "url": "https://www.olx.pt/d/anuncio/microsoft-surface-pro-7-i7-16gb-ram-512gb-ssd-12-3-2k-ttil-2-em-1-windows-11-recondicionado-c-garantia-18-meses-IDJJDZA.html",
+   "seller": "Tech Refurb",
+   "sellerId": "173427768"
+  }
  ]
 };

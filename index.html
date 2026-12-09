@@ -517,7 +517,7 @@
 </div>
 
 <script src="market.js?v=20261209-1225"></script>
-<script src="data.js?v=20261209-1225"></script>
+<script src="data.js?v=20261209-1226"></script>
 <script>
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
@@ -799,7 +799,7 @@ const fmtWhen = (iso, all) => { const sameDay = all.filter(x => x[0].slice(0, 10
 const since = (iso) => { const n = daysAgo(iso); return n === 0 ? 'acompanhado desde hoje' : `acompanhado há ${n} ${n === 1 ? 'dia' : 'dias'}`; };
 const daysAgo = (iso) => Math.max(0, Math.round((TODAY - new Date(iso)) / 864e5));
 const dState = {period:'7', sort:'pct'};
-const AD_BY_URL = new Map(ALL_ADS.map(i => [i.url, i]));
+const AD_BY_URL = new Map([...ALL_ADS, ...(DATA.extraAds || [])].map(i => [i.url, i]));
 const DROPS = Object.entries(HIST).map(([url, h]) => {
   const ad = AD_BY_URL.get(url);
   if (!ad || h.length < 2) return null;
