@@ -28,20 +28,34 @@
   .topbar-meta{ text-align:right; color:var(--text-dim); font-size:13px; line-height:1.6; }
   .topbar-meta b{ color:var(--gold); font-weight:600; }
 
-  .controls{ display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:18px 0; border-bottom:1px solid var(--line); }
-  .seg{ display:flex; border:1px solid var(--line); border-radius:6px; overflow:hidden; }
-  .seg button, .toggle, select, input[type=search]{
-    font-family:inherit; font-size:12.5px; color:var(--text-dim); background:var(--panel);
-    border:none; padding:8px 12px; cursor:pointer;
-  }
-  .seg button + button{ border-left:1px solid var(--line); }
-  .seg button.on{ background:var(--teal); color:#FFFFFF; font-weight:600; }
-  .toggle{ border:1px solid var(--line); border-radius:6px; }
-  .toggle.on{ background:rgba(37,99,235,0.10); color:var(--teal); border-color:var(--teal); }
-  select{ border:1px solid var(--line); border-radius:6px; }
-  input[type=search]{ border:1px solid var(--line); border-radius:6px; cursor:text; flex:1; min-width:180px; color:var(--text); }
-  input[type=search]:focus, select:focus{ outline:1px solid var(--teal); }
-  .count{ font-size:12.5px; color:var(--text-dim); margin-left:auto; }
+  .controls{ display:flex; flex-direction:column; gap:12px; padding:18px 0; border-bottom:1px solid var(--line); }
+  .toolbar{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  select, input[type=search]{ font-family:inherit; font-size:13px; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:8px; height:38px; padding:0 12px; }
+  input[type=search]{ flex:1; min-width:200px; }
+  input[type=search]:focus, select:focus, .dd-btn:focus-visible{ outline:2px solid rgba(37,99,235,0.35); outline-offset:0; border-color:var(--teal); }
+  .count{ font-size:12.5px; color:var(--text-dim); margin-left:auto; white-space:nowrap; }
+  .filters{ display:grid; grid-template-columns:repeat(8, minmax(0, 1fr)); gap:8px; }
+  #anBar{ grid-template-columns:repeat(7, minmax(0, 1fr)); }
+  @media (max-width:1100px){ .filters, #anBar{ grid-template-columns:repeat(4, minmax(0, 1fr)); } }
+  .dd{ position:relative; }
+  .dd-btn{ width:100%; height:46px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:1px; padding:0 30px 0 12px; font-family:inherit; text-align:left; background:var(--panel); border:1px solid var(--line); border-radius:8px; cursor:pointer; position:relative; }
+  .dd-btn:hover{ border-color:#CBD5E1; }
+  .dd-btn::after{ content:''; position:absolute; right:12px; top:50%; width:7px; height:7px; border-right:1.5px solid var(--text-faint); border-bottom:1.5px solid var(--text-faint); transform:translateY(-70%) rotate(45deg); }
+  .dd-label{ font-size:10px; font-weight:700; letter-spacing:0.07em; text-transform:uppercase; color:var(--text-faint); }
+  .dd-val{ font-size:13px; font-weight:600; color:var(--text); max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .dd-btn.active{ border-color:var(--teal); background:rgba(37,99,235,0.06); }
+  .dd-btn.active .dd-val{ color:var(--teal); }
+  .dd-menu{ position:absolute; z-index:20; top:calc(100% + 6px); left:0; min-width:100%; background:#FFFFFF; border:1px solid var(--line); border-radius:10px; box-shadow:0 10px 30px rgba(15,23,42,0.12); padding:6px; }
+  .dd:nth-child(n+7) .dd-menu{ left:auto; right:0; }
+  .dd-menu label{ display:flex; align-items:center; gap:10px; padding:8px 10px; border-radius:6px; font-size:13px; color:var(--text); cursor:pointer; white-space:nowrap; }
+  .dd-menu label:hover{ background:#F1F5F9; }
+  .dd-menu input{ width:16px; height:16px; accent-color:var(--teal); margin:0; }
+  .dd-menu .n{ margin-left:auto; font-size:11.5px; color:var(--text-faint); padding-left:10px; }
+  .dd-foot{ border-top:1px solid var(--line); margin-top:4px; padding:6px 4px 2px; display:flex; justify-content:space-between; }
+  .dd-foot button, .clear{ font-family:inherit; font-size:12px; font-weight:600; color:var(--teal); background:none; border:none; cursor:pointer; padding:4px 6px; }
+  .clear{ height:38px; padding:0 4px; }
+  .clear:hover{ text-decoration:underline; }
+  @media (max-width:600px){ .filters, #anBar{ grid-template-columns:1fr 1fr; } }
   .count b{ color:var(--teal); font-family:'Sora', sans-serif; font-size:15px; font-weight:700; margin-right:4px; }
 
   .list{ display:flex; flex-direction:column; gap:10px; padding:22px 0 18px; }
@@ -168,15 +182,9 @@
         </ul>
       </details>
     </div>
-    <div class="controls" style="border-bottom:none; padding-bottom:0">
-      <div class="seg" id="anSeg">
-        <button data-v="all" class="on">Tudo</button>
-        <button data-v="telemovel">Telemóveis</button>
-        <button data-v="portatil">Portáteis</button>
-      </div>
-      <button class="toggle" id="anGar">Só com garantia</button>
-      <button class="toggle" id="anFat">Só com fatura</button>
-      <div class="count"><b id="anCount">0</b>negócios</div>
+    <div class="controls">
+      <div class="filters" id="anBar"></div>
+      <div class="toolbar"><span id="anClear"></span><div class="count"><b id="anCount">0</b>negócios</div></div>
     </div>
     <div class="list" id="anList"></div>
     <div style="text-align:center; padding:0 0 40px"><button class="toggle" id="anMore">Mostrar mais</button></div>
@@ -185,29 +193,18 @@
   <div id="viewAnuncios">
   <div id="groupHead"></div>
   <div class="controls">
-    <div class="seg" id="typeSeg">
-      <button data-v="all" class="on">Tudo</button>
-      <button data-v="telemovel">Telemóveis</button>
-      <button data-v="portatil">Portáteis</button>
+    <div class="toolbar">
+      <input type="search" id="q" placeholder="Procurar modelo (ex.: iPhone 13, ThinkPad)">
+      <select id="sort" aria-label="Ordenar">
+        <option value="recent">Mais recentes</option>
+        <option value="asc">Preço: mais baixo</option>
+        <option value="desc">Preço: mais alto</option>
+        <option value="deal">Mais abaixo da média</option>
+      </select>
+      <span id="fClear"></span>
+      <div class="count"><b id="count">0</b>anúncios</div>
     </div>
-    <button class="toggle" id="fRetoma">Aceita retoma</button>
-    <button class="toggle" id="fNeg">Negociável</button>
-    <button class="toggle" id="fFatura">Com fatura</button>
-    <button class="toggle" id="fGarantia">Com garantia</button>
-    <button class="toggle" id="fBelow">Abaixo da média</button>
-    <button class="toggle" id="fNoDmg">Sem danos</button>
-    <select id="fEstado">
-      <option value="">Qualquer estado</option>
-      <option>Novo</option><option>Usado</option><option>Recondicionado</option><option>Para peças</option><option>Não indicado</option>
-    </select>
-    <select id="sort">
-      <option value="recent">Mais recentes</option>
-      <option value="asc">Preço ↑</option>
-      <option value="desc">Preço ↓</option>
-      <option value="deal">Melhor negócio</option>
-    </select>
-    <input type="search" id="q" placeholder="Procurar (ex.: iPhone 13, ThinkPad)">
-    <div class="count"><b id="count">0</b>anúncios</div>
+    <div class="filters" id="fBar"></div>
   </div>
 
   <div class="list" id="list"></div>
@@ -236,8 +233,69 @@
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
 
-const state = { type:'all', retoma:false, neg:false, fatura:false, garantia:false, below:false, nodmg:false, estado:'', sort:'recent', q:'', page:1, size:10, group:null, from:null };
+const state = { sel:{}, sort:'recent', q:'', page:1, size:10, group:null, from:null };
+const YN = ['Sim', 'Não'];
+const FILTERS = {
+  type:     {label:'Tipo', get: i => i.type, options: [['telemovel','Telemóveis'], ['portatil','Portáteis']]},
+  estado:   {label:'Estado', get: i => i.estado, options: ['Novo','Usado','Recondicionado','Para peças','Não indicado']},
+  preco:    {label:'Preço', get: i => !i.cmp ? 'sem' : i.cmp.pct <= -5 ? 'barato' : i.cmp.pct >= 5 ? 'caro' : 'normal', options: [['barato','Mais barato'], ['normal','Preço normal'], ['caro','Mais caro'], ['sem','Sem média']]},
+  negociavel: {label:'Negociável', get: i => i.negociavel, options: YN},
+  retoma:   {label:'Retoma', get: i => i.retoma, options: YN},
+  fatura:   {label:'Fatura', get: i => i.fatura, options: YN},
+  garantia: {label:'Garantia', get: i => i.garantia, options: YN},
+  danos:    {label:'Danos', get: i => i.danos, options: YN},
+};
+const optVal = (o) => Array.isArray(o) ? o[0] : o;
+const optLab = (o) => Array.isArray(o) ? o[1] : o;
+// Nenhum ou todos os valores escolhidos = filtro desligado; caso contrário, o valor tem de estar entre os escolhidos.
+const isActive = (k, sel) => (sel[k] || []).length > 0 && sel[k].length < FILTERS[k].options.length;
+const passes = (i, sel, keys) => keys.every(k => !isActive(k, sel) || sel[k].includes(FILTERS[k].get(i)));
+
+function makeFilterBar(el, keys, sel, source, onChange, clearEl){
+  const summary = (k) => {
+    const s = sel[k] || [], opts = FILTERS[k].options;
+    if (!isActive(k, sel)) return 'Todos';
+    const labs = opts.filter(o => s.includes(optVal(o))).map(optLab);
+    return labs.length <= 2 ? labs.join(', ') : `${labs.length} escolhidos`;
+  };
+  function draw(){
+    const open = el.querySelector('.dd-menu:not([hidden])')?.closest('.dd')?.dataset.k;
+    const items = source();
+    el.innerHTML = keys.map(k => {
+      const f = FILTERS[k], s = sel[k] || [];
+      return `<div class="dd" data-k="${k}">
+        <button type="button" class="dd-btn${isActive(k, sel) ? ' active' : ''}" aria-haspopup="true"><span class="dd-label">${f.label}</span><span class="dd-val">${esc(summary(k))}</span></button>
+        <div class="dd-menu" ${open === k ? '' : 'hidden'}>
+          ${f.options.map(o => `<label><input type="checkbox" value="${esc(optVal(o))}" ${s.includes(optVal(o)) ? 'checked' : ''}>${esc(optLab(o))}<span class="n">${items.filter(i => f.get(i) === optVal(o)).length}</span></label>`).join('')}
+          <div class="dd-foot"><button type="button" data-act="clear">Limpar</button><button type="button" data-act="close">Fechar</button></div>
+        </div>
+      </div>`;
+    }).join('');
+    clearEl.innerHTML = keys.some(k => isActive(k, sel)) ? '<button type="button" class="clear">Limpar filtros</button>' : '';
+  }
+  el.addEventListener('click', e => {
+    const btn = e.target.closest('.dd-btn');
+    if (btn){
+      const menu = btn.nextElementSibling, wasHidden = menu.hidden;
+      el.querySelectorAll('.dd-menu').forEach(m => m.hidden = true);
+      menu.hidden = !wasHidden; return;
+    }
+    const act = e.target.closest('[data-act]')?.dataset.act;
+    if (act === 'close'){ e.target.closest('.dd-menu').hidden = true; return; }
+    if (act === 'clear'){ sel[e.target.closest('.dd').dataset.k] = []; onChange(); draw(); return; }
+  });
+  clearEl.addEventListener('click', e => { if (e.target.closest('.clear')){ keys.forEach(k => sel[k] = []); onChange(); draw(); } });
+  el.addEventListener('change', e => {
+    const k = e.target.closest('.dd').dataset.k;
+    sel[k] = [...e.target.closest('.dd-menu').querySelectorAll('input:checked')].map(x => x.value);
+    onChange(); draw();
+  });
+  document.addEventListener('click', e => { if (!el.contains(e.target)) el.querySelectorAll('.dd-menu').forEach(m => m.hidden = true); });
+  draw();
+  return {draw};
+}
 const GROUPS = DATA.groups || {};
+const ANUNCIOS_KEYS = ['type','estado','preco','negociavel','retoma','fatura','garantia','danos'];
 const BROTHER = { name: 'Hugo Ferreira', ids: DATA.brotherIds || [] };
 const isMine = (i) => !!i.seller && (BROTHER.ids.includes(String(i.sellerId)) || i.seller.trim().toLowerCase() === BROTHER.name.toLowerCase());
 const eur = (n) => n.toLocaleString('pt-PT') + ' €';
@@ -303,17 +361,7 @@ function render(){
       <div class="big">${eur(grp.avg)}<small>preço médio</small></div>
     </div>` : '';
   if (grp) document.getElementById('backBtn').onclick = () => { history.pushState('', '', location.pathname); openGroup(null); };
-  let items = (grp ? grp.members : DATA.items).filter(i =>
-    (state.type === 'all' || i.type === state.type) &&
-    (!state.retoma || i.retoma === 'Sim') &&
-    (!state.neg || i.negociavel === 'Sim') &&
-    (!state.fatura || i.fatura === 'Sim') &&
-    (!state.garantia || i.garantia === 'Sim') &&
-    (!state.below || (i.cmp && i.cmp.pct <= -5)) &&
-    (!state.nodmg || i.danos === 'Não') &&
-    (!state.estado || i.estado === state.estado) &&
-    (!q || i.device.toLowerCase().includes(q))
-  );
+  let items = (grp ? grp.members : DATA.items).filter(i => passes(i, state.sel, ANUNCIOS_KEYS) && (!q || i.device.toLowerCase().includes(q)));
   if (state.sort === 'asc') items = items.slice().sort((a,b) => (a.price ?? 1e9) - (b.price ?? 1e9));
   if (state.sort === 'deal') items = items.slice().sort((a,b) => (a.cmp ? a.cmp.pct : 999) - (b.cmp ? b.cmp.pct : 999));
   if (state.sort === 'desc') items = items.slice().sort((a,b) => (b.price ?? -1) - (a.price ?? -1));
@@ -349,19 +397,6 @@ function renderPager(pages){
     `<button data-p="${p + 1}" ${p === pages ? 'disabled' : ''}>Seguinte ›</button>`;
 }
 
-document.getElementById('typeSeg').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  state.type = b.dataset.v; state.page = 1;
-  document.querySelectorAll('#typeSeg button').forEach(x => x.classList.toggle('on', x === b));
-  render();
-});
-document.getElementById('fRetoma').addEventListener('click', e => { state.retoma = !state.retoma; state.page = 1; e.target.classList.toggle('on', state.retoma); render(); });
-document.getElementById('fNeg').addEventListener('click', e => { state.neg = !state.neg; state.page = 1; e.target.classList.toggle('on', state.neg); render(); });
-document.getElementById('fFatura').addEventListener('click', e => { state.fatura = !state.fatura; state.page = 1; e.target.classList.toggle('on', state.fatura); render(); });
-document.getElementById('fGarantia').addEventListener('click', e => { state.garantia = !state.garantia; state.page = 1; e.target.classList.toggle('on', state.garantia); render(); });
-document.getElementById('fBelow').addEventListener('click', e => { state.below = !state.below; state.page = 1; e.target.classList.toggle('on', state.below); render(); });
-document.getElementById('fNoDmg').addEventListener('click', e => { state.nodmg = !state.nodmg; state.page = 1; e.target.classList.toggle('on', state.nodmg); render(); });
-document.getElementById('fEstado').addEventListener('change', e => { state.estado = e.target.value; state.page = 1; render(); });
 document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; state.page = 1; render(); });
 document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; state.page = 1; render(); });
 document.getElementById('pageSize').addEventListener('change', e => {
@@ -373,22 +408,20 @@ document.getElementById('pagerNav').addEventListener('click', e => {
   state.page = parseInt(b.dataset.p, 10); render();
   document.querySelector('.controls').scrollIntoView({behavior:'smooth'});
 });
-const FILTER_KEYS = ['type','retoma','neg','fatura','garantia','below','nodmg','estado','sort','q','page'];
 let saved = null;
 function syncControls(){
-  document.querySelectorAll('#typeSeg button').forEach(b => b.classList.toggle('on', b.dataset.v === state.type));
-  [['fRetoma','retoma'],['fNeg','neg'],['fFatura','fatura'],['fGarantia','garantia'],['fBelow','below'],['fNoDmg','nodmg']].forEach(([id,k]) => document.getElementById(id).classList.toggle('on', state[k]));
-  document.getElementById('fEstado').value = state.estado;
+  fBar.draw();
   document.getElementById('sort').value = state.sort;
   document.getElementById('q').value = state.q;
 }
 function openGroup(gid, from){
   const g = gid && GROUPS[gid] ? gid : null;
   if (g && !state.group){
-    saved = Object.fromEntries(FILTER_KEYS.map(k => [k, state[k]]));
-    Object.assign(state, {type:'all', retoma:false, neg:false, fatura:false, garantia:false, below:false, nodmg:false, estado:'', q:''});
+    saved = {sel: JSON.parse(JSON.stringify(state.sel)), sort: state.sort, q: state.q, page: state.page};
+    for (const k of Object.keys(state.sel)) state.sel[k] = [];
+    state.q = '';
   }
-  if (!g && state.group && saved){ Object.assign(state, saved); saved = null; }
+  if (!g && state.group && saved){ Object.assign(state.sel, saved.sel); state.sort = saved.sort; state.q = saved.q; state.page = saved.page; saved = null; }
   state.group = g;
   state.from = from || null;
   if (g){ state.page = 1; state.sort = 'asc'; }
@@ -418,9 +451,10 @@ function dealScore(i){
 }
 const DEALS = POOL.map(i => ({i, s: dealScore(i)})).filter(x => x.s)
   .sort((a, b) => b.s.total - a.s.total || a.i.cmp.pct - b.i.cmp.pct);
-const an = {type:'all', gar:false, fat:false, shown:20};
+const an = {sel:{}, shown:20};
+const ANALISE_KEYS = ['type','estado','negociavel','retoma','fatura','garantia','danos'];
 function renderAnalise(){
-  const list = DEALS.filter(({i}) => (an.type === 'all' || i.type === an.type) && (!an.gar || i.garantia === 'Sim') && (!an.fat || i.fatura === 'Sim'));
+  const list = DEALS.filter(({i}) => passes(i, an.sel, ANALISE_KEYS));
   document.getElementById('anCount').textContent = list.length;
   document.getElementById('anList').innerHTML = list.length ? list.slice(0, an.shown).map(({i, s}, k) => cardHtml(i, {
     top: `<div class="rank"><span class="rank-n">#${k + 1}</span><span class="score">${s.total} pontos</span><span class="pts">${s.parts.map(([l, p]) => `<span class="${p < 0 ? 'neg' : ''}">${esc(l)} ${p < 0 ? '−' + Math.abs(p) : '+' + p}</span>`).join('')}</span></div>`
@@ -429,15 +463,10 @@ function renderAnalise(){
   more.hidden = list.length <= an.shown;
   more.textContent = `Mostrar mais (${Math.max(0, list.length - an.shown)} restantes)`;
 }
-document.getElementById('anSeg').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  an.type = b.dataset.v; an.shown = 20;
-  document.querySelectorAll('#anSeg button').forEach(x => x.classList.toggle('on', x === b));
-  renderAnalise();
-});
-document.getElementById('anGar').addEventListener('click', e => { an.gar = !an.gar; an.shown = 20; e.target.classList.toggle('on', an.gar); renderAnalise(); });
-document.getElementById('anFat').addEventListener('click', e => { an.fat = !an.fat; an.shown = 20; e.target.classList.toggle('on', an.fat); renderAnalise(); });
+const anBar = makeFilterBar(document.getElementById('anBar'), ANALISE_KEYS, an.sel, () => DEALS.map(d => d.i), () => { an.shown = 20; renderAnalise(); }, document.getElementById('anClear'));
 document.getElementById('anMore').addEventListener('click', () => { an.shown += 20; renderAnalise(); });
+
+const fBar = makeFilterBar(document.getElementById('fBar'), ANUNCIOS_KEYS, state.sel, () => state.group && GROUPS[state.group] ? GROUPS[state.group].members : DATA.items, () => { state.page = 1; render(); }, document.getElementById('fClear'));
 
 function setView(v){
   if (v === 'analise') renderAnalise();
