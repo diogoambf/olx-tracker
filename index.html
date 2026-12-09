@@ -85,6 +85,33 @@
   .qa details[open] summary::after{ content:'−'; }
   .qa details p{ margin:0; padding:0 16px 16px; font-size:14px; line-height:1.6; color:var(--text-dim); }
   .qa details p b{ color:var(--text); }
+  .refresh{ display:inline-block; margin-top:6px; font-size:12px; font-weight:600; color:var(--teal); text-decoration:none; border:1px solid var(--line); background:var(--panel); border-radius:6px; padding:4px 10px; }
+  .refresh:hover{ border-color:var(--teal); }
+  .mock-banner{ margin-top:20px; padding:12px 16px; background:#FFF8EB; border:1px solid #F2C46D; border-radius:10px; font-size:13px; color:#7A4B00; line-height:1.5; }
+  .stats{ display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:10px; margin-top:16px; }
+  .stat{ background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .stat-v{ font-family:'Sora', sans-serif; font-weight:700; font-size:22px; color:var(--text); }
+  .stat-v.good{ color:var(--win); }
+  .stat-l{ font-size:11.5px; color:var(--text-faint); margin-top:4px; }
+  @media (max-width:700px){ .stats{ grid-template-columns:1fr 1fr; } }
+  .seg-lite{ display:flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--panel); }
+  .seg-lite button{ font-family:inherit; font-size:12.5px; font-weight:600; color:var(--text-dim); background:none; border:none; padding:0 14px; height:36px; cursor:pointer; }
+  .seg-lite button + button{ border-left:1px solid var(--line); }
+  .seg-lite button.on{ background:var(--teal); color:#FFFFFF; }
+  .card.drop{ display:grid; grid-template-columns:minmax(0,1.3fr) 230px 170px; gap:22px; align-items:center; }
+  .drop .was{ font-size:13px; color:var(--text-faint); text-decoration:line-through; text-align:right; }
+  .drop-badge{ font-size:12px; font-weight:700; color:var(--win); background:rgba(4,120,87,0.10); padding:4px 8px; border-radius:5px; text-align:right; white-space:nowrap; }
+  .drop-badge small{ display:block; font-weight:500; font-size:10.5px; }
+  .spark{ display:block; width:100%; max-width:320px; height:64px; }
+  .spark-wrap{ max-width:320px; }
+  .spark-cap{ display:flex; justify-content:space-between; font-size:10.5px; color:var(--text-faint); margin-top:2px; }
+  .hist{ font-size:11.5px; color:var(--text-dim); margin-top:6px; }
+  .hist span{ white-space:nowrap; }
+  .gone .price{ color:var(--text-faint); }
+  .gone-tag{ font-size:10px; font-weight:700; letter-spacing:0.06em; color:var(--text-dim); background:#E2E8F0; padding:2px 6px; border-radius:4px; margin-left:8px; }
+  .d-sub{ margin:34px 0 4px; font-size:16px; font-family:'Sora', sans-serif; }
+  .d-subp{ margin:0 0 4px; font-size:13px; color:var(--text-dim); }
+  @media (max-width:1020px){ .card.drop{ grid-template-columns:1fr auto; } .card.drop .spark-wrap{ grid-column:1 / -1; grid-row:2; } .card.drop.gone .avg{ grid-column:1 / -1; grid-row:2; } }
   .tabs{ display:flex; gap:4px; border-bottom:1px solid var(--line); margin-top:4px; }
   .tabs a{ padding:14px 18px 12px; font-size:14px; font-weight:600; color:var(--text-dim); text-decoration:none; border-bottom:3px solid transparent; margin-bottom:-1px; }
   .tabs a:hover{ color:var(--text); }
@@ -167,12 +194,13 @@
 <div class="wrap">
   <div class="topbar">
     <div class="wordmark">Tec<span>Hugo</span></div>
-    <div class="topbar-meta">Atualizado a <b id="updated"></b></div>
+    <div class="topbar-meta">Atualizado a <b id="updated"></b><br><a class="refresh" href="https://claude.ai/code/session_01Eo2CQ9HQyZq6wG8T5EZgrd" target="_blank" rel="noopener" title="Abre a conversa no Claude para pedir uma nova recolha">↻ Pedir atualização</a></div>
   </div>
 
   <nav class="tabs" aria-label="Secções">
     <a href="#" id="tabAnuncios" class="on">Anúncios</a>
     <a href="#analise" id="tabAnalise">Análise</a>
+    <a href="#descidas" id="tabDescidas">Descidas</a>
     <a href="#qa" id="tabQa">Q&amp;A</a>
   </nav>
 
@@ -202,13 +230,37 @@
     <div style="text-align:center; padding:0 0 40px"><button class="toggle" id="anMore">Mostrar mais</button></div>
   </div>
 
+  <div id="viewDescidas" hidden>
+    <div class="mock-banner"><b>Exemplo de demonstração.</b> Os anúncios e preços desta página são inventados, para mostrar como vão aparecer as descidas de preço. O registo real começa na próxima atualização: as descidas aparecem a partir da segunda recolha.</div>
+    <div class="an-head">
+      <div>
+        <h2>Descidas de preço</h2>
+        <p>Anúncios que baixaram o preço desde que começaram a ser acompanhados, do maior desconto para o menor.</p>
+      </div>
+    </div>
+    <div class="stats" id="dStats"></div>
+    <div class="controls">
+      <div class="toolbar">
+        <div class="seg-lite" id="dPeriod">
+          <button data-v="7" class="on">Últimos 7 dias</button><button data-v="30">Últimos 30 dias</button><button data-v="all">Tudo</button>
+        </div>
+        <select id="dSort" aria-label="Ordenar"><option value="pct">Maior descida (%)</option><option value="eur">Maior descida (€)</option><option value="recent">Mais recente</option></select>
+        <div class="count"><b id="dCount">0</b>descidas</div>
+      </div>
+    </div>
+    <div class="list" id="dList"></div>
+    <h3 class="d-sub">Desapareceram desde a última recolha</h3>
+    <p class="d-subp">Anúncios que deixaram de aparecer no OLX: provavelmente foram vendidos. Ajudam a perceber a que preço as coisas saem.</p>
+    <div class="list" id="dGone"></div>
+  </div>
+
   <div id="viewQa" class="qa" hidden>
     <h2>Perguntas e respostas</h2>
     <p class="qa-intro">Tudo o que precisas de saber sobre o TecHugo: de onde vêm os dados, como são calculadas as médias e a pontuação, e o que ainda não faz.</p>
 
     <h3>Sobre o TecHugo</h3>
     <details open><summary>O que é o TecHugo?</summary><p>É uma lista de telemóveis e portáteis à venda no OLX.pt, num raio de 20 km de Odivelas. Para cada anúncio mostra o preço, o estado, se é negociável, se aceita retoma, se tem fatura, garantia ou danos, e se o preço está acima ou abaixo da média de anúncios parecidos.</p></details>
-    <details><summary>Que separadores existem?</summary><p><b>Anúncios</b>: a lista principal, com filtros e pesquisa. <b>Análise</b>: os melhores negócios ordenados por pontuação. <b>Q&amp;A</b>: esta página.</p></details>
+    <details><summary>Que separadores existem?</summary><p><b>Anúncios</b>: a lista principal, com filtros e pesquisa. <b>Análise</b>: os melhores negócios ordenados por pontuação. <b>Descidas</b>: anúncios que baixaram de preço. <b>Q&amp;A</b>: esta página.</p></details>
     <details><summary>Que zona e que categorias cobre?</summary><p>Odivelas e tudo o que o OLX considera num raio de 20 km (por exemplo Lisboa, Loures, Amadora, Oeiras, Almada, Sintra e Vila Franca de Xira). Só as categorias Telemóveis e Portáteis.</p></details>
 
     <h3>Dados</h3>
@@ -233,6 +285,11 @@
     <h3>Análise e pontuação</h3>
     <details><summary>Como é calculada a pontuação dos melhores negócios?</summary><p>Até 100 pontos: preço abaixo da média até 45 (40% ou mais abaixo dá os 45), estado até 25 (Novo 25, Recondicionado 18, Usado "como novo" 15, Usado 10), garantia 18 e fatura 12. Danos referidos na descrição tiram 15 pontos.</p></details>
     <details><summary>Que anúncios entram na Análise?</summary><p>Os que estão pelo menos 3% abaixo da média do seu modelo e têm o estado indicado (sem peças nem avarias). Inclui os anúncios da lista e os usados nas comparações.</p></details>
+
+    <h3>Descidas de preço</h3>
+    <details><summary>Como são registadas as descidas de preço?</summary><p>O OLX não mostra o histórico de preços, por isso o TecHugo guarda o preço de cada anúncio em cada atualização e compara com a anterior. Quando um preço desce, o anúncio aparece no separador <b>Descidas</b>, com o preço antigo, o novo, quanto baixou e um gráfico da evolução. Os anúncios que deixam de aparecer ficam em "Desapareceram" (provavelmente foram vendidos).</p></details>
+    <details><summary>Porque é que o separador Descidas diz "Exemplo de demonstração"?</summary><p>Porque o registo ainda não começou: para haver uma descida é preciso pelo menos duas recolhas. Até lá, a página mostra anúncios inventados só para se perceber como vai ficar.</p></details>
+    <details><summary>Para que serve o botão "Pedir atualização"?</summary><p>Abre a conversa no Claude onde o TecHugo é mantido, para pedir uma nova recolha dos anúncios. Só funciona para quem tem acesso a essa conversa. O site não se atualiza sozinho porque é estático: a recolha tem de ser feita a partir do browser, no computador do dono.</p></details>
 
     <h3>Filtros</h3>
     <details><summary>Como funcionam os filtros?</summary><p>Em cada filtro podes escolher um ou vários valores. Sem nenhum valor escolhido, ou com todos escolhidos, o filtro fica em "Todos" e não restringe nada. Com um ou mais valores (mas não todos), só aparecem os anúncios com um desses valores. Nos filtros Sim/Não, os anúncios "Não indicado" só aparecem quando o filtro está em "Todos".</p></details>
@@ -538,16 +595,92 @@ document.getElementById('anMore').addEventListener('click', () => { an.shown += 
 
 const fBar = makeFilterBar(document.getElementById('fBar'), ANUNCIOS_KEYS, state.sel, () => state.group && GROUPS[state.group] ? GROUPS[state.group].members : DATA.items, () => { state.page = 1; render(); }, document.getElementById('fClear'));
 
+// ---------- Descidas (exemplo com dados inventados) ----------
+const MOCK_TODAY = new Date('2026-12-09');
+const MOCK_DROPS = [
+  {device:'iPhone 14 Pro 128GB Roxo-escuro', type:'telemovel', estado:'Usado', loc:'Odivelas', avg:430, hist:[['2026-12-01',520],['2026-12-04',480],['2026-12-08',445]]},
+  {device:'Lenovo ThinkPad T14 Gen 2 i5 16GB', type:'portatil', estado:'Usado', loc:'Lumiar', avg:390, hist:[['2026-11-20',450],['2026-12-06',380]]},
+  {device:'Samsung Galaxy S24 256GB', type:'telemovel', estado:'Novo', loc:'Amadora', avg:610, hist:[['2026-12-02',690],['2026-12-07',640],['2026-12-09',600]]},
+  {device:'MacBook Air M2 8GB 256GB', type:'portatil', estado:'Usado', loc:'Loures', avg:760, hist:[['2026-11-18',850],['2026-11-27',800]]},
+  {device:'iPhone 13 128GB Meia-noite', type:'telemovel', estado:'Usado', loc:'Pontinha', avg:215, hist:[['2026-12-05',240],['2026-12-08',225]]},
+  {device:'HP EliteBook 840 G8 i5 16GB', type:'portatil', estado:'Recondicionado', loc:'Benfica', avg:360, hist:[['2026-11-10',420],['2026-11-21',395],['2026-11-26',370]]},
+  {device:'Xiaomi Redmi Note 13 Pro 256GB', type:'telemovel', estado:'Usado', loc:'Odivelas', avg:205, hist:[['2026-11-30',230],['2026-12-09',210]]},
+];
+const MOCK_GONE = [
+  {device:'iPhone 15 Pro 256GB Titânio Natural', type:'telemovel', estado:'Usado', loc:'Arroios', avg:569, last:530, days:6, lastSeen:'2026-12-08'},
+  {device:'Dell Latitude 7420 i7 16GB', type:'portatil', estado:'Usado', loc:'Oeiras', avg:410, last:380, days:12, lastSeen:'2026-12-07'},
+  {device:'Samsung Galaxy A54 128GB', type:'telemovel', estado:'Usado', loc:'Odivelas', avg:190, last:200, days:3, lastSeen:'2026-12-08'},
+];
+const fmtDay = (iso) => new Date(iso).toLocaleDateString('pt-PT', {day:'numeric', month:'short'}).replace('.', '');
+const daysAgo = (iso) => Math.round((MOCK_TODAY - new Date(iso)) / 864e5);
+const dState = {period:'7', sort:'pct'};
+function spark(hist){
+  const W = 230, H = 64, P = 6, ps = hist.map(h => h[1]), lo = Math.min(...ps), hi = Math.max(...ps);
+  const t0 = new Date(hist[0][0]), t1 = new Date(hist[hist.length - 1][0]), span = Math.max(1, t1 - t0);
+  const pts = hist.map(([d, p]) => [P + (new Date(d) - t0) / span * (W - 2 * P), P + (hi === lo ? 0.5 : (hi - p) / (hi - lo)) * (H - 2 * P - 10)]);
+  const step = pts.map(([x, y], k) => k ? `H${x.toFixed(1)}V${y.toFixed(1)}` : `M${x.toFixed(1)},${y.toFixed(1)}`).join('');
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" aria-hidden="true">
+    <path d="${step}" fill="none" stroke="var(--teal)" stroke-width="2"/>
+    ${pts.map(([x, y], k) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${k === pts.length - 1 ? 4 : 2.5}" fill="${k === pts.length - 1 ? 'var(--win)' : 'var(--teal)'}"/>`).join('')}
+  </svg>`;
+}
+function dropCard(m){
+  const first = m.hist[0][1], now = m.hist[m.hist.length - 1][1], diff = first - now, pct = Math.round(diff / first * 100);
+  const lastDrop = m.hist[m.hist.length - 1][0], n = m.hist.length - 1, vs = Math.round((now - m.avg) / m.avg * 100);
+  return `<div class="card drop">
+    <div>
+      <div class="type">${m.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
+      <div class="device">${esc(m.device)}</div>
+      <div class="meta">📍 ${esc(m.loc)} · ${esc(m.estado)} · a ser acompanhado há ${daysAgo(m.hist[0][0])} dias</div>
+      <div class="hist">${m.hist.map(([d, p]) => `<span>${fmtDay(d)}: <b>${eur(p)}</b></span>`).join(' → ')}</div>
+      <div class="avg">Média do modelo: <b>${eur(m.avg)}</b> · agora ${vs <= 0 ? `${Math.abs(vs)}% abaixo` : `${vs}% acima`}</div>
+    </div>
+    <div class="spark-wrap">${spark(m.hist)}<div class="spark-cap"><span>${fmtDay(m.hist[0][0])}</span><span>${n} ${n === 1 ? 'descida' : 'descidas'}</span><span>${fmtDay(lastDrop)}</span></div></div>
+    <div class="c-side">
+      <div class="was">${eur(first)}</div>
+      <div class="price">${eur(now)}</div>
+      <div class="drop-badge">↓ ${eur(diff)} (−${pct}%)<small>última descida ${daysAgo(lastDrop) === 0 ? 'hoje' : `há ${daysAgo(lastDrop)} ${daysAgo(lastDrop) === 1 ? 'dia' : 'dias'}`}</small></div>
+      <a href="#descidas" onclick="return false" style="color:var(--text-faint);cursor:default">Ver no OLX (exemplo)</a>
+    </div>
+  </div>`;
+}
+function renderDescidas(){
+  let list = MOCK_DROPS.filter(m => dState.period === 'all' || daysAgo(m.hist[m.hist.length - 1][0]) <= +dState.period);
+  const d = (m) => m.hist[0][1] - m.hist[m.hist.length - 1][1];
+  const p = (m) => d(m) / m.hist[0][1];
+  list = list.slice().sort(dState.sort === 'eur' ? (a, b) => d(b) - d(a) : dState.sort === 'recent' ? (a, b) => new Date(b.hist[b.hist.length - 1][0]) - new Date(a.hist[a.hist.length - 1][0]) : (a, b) => p(b) - p(a));
+  document.getElementById('dCount').textContent = list.length;
+  const total = list.reduce((s, m) => s + d(m), 0), best = list[0] ? Math.max(...list.map(p)) : 0;
+  document.getElementById('dStats').innerHTML = `
+    <div class="stat"><div class="stat-v">${list.length}</div><div class="stat-l">anúncios baixaram de preço</div></div>
+    <div class="stat"><div class="stat-v good">${list.length ? eur(Math.round(total / list.length)) : '—'}</div><div class="stat-l">descida média</div></div>
+    <div class="stat"><div class="stat-v good">${list.length ? '−' + Math.round(best * 100) + '%' : '—'}</div><div class="stat-l">maior descida</div></div>
+    <div class="stat"><div class="stat-v">${MOCK_GONE.length}</div><div class="stat-l">desapareceram (vendidos?)</div></div>`;
+  document.getElementById('dList').innerHTML = list.length ? list.map(dropCard).join('') : '<div class="empty">Nenhuma descida neste período.</div>';
+  document.getElementById('dGone').innerHTML = MOCK_GONE.map(m => `<div class="card drop gone">
+    <div><div class="type">${m.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div><div class="device">${esc(m.device)}<span class="gone-tag">SAIU</span></div>
+      <div class="meta">📍 ${esc(m.loc)} · ${esc(m.estado)} · esteve à venda ${m.days} dias · visto pela última vez a ${fmtDay(m.lastSeen)}</div></div>
+    <div class="avg">Média do modelo: <b>${eur(m.avg)}</b><br>Último preço ${m.last <= m.avg ? `${Math.round((m.avg - m.last) / m.avg * 100)}% abaixo` : `${Math.round((m.last - m.avg) / m.avg * 100)}% acima`} da média</div>
+    <div class="c-side"><div class="price">${eur(m.last)}</div><div class="stat-l">último preço pedido</div></div>
+  </div>`).join('');
+}
+document.getElementById('dPeriod').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  dState.period = b.dataset.v; document.querySelectorAll('#dPeriod button').forEach(x => x.classList.toggle('on', x === b)); renderDescidas();
+});
+document.getElementById('dSort').addEventListener('change', e => { dState.sort = e.target.value; renderDescidas(); });
+
 function setView(v){
+  if (v === 'descidas') renderDescidas();
   if (v === 'analise') renderAnalise();
-  for (const [id, view] of [['Anuncios','anuncios'], ['Analise','analise'], ['Qa','qa']]){
+  for (const [id, view] of [['Anuncios','anuncios'], ['Analise','analise'], ['Descidas','descidas'], ['Qa','qa']]){
     document.getElementById('view' + id).hidden = v !== view;
     document.getElementById('tab' + id).classList.toggle('on', v === view);
   }
-  document.title = ({analise:'Análise', qa:'Q&A'}[v] || 'Anúncios') + ' — TecHugo';
+  document.title = ({analise:'Análise', descidas:'Descidas', qa:'Q&A'}[v] || 'Anúncios') + ' — TecHugo';
 }
 function fromHash(){
-  if (location.hash === '#analise' || location.hash === '#qa'){ setView(location.hash.slice(1)); window.scrollTo(0, 0); return; }
+  if (['#analise', '#descidas', '#qa'].includes(location.hash)){ setView(location.hash.slice(1)); window.scrollTo(0, 0); return; }
   setView('anuncios');
   const h = new URLSearchParams(location.hash.slice(1));
   openGroup(h.get('media'), h.get('de'));
