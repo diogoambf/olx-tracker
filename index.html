@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#F4F6F9">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --void:#F4F6F9; --panel:#FFFFFF; --panel-2:#FFFFFF; --line:#E2E8F0;
@@ -18,12 +18,12 @@
   html,body{margin:0;padding:0;}
   body{
     background:var(--void);
-    color:var(--text); font-family:'IBM Plex Sans', sans-serif; min-height:100vh;
+    color:var(--text); font-family:'Manrope', sans-serif; min-height:100vh;
   }
   .wrap{ max-width:1180px; margin:0 auto; padding:0 clamp(16px,4vw,40px); }
 
   .topbar{ display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:36px 0 10px; }
-  .wordmark{ font-family:'Bebas Neue', sans-serif; font-size:40px; letter-spacing:0.02em; line-height:1; }
+  .wordmark{ font-family:'Sora', sans-serif; font-weight:700; font-size:34px; letter-spacing:-0.01em; line-height:1; }
   .wordmark span{ color:var(--teal); }
   .topbar-meta{ text-align:right; color:var(--text-dim); font-size:13px; line-height:1.6; }
   .topbar-meta b{ color:var(--gold); font-weight:600; }
@@ -42,7 +42,7 @@
   input[type=search]{ border:1px solid var(--line); border-radius:6px; cursor:text; flex:1; min-width:180px; color:var(--text); }
   input[type=search]:focus, select:focus{ outline:1px solid var(--teal); }
   .count{ font-size:12.5px; color:var(--text-dim); margin-left:auto; }
-  .count b{ color:var(--teal); font-family:'Bebas Neue', sans-serif; font-size:17px; font-weight:400; margin-right:3px; }
+  .count b{ color:var(--teal); font-family:'Sora', sans-serif; font-size:15px; font-weight:700; margin-right:4px; }
 
   .list{ display:flex; flex-direction:column; gap:10px; padding:22px 0 18px; }
   .card.card-row{ display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,2fr) 160px; gap:22px; align-items:center; }
@@ -56,10 +56,10 @@
   a.avg-link:hover{ color:var(--teal); border-bottom-color:var(--teal); }
   a.avg-link:hover b{ color:var(--teal); }
   .group-banner{ display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; margin-top:20px; padding:16px 18px; background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--teal); border-radius:0 10px 10px 0; }
-  .group-banner h2{ margin:0 0 4px; font-size:17px; font-weight:700; }
+  .group-banner h2{ margin:0 0 4px; font-size:17px; font-weight:700; font-family:'Sora', sans-serif; }
   .group-banner p{ margin:0; font-size:12.5px; color:var(--text-dim); }
-  .group-banner .big{ font-family:'Bebas Neue', sans-serif; font-size:30px; color:var(--gold); line-height:1; text-align:right; }
-  .group-banner .big small{ display:block; font-family:'IBM Plex Sans', sans-serif; font-size:11px; color:var(--text-faint); }
+  .group-banner .big{ font-family:'Sora', sans-serif; font-weight:700; font-size:26px; color:var(--gold); line-height:1; text-align:right; }
+  .group-banner .big small{ display:block; font-family:'Manrope', sans-serif; font-weight:500; font-size:11px; color:var(--text-faint); margin-top:4px; }
   .tabs{ display:flex; gap:4px; border-bottom:1px solid var(--line); margin-top:4px; }
   .tabs a{ padding:14px 18px 12px; font-size:14px; font-weight:600; color:var(--text-dim); text-decoration:none; border-bottom:3px solid transparent; margin-bottom:-1px; }
   .tabs a:hover{ color:var(--text); }
@@ -71,14 +71,14 @@
   .placeholder li{ background:var(--panel); border:1px dashed var(--gold-dim); border-radius:10px; padding:16px; font-size:13px; color:var(--text-dim); }
   .placeholder li b{ display:block; color:var(--text); font-size:14px; margin-bottom:4px; }
   .an-head{ display:flex; justify-content:space-between; align-items:flex-start; gap:20px; flex-wrap:wrap; padding:26px 0 6px; }
-  .an-head h2{ margin:0 0 6px; font-size:20px; }
+  .an-head h2{ margin:0 0 6px; font-size:20px; font-family:'Sora', sans-serif; font-weight:700; }
   .an-head p{ margin:0; color:var(--text-dim); font-size:13.5px; max-width:560px; line-height:1.5; }
   .how{ background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 14px; font-size:12.5px; color:var(--text-dim); max-width:420px; }
   .how summary{ cursor:pointer; color:var(--teal); font-weight:600; }
   .how ul{ margin:10px 0 2px; padding-left:18px; line-height:1.6; }
   .how b{ color:var(--text); }
   .rank{ display:flex; align-items:center; gap:10px; margin-bottom:8px; flex-wrap:wrap; }
-  .rank-n{ font-family:'Bebas Neue', sans-serif; font-size:22px; color:var(--text-faint); line-height:1; }
+  .rank-n{ font-family:'Sora', sans-serif; font-weight:700; font-size:18px; color:var(--text-faint); line-height:1; }
   .score{ font-size:12px; font-weight:700; color:#FFFFFF; background:var(--teal); padding:3px 8px; border-radius:5px; }
   .pts{ display:flex; flex-wrap:wrap; gap:5px; }
   .pts span{ font-size:10.5px; font-weight:600; color:var(--win); background:rgba(4,120,87,0.08); border:1px solid rgba(4,120,87,0.18); padding:2px 6px; border-radius:4px; }
@@ -113,8 +113,8 @@
   .card-top{ display:flex; justify-content:space-between; gap:10px; align-items:flex-start; }
   .type{ font-size:10.5px; letter-spacing:0.08em; font-weight:700; color:var(--text-faint); margin-bottom:5px; }
   .device{ font-size:15px; font-weight:600; line-height:1.35; }
-  .price{ font-family:'Bebas Neue', sans-serif; font-size:28px; color:var(--gold); line-height:1; white-space:nowrap; }
-  .price.trade{ color:var(--teal); font-size:22px; }
+  .price{ font-family:'Sora', sans-serif; font-weight:700; font-size:23px; letter-spacing:-0.01em; color:var(--gold); line-height:1; white-space:nowrap; }
+  .price.trade{ color:var(--teal); font-size:19px; }
 
   .facts{ display:grid; grid-template-columns:repeat(5, 1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:7px; overflow:hidden; }
   .fact{ padding:9px 10px; background:#F8FAFC; }
@@ -136,7 +136,7 @@
 <body>
 <div class="wrap">
   <div class="topbar">
-    <div class="wordmark">TEC<span>HUGO</span></div>
+    <div class="wordmark">Tec<span>Hugo</span></div>
     <div class="topbar-meta">Odivelas <b>+20 km</b> · Telemóveis e portáteis<br>Recolhido a <b id="updated"></b></div>
   </div>
 
