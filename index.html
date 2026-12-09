@@ -3,23 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <title>TecHugo — Odivelas +20 km</title>
+<meta name="theme-color" content="#F4F6F9">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --void:#0A0E16; --panel:#111827; --panel-2:#151E30; --line:#232F45;
-    --gold:#C9AA71; --gold-dim:#8A7550; --teal:#0AC8B9;
-    --win:#5CC9A0; --loss:#C7565B; --warn:#D9A441;
-    --text:#E9E7E1; --text-dim:#8791A3; --text-faint:#565F72;
+    --void:#F4F6F9; --panel:#FFFFFF; --panel-2:#FFFFFF; --line:#E2E8F0;
+    --gold:#2563EB; --gold-dim:#93B4F5; --teal:#2563EB;
+    --win:#047857; --loss:#B91C1C; --warn:#B45309;
+    --text:#0F172A; --text-dim:#475569; --text-faint:#64748B;
   }
   *{box-sizing:border-box;}
   html,body{margin:0;padding:0;}
   body{
-    background:
-      radial-gradient(1200px 600px at 15% -10%, rgba(10,200,185,0.06), transparent),
-      radial-gradient(1000px 500px at 100% 0%, rgba(201,170,113,0.05), transparent),
-      var(--void);
+    background:var(--void);
     color:var(--text); font-family:'IBM Plex Sans', sans-serif; min-height:100vh;
   }
   .wrap{ max-width:1180px; margin:0 auto; padding:0 clamp(16px,4vw,40px); }
@@ -37,9 +35,9 @@
     border:none; padding:8px 12px; cursor:pointer;
   }
   .seg button + button{ border-left:1px solid var(--line); }
-  .seg button.on{ background:var(--teal); color:var(--void); font-weight:600; }
+  .seg button.on{ background:var(--teal); color:#FFFFFF; font-weight:600; }
   .toggle{ border:1px solid var(--line); border-radius:6px; }
-  .toggle.on{ background:rgba(10,200,185,0.14); color:var(--teal); border-color:var(--teal); }
+  .toggle.on{ background:rgba(37,99,235,0.10); color:var(--teal); border-color:var(--teal); }
   select{ border:1px solid var(--line); border-radius:6px; }
   input[type=search]{ border:1px solid var(--line); border-radius:6px; cursor:text; flex:1; min-width:180px; color:var(--text); }
   input[type=search]:focus, select:focus{ outline:1px solid var(--teal); }
@@ -52,7 +50,7 @@
     display:flex; flex-direction:column; gap:12px;
     background:linear-gradient(180deg, var(--panel-2), var(--panel));
     border:1px solid var(--line); border-radius:10px; padding:18px;
-    clip-path:polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+    box-shadow:0 1px 2px rgba(15,23,42,0.05);
   }
   .card-top{ display:flex; justify-content:space-between; gap:10px; align-items:flex-start; }
   .type{ font-size:10.5px; letter-spacing:0.08em; font-weight:700; color:var(--text-faint); margin-bottom:5px; }
@@ -61,12 +59,12 @@
   .price.trade{ color:var(--teal); font-size:22px; }
 
   .facts{ display:grid; grid-template-columns:repeat(3, 1fr); border:1px solid var(--line); border-radius:7px; overflow:hidden; }
-  .fact{ padding:9px 10px; background:rgba(0,0,0,0.18); }
+  .fact{ padding:9px 10px; background:#F8FAFC; }
   .fact + .fact{ border-left:1px solid var(--line); }
   .fact-label{ font-size:9.5px; letter-spacing:0.07em; color:var(--text-faint); margin-bottom:4px; }
   .fact-value{ font-size:12.5px; font-weight:600; }
   .yes{ color:var(--win); } .no{ color:var(--loss); } .unk{ color:var(--text-faint); font-weight:500; }
-  .st-novo{ color:var(--teal); } .st-usado{ color:var(--text); } .st-recon{ color:var(--gold); } .st-pecas{ color:var(--loss); }
+  .st-novo{ color:var(--teal); } .st-usado{ color:var(--text); } .st-recon{ color:var(--warn); } .st-pecas{ color:var(--loss); }
 
   .card-foot{ display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:11.5px; color:var(--text-faint); margin-top:auto; }
   .card-foot a{ color:var(--teal); text-decoration:none; font-weight:600; white-space:nowrap; }
