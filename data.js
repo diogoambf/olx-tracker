@@ -1,5 +1,5 @@
 window.OLX_DATA = {
- "updated": "9 dez 2026, 01:35",
+ "updated": "9 dez 2026, 02:40",
  "items": [
   {
    "type": "telemovel",
@@ -21,7 +21,9 @@ window.OLX_DATA = {
     "n": 3,
     "pct": -2,
     "g": "telemovel-vivo-x500-pro-max"
-   }
+   },
+   "seller": "Ferreira",
+   "sellerId": "121264164"
   },
   {
    "type": "telemovel",
@@ -43,7 +45,9 @@ window.OLX_DATA = {
     "n": 7,
     "pct": -25,
     "g": "telemovel-iphone-xr-128gb"
-   }
+   },
+   "seller": "Oleksandr",
+   "sellerId": "449480984"
   },
   {
    "type": "telemovel",
@@ -65,7 +69,9 @@ window.OLX_DATA = {
     "n": 3,
     "pct": 1,
     "g": "telemovel-iphone-18-pro-512gb"
-   }
+   },
+   "seller": "NexoratechP",
+   "sellerId": "450524969"
   },
   {
    "type": "telemovel",
@@ -80,7 +86,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Penha De França",
    "date": "Hoje, 01:15",
-   "url": "https://www.olx.pt/d/anuncio/oppo-a74-128-gb-para-peas-IDJE36Q.html"
+   "url": "https://www.olx.pt/d/anuncio/oppo-a74-128-gb-para-peas-IDJE36Q.html",
+   "seller": "Miguel",
+   "sellerId": "258994741"
   },
   {
    "type": "telemovel",
@@ -95,7 +103,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Porto Salvo",
    "date": "Hoje, 01:05",
-   "url": "https://www.olx.pt/d/anuncio/promo-natal-oppo-a94-5g-128gb-11gb-ram-acessrios-pack-IDICKP7.html"
+   "url": "https://www.olx.pt/d/anuncio/promo-natal-oppo-a94-5g-128gb-11gb-ram-acessrios-pack-IDICKP7.html",
+   "seller": "Henrique",
+   "sellerId": "8642883"
   },
   {
    "type": "telemovel",
@@ -117,7 +127,9 @@ window.OLX_DATA = {
     "n": 10,
     "pct": 14,
     "g": "telemovel-iphone-13-pro-128gb"
-   }
+   },
+   "seller": "Pll",
+   "sellerId": "449268186"
   },
   {
    "type": "telemovel",
@@ -139,7 +151,9 @@ window.OLX_DATA = {
     "n": 10,
     "pct": 27,
     "g": "telemovel-iphone-12-pro-128gb"
-   }
+   },
+   "seller": "Pll",
+   "sellerId": "449268186"
   },
   {
    "type": "telemovel",
@@ -161,7 +175,9 @@ window.OLX_DATA = {
     "n": 4,
     "pct": -5,
     "g": "telemovel-redmi-note-12-128gb"
-   }
+   },
+   "seller": "Rita Alves",
+   "sellerId": "268407466"
   },
   {
    "type": "telemovel",
@@ -176,7 +192,9 @@ window.OLX_DATA = {
    "note": "Bateria 86%",
    "location": "Loures",
    "date": "Hoje, 00:37",
-   "url": "https://www.olx.pt/d/anuncio/iphone-13-venda-ou-troca-IDJlB82.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-13-venda-ou-troca-IDJlB82.html",
+   "seller": "olx",
+   "sellerId": "140404703"
   },
   {
    "type": "telemovel",
@@ -191,7 +209,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Corroios",
    "date": "Hoje, 00:26",
-   "url": "https://www.olx.pt/d/anuncio/xiaomi-mi-a2-lite-display-deixou-de-funcionar-IDIPzGe.html"
+   "url": "https://www.olx.pt/d/anuncio/xiaomi-mi-a2-lite-display-deixou-de-funcionar-IDIPzGe.html",
+   "seller": "Miguel",
+   "sellerId": "2260724"
   },
   {
    "type": "telemovel",
@@ -213,7 +233,9 @@ window.OLX_DATA = {
     "n": 15,
     "pct": 1,
     "g": "telemovel-samsung-galaxy-s23-ultra"
-   }
+   },
+   "seller": "Selma Sofia",
+   "sellerId": "26421993"
   },
   {
    "type": "telemovel",
@@ -235,7 +257,9 @@ window.OLX_DATA = {
     "n": 33,
     "pct": -19,
     "g": "telemovel-iphone-16-pro-max"
-   }
+   },
+   "seller": "larasilvat06",
+   "sellerId": "434899593"
   },
   {
    "type": "telemovel",
@@ -257,7 +281,9 @@ window.OLX_DATA = {
     "n": 9,
     "pct": 58,
     "g": "telemovel-iphone-15-pro-256gb"
-   }
+   },
+   "seller": "bruno.2025",
+   "sellerId": "449332455"
   },
   {
    "type": "telemovel",
@@ -272,7 +298,9 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\"",
    "location": "Baixa Da Banheira E Vale Da Amoreira",
    "date": "21 novembro",
-   "url": "https://www.olx.pt/d/anuncio/xiaomi-poco-x8-pro-max-IDJIUlD.html"
+   "url": "https://www.olx.pt/d/anuncio/xiaomi-poco-x8-pro-max-IDJIUlD.html",
+   "seller": "Emanuel Ribeiro",
+   "sellerId": "21725551"
   },
   {
    "type": "telemovel",
@@ -294,7 +322,9 @@ window.OLX_DATA = {
     "n": 4,
     "pct": -21,
     "g": "telemovel-xiaomi-15t-pro-1tb"
-   }
+   },
+   "seller": "Ricardo",
+   "sellerId": "363884641"
   },
   {
    "type": "telemovel",
@@ -316,7 +346,9 @@ window.OLX_DATA = {
     "n": 4,
     "pct": -3,
     "g": "telemovel-iphone-17-air-256gb"
-   }
+   },
+   "seller": "Antonio iPhones | Compra e Venda",
+   "sellerId": "449381848"
   },
   {
    "type": "telemovel",
@@ -338,7 +370,9 @@ window.OLX_DATA = {
     "n": 7,
     "pct": 46,
     "g": "telemovel-iphone-15-pro-max-512gb"
-   }
+   },
+   "seller": "bruno.2025",
+   "sellerId": "449332455"
   },
   {
    "type": "telemovel",
@@ -353,7 +387,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Corroios",
    "date": "Hoje, 00:04",
-   "url": "https://www.olx.pt/d/anuncio/samsung-galaxy-s6-para-peas-e-muitas-capas-IDIPzF2.html"
+   "url": "https://www.olx.pt/d/anuncio/samsung-galaxy-s6-para-peas-e-muitas-capas-IDIPzF2.html",
+   "seller": "Miguel",
+   "sellerId": "2260724"
   },
   {
    "type": "telemovel",
@@ -375,7 +411,9 @@ window.OLX_DATA = {
     "n": 9,
     "pct": 9,
     "g": "telemovel-iphone-16-pro-256gb"
-   }
+   },
+   "seller": "Luís",
+   "sellerId": "248620702"
   },
   {
    "type": "telemovel",
@@ -397,7 +435,9 @@ window.OLX_DATA = {
     "n": 5,
     "pct": -4,
     "g": "telemovel-iphone-17-pro-max-1tb"
-   }
+   },
+   "seller": "srthiagopadua",
+   "sellerId": "433870671"
   },
   {
    "type": "telemovel",
@@ -419,7 +459,9 @@ window.OLX_DATA = {
     "n": 12,
     "pct": -4,
     "g": "telemovel-iphone-16-128gb"
-   }
+   },
+   "seller": "Eduarda Barreto",
+   "sellerId": "203212009"
   },
   {
    "type": "telemovel",
@@ -441,7 +483,9 @@ window.OLX_DATA = {
     "n": 10,
     "pct": 14,
     "g": "telemovel-iphone-13-pro-128gb"
-   }
+   },
+   "seller": "ANN",
+   "sellerId": "449264347"
   },
   {
    "type": "telemovel",
@@ -463,7 +507,9 @@ window.OLX_DATA = {
     "n": 29,
     "pct": 50,
     "g": "telemovel-iphone-13"
-   }
+   },
+   "seller": "Carl",
+   "sellerId": "286756611"
   },
   {
    "type": "telemovel",
@@ -485,7 +531,9 @@ window.OLX_DATA = {
     "n": 4,
     "pct": 34,
     "g": "telemovel-iphone-6-64gb"
-   }
+   },
+   "seller": "Pedro",
+   "sellerId": "263835990"
   },
   {
    "type": "telemovel",
@@ -507,7 +555,9 @@ window.OLX_DATA = {
     "n": 9,
     "pct": -6,
     "g": "telemovel-iphone-17-pro-256gb"
-   }
+   },
+   "seller": "Beatriz",
+   "sellerId": "246029932"
   },
   {
    "type": "telemovel",
@@ -529,7 +579,9 @@ window.OLX_DATA = {
     "n": 8,
     "pct": -10,
     "g": "telemovel-redmi-note-11"
-   }
+   },
+   "seller": "Jason",
+   "sellerId": "10967167"
   },
   {
    "type": "telemovel",
@@ -551,7 +603,9 @@ window.OLX_DATA = {
     "n": 8,
     "pct": 20,
     "g": "telemovel-iphone-13-256gb"
-   }
+   },
+   "seller": "matheus.f",
+   "sellerId": "301809654"
   },
   {
    "type": "telemovel",
@@ -573,7 +627,9 @@ window.OLX_DATA = {
     "n": 19,
     "pct": -11,
     "g": "telemovel-iphone-18-pro-256gb"
-   }
+   },
+   "seller": "Amorim",
+   "sellerId": "27410323"
   },
   {
    "type": "telemovel",
@@ -595,7 +651,9 @@ window.OLX_DATA = {
     "n": 4,
     "pct": -9,
     "g": "telemovel-iphone-xs-max-64gb"
-   }
+   },
+   "seller": "Oleksandr",
+   "sellerId": "449480984"
   },
   {
    "type": "telemovel",
@@ -617,7 +675,9 @@ window.OLX_DATA = {
     "n": 10,
     "pct": -9,
     "g": "telemovel-iphone-12-pro-128gb"
-   }
+   },
+   "seller": "Guilherme Coimbra",
+   "sellerId": "12135890"
   },
   {
    "type": "telemovel",
@@ -632,7 +692,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Póvoa De Santa Iria E Forte Da Casa",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/telemvel-ccit-s26-ultra-1tb-IDJHkfx.html"
+   "url": "https://www.olx.pt/d/anuncio/telemvel-ccit-s26-ultra-1tb-IDJHkfx.html",
+   "seller": "Inovação Digital",
+   "sellerId": "339090231"
   },
   {
    "type": "telemovel",
@@ -654,7 +716,9 @@ window.OLX_DATA = {
     "n": 29,
     "pct": -18,
     "g": "telemovel-iphone-duo-256gb"
-   }
+   },
+   "seller": "Bapt",
+   "sellerId": "449951966"
   },
   {
    "type": "telemovel",
@@ -676,7 +740,9 @@ window.OLX_DATA = {
     "n": 4,
     "pct": 173,
     "g": "telemovel-iphone-se-2020-64gb"
-   }
+   },
+   "seller": "Antonio Durao",
+   "sellerId": "76358258"
   },
   {
    "type": "telemovel",
@@ -698,7 +764,9 @@ window.OLX_DATA = {
     "n": 28,
     "pct": -6,
     "g": "telemovel-iphone-18-pro-max-256gb"
-   }
+   },
+   "seller": "Bapt",
+   "sellerId": "449951966"
   },
   {
    "type": "telemovel",
@@ -713,7 +781,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Amora",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/smartphone-tcl-305-azul-3-camaras-IDJKPU2.html"
+   "url": "https://www.olx.pt/d/anuncio/smartphone-tcl-305-azul-3-camaras-IDJKPU2.html",
+   "seller": "Rik",
+   "sellerId": "251386761"
   },
   {
    "type": "telemovel",
@@ -735,7 +805,9 @@ window.OLX_DATA = {
     "n": 26,
     "pct": 35,
     "g": "telemovel-iphone-12-pro"
-   }
+   },
+   "seller": "Neiva",
+   "sellerId": "10659283"
   },
   {
    "type": "telemovel",
@@ -750,7 +822,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Amora",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/alcatel-onetoch-pix-IDJb3eG.html"
+   "url": "https://www.olx.pt/d/anuncio/alcatel-onetoch-pix-IDJb3eG.html",
+   "seller": "Ana Filipa",
+   "sellerId": "406253135"
   },
   {
    "type": "telemovel",
@@ -772,7 +846,9 @@ window.OLX_DATA = {
     "n": 29,
     "pct": 0,
     "g": "telemovel-iphone-duo-256gb"
-   }
+   },
+   "seller": "Ferreira",
+   "sellerId": "121264164"
   },
   {
    "type": "telemovel",
@@ -787,7 +863,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Águas Livres",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/samsung-j5-para-peas-visor-bom-as-vezes-acende-outras-no-IDJrT1A.html"
+   "url": "https://www.olx.pt/d/anuncio/samsung-j5-para-peas-visor-bom-as-vezes-acende-outras-no-IDJrT1A.html",
+   "seller": "mario",
+   "sellerId": "20614679"
   },
   {
    "type": "telemovel",
@@ -809,7 +887,9 @@ window.OLX_DATA = {
     "n": 28,
     "pct": -6,
     "g": "telemovel-iphone-18-pro-max-256gb"
-   }
+   },
+   "seller": "Ferreira",
+   "sellerId": "121264164"
   },
   {
    "type": "telemovel",
@@ -831,7 +911,9 @@ window.OLX_DATA = {
     "n": 44,
     "pct": -8,
     "g": "telemovel-iphone-18-pro-max"
-   }
+   },
+   "seller": "Carlos Araujo",
+   "sellerId": "175921221"
   },
   {
    "type": "telemovel",
@@ -853,7 +935,9 @@ window.OLX_DATA = {
     "n": 6,
     "pct": 2,
     "g": "telemovel-samsung-galaxy-z-fold-6"
-   }
+   },
+   "seller": "Pedro Faria",
+   "sellerId": "417814036"
   },
   {
    "type": "telemovel",
@@ -875,7 +959,9 @@ window.OLX_DATA = {
     "n": 9,
     "pct": 32,
     "g": "telemovel-iphone-15-pro-256gb"
-   }
+   },
+   "seller": "Américo Tavares",
+   "sellerId": "3094305"
   },
   {
    "type": "telemovel",
@@ -890,7 +976,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Arroios",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/smartphone-xiaomi-redmi-a7-pro-4gb-128gb-IDJK0Jz.html"
+   "url": "https://www.olx.pt/d/anuncio/smartphone-xiaomi-redmi-a7-pro-4gb-128gb-IDJK0Jz.html",
+   "seller": "Silva",
+   "sellerId": "307242939"
   },
   {
    "type": "telemovel",
@@ -912,7 +1000,9 @@ window.OLX_DATA = {
     "n": 5,
     "pct": -29,
     "g": "telemovel-iphone-14-plus-256gb"
-   }
+   },
+   "seller": "duartebtl",
+   "sellerId": "378091948"
   },
   {
    "type": "telemovel",
@@ -934,7 +1024,9 @@ window.OLX_DATA = {
     "n": 14,
     "pct": -10,
     "g": "telemovel-iphone-17-256gb"
-   }
+   },
+   "seller": "Pedro",
+   "sellerId": "450192260"
   },
   {
    "type": "telemovel",
@@ -956,7 +1048,9 @@ window.OLX_DATA = {
     "n": 4,
     "pct": -21,
     "g": "telemovel-xiaomi-17t-pro"
-   }
+   },
+   "seller": "Vergílio ",
+   "sellerId": "730749"
   },
   {
    "type": "telemovel",
@@ -978,7 +1072,9 @@ window.OLX_DATA = {
     "n": 14,
     "pct": -8,
     "g": "telemovel-iphone-13-128gb"
-   }
+   },
+   "seller": "Brus",
+   "sellerId": "450147727"
   },
   {
    "type": "telemovel",
@@ -1000,7 +1096,9 @@ window.OLX_DATA = {
     "n": 30,
     "pct": -4,
     "g": "telemovel-iphone-14-pro-max"
-   }
+   },
+   "seller": "Ana Santos",
+   "sellerId": "450464753"
   },
   {
    "type": "telemovel",
@@ -1022,7 +1120,9 @@ window.OLX_DATA = {
     "n": 11,
     "pct": 70,
     "g": "telemovel-samsung-galaxy-a22"
-   }
+   },
+   "seller": "Miguel",
+   "sellerId": "9302254"
   },
   {
    "type": "telemovel",
@@ -1044,7 +1144,9 @@ window.OLX_DATA = {
     "n": 10,
     "pct": 3,
     "g": "telemovel-iphone-12-128gb"
-   }
+   },
+   "seller": "ml28",
+   "sellerId": "450240520"
   },
   {
    "type": "telemovel",
@@ -1066,7 +1168,9 @@ window.OLX_DATA = {
     "n": 5,
     "pct": -9,
     "g": "telemovel-oppo-a17"
-   }
+   },
+   "seller": "lopes525",
+   "sellerId": "353823067"
   },
   {
    "type": "portatil",
@@ -1088,7 +1192,9 @@ window.OLX_DATA = {
     "n": 11,
     "pct": -20,
     "g": "portatil-hp-elitebook-830"
-   }
+   },
+   "seller": "Gisela",
+   "sellerId": "155371531"
   },
   {
    "type": "portatil",
@@ -1103,7 +1209,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Amora",
    "date": "06 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/dell-precision-7530-i7-8365u-16gb-ram-512gb-nvme-nvidia-quadro-4gb-w11-pro-IDJpQJ6.html"
+   "url": "https://www.olx.pt/d/anuncio/dell-precision-7530-i7-8365u-16gb-ram-512gb-nvme-nvidia-quadro-4gb-w11-pro-IDJpQJ6.html",
+   "seller": "Gadgets &amp; Coisas",
+   "sellerId": "8290018"
   },
   {
    "type": "portatil",
@@ -1125,7 +1233,9 @@ window.OLX_DATA = {
     "n": 10,
     "pct": 36,
     "g": "portatil-hp-elitebook-850"
-   }
+   },
+   "seller": "JPCM",
+   "sellerId": "9791351"
   },
   {
    "type": "portatil",
@@ -1140,7 +1250,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Montijo",
    "date": "Hoje, 01:00",
-   "url": "https://www.olx.pt/d/anuncio/toshiba-nb500-108-IDHYvPx.html"
+   "url": "https://www.olx.pt/d/anuncio/toshiba-nb500-108-IDHYvPx.html",
+   "seller": "Marco",
+   "sellerId": "10507777"
   },
   {
    "type": "portatil",
@@ -1155,7 +1267,9 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\" · teclado qwerty",
    "location": "Póvoa De Santo Adrião E Olival Basto",
    "date": "Hoje, 00:49",
-   "url": "https://www.olx.pt/d/anuncio/msi-gf63-thin-11-core-i7-16gb-ssd-512gb-nvidia-geforce-rtx-3050-qwerty-IDIVoiH.html"
+   "url": "https://www.olx.pt/d/anuncio/msi-gf63-thin-11-core-i7-16gb-ssd-512gb-nvidia-geforce-rtx-3050-qwerty-IDIVoiH.html",
+   "seller": "Daniel Carvalho",
+   "sellerId": "173802778"
   },
   {
    "type": "portatil",
@@ -1170,7 +1284,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Sacavém E Prior Velho",
    "date": "Hoje, 00:20",
-   "url": "https://www.olx.pt/d/anuncio/notbook-asus-vivobook-IDJDhT4.html"
+   "url": "https://www.olx.pt/d/anuncio/notbook-asus-vivobook-IDJDhT4.html",
+   "seller": "Lucas",
+   "sellerId": "210758546"
   },
   {
    "type": "portatil",
@@ -1185,7 +1301,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Alto Do Seixalinho, Santo André E Verderena",
    "date": "Hoje, 00:19",
-   "url": "https://www.olx.pt/d/anuncio/acer-timelinex-3820tg-i7-ssd-500gb-crucial-8gb-ram-bateria-nova-IDJieO4.html"
+   "url": "https://www.olx.pt/d/anuncio/acer-timelinex-3820tg-i7-ssd-500gb-crucial-8gb-ram-bateria-nova-IDJieO4.html",
+   "seller": "António",
+   "sellerId": "2712715"
   },
   {
    "type": "portatil",
@@ -1200,7 +1318,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Algés, Linda-A-Velha E Cruz Quebrada-Dafundo",
    "date": "Hoje, 00:15",
-   "url": "https://www.olx.pt/d/anuncio/troco-macbook-pro-apple-preto-novo-por-crf-kxf-rmz-matriculada-IDIPzFM.html"
+   "url": "https://www.olx.pt/d/anuncio/troco-macbook-pro-apple-preto-novo-por-crf-kxf-rmz-matriculada-IDIPzFM.html",
+   "seller": "Altino",
+   "sellerId": "155329685"
   },
   {
    "type": "portatil",
@@ -1215,7 +1335,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "São Domingos de Benfica",
    "date": "Hoje, 00:01",
-   "url": "https://www.olx.pt/d/anuncio/macbook-pro-13-2018-touchbar-256gb-IDICKJX.html"
+   "url": "https://www.olx.pt/d/anuncio/macbook-pro-13-2018-touchbar-256gb-IDICKJX.html",
+   "seller": "Pedro",
+   "sellerId": "263835990"
   },
   {
    "type": "portatil",
@@ -1237,7 +1359,9 @@ window.OLX_DATA = {
     "n": 15,
     "pct": 11,
     "g": "portatil-acer-aspire-3"
-   }
+   },
+   "seller": "Alexandre",
+   "sellerId": "330833703"
   },
   {
    "type": "portatil",
@@ -1252,7 +1376,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Corroios",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-u330-processador-i7-4500-display-14-IDJfKq5.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-u330-processador-i7-4500-display-14-IDJfKq5.html",
+   "seller": "António",
+   "sellerId": "21197665"
   },
   {
    "type": "portatil",
@@ -1267,7 +1393,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Ericeira",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/mac-book-pro-novo-IDJKQ1i.html"
+   "url": "https://www.olx.pt/d/anuncio/mac-book-pro-novo-IDJKQ1i.html",
+   "seller": "Marco",
+   "sellerId": "83934236"
   },
   {
    "type": "portatil",
@@ -1289,7 +1417,9 @@ window.OLX_DATA = {
     "n": 3,
     "pct": 45,
     "g": "portatil-dell-latitude-5440"
-   }
+   },
+   "seller": "James PC",
+   "sellerId": "9791351"
   },
   {
    "type": "portatil",
@@ -1311,7 +1441,9 @@ window.OLX_DATA = {
     "n": 7,
     "pct": -32,
     "g": "portatil-lenovo-thinkbook-14"
-   }
+   },
+   "seller": "Gisela",
+   "sellerId": "155371531"
   },
   {
    "type": "portatil",
@@ -1333,7 +1465,9 @@ window.OLX_DATA = {
     "n": 5,
     "pct": 22,
     "g": "portatil-lenovo-thinkpad-l13"
-   }
+   },
+   "seller": "James PC",
+   "sellerId": "9791351"
   },
   {
    "type": "portatil",
@@ -1348,7 +1482,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Queluz E Belas",
    "date": "07 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkpad-p16-i7-12800hx-16-24cores-64g-ram-ddr5-ssd-nvme-1tb-rtx-a2000-8gb-IDJoVAk.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkpad-p16-i7-12800hx-16-24cores-64g-ram-ddr5-ssd-nvme-1tb-rtx-a2000-8gb-IDJoVAk.html",
+   "seller": "James PC",
+   "sellerId": "9791351"
   },
   {
    "type": "portatil",
@@ -1363,7 +1499,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Alvalade",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-ideapad-l340-15iwl-81lg-IDIuQEP.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-ideapad-l340-15iwl-81lg-IDIuQEP.html",
+   "seller": "Mariia",
+   "sellerId": "261058459"
   },
   {
    "type": "portatil",
@@ -1378,7 +1516,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Olivais",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/porttil-toshiba-amd-4gb-ram-500gb-disco-IDGlN1u.html"
+   "url": "https://www.olx.pt/d/anuncio/porttil-toshiba-amd-4gb-ram-500gb-disco-IDGlN1u.html",
+   "seller": "Tiago",
+   "sellerId": "10339233"
   },
   {
    "type": "portatil",
@@ -1393,7 +1533,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Olivais",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-yoga-500-i5-IDDNTnK.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-yoga-500-i5-IDDNTnK.html",
+   "seller": "Tiago",
+   "sellerId": "10339233"
   },
   {
    "type": "portatil",
@@ -1408,7 +1550,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Lumiar",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/macboock-pro-13-core-i7-IDJhY89.html"
+   "url": "https://www.olx.pt/d/anuncio/macboock-pro-13-core-i7-IDJhY89.html",
+   "seller": "Filipe",
+   "sellerId": "27698405"
   },
   {
    "type": "portatil",
@@ -1423,7 +1567,9 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\"",
    "location": "Cascais E Estoril",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/vendo-computador-porttil-huawei-IDJKPQY.html"
+   "url": "https://www.olx.pt/d/anuncio/vendo-computador-porttil-huawei-IDJKPQY.html",
+   "seller": "Pedro",
+   "sellerId": "450334696"
   },
   {
    "type": "portatil",
@@ -1438,7 +1584,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Arroios",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/hp-omen-transcend-14-oled-gaming-ultra-7-255h-rtx-5060-32gb-1tb-novo-IDJHk14.html"
+   "url": "https://www.olx.pt/d/anuncio/hp-omen-transcend-14-oled-gaming-ultra-7-255h-rtx-5060-32gb-1tb-novo-IDJHk14.html",
+   "seller": "Şuanur",
+   "sellerId": "450424547"
   },
   {
    "type": "portatil",
@@ -1453,7 +1601,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Parque das Nações",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/bom-preo-laptop-toshiba-portege-m800-103-IDDeSZW.html"
+   "url": "https://www.olx.pt/d/anuncio/bom-preo-laptop-toshiba-portege-m800-103-IDDeSZW.html",
+   "seller": "João Roldão",
+   "sellerId": "11605701"
   },
   {
    "type": "portatil",
@@ -1468,7 +1618,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Queluz E Belas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/dell-precision-5540-15-6-fullhd-i7-9850h-32gb-ram-ssd-nvme-1tb-quadro-t1000-4gb-bateria-nova-IDJJzL1.html"
+   "url": "https://www.olx.pt/d/anuncio/dell-precision-5540-15-6-fullhd-i7-9850h-32gb-ram-ssd-nvme-1tb-quadro-t1000-4gb-bateria-nova-IDJJzL1.html",
+   "seller": "James PC",
+   "sellerId": "9791351"
   },
   {
    "type": "portatil",
@@ -1483,7 +1635,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Carcavelos E Parede",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-yoga-pro-9i-nividia-rtx-5070-IDJHR6P.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-yoga-pro-9i-nividia-rtx-5070-IDJHR6P.html",
+   "seller": "Mois",
+   "sellerId": "260383315"
   },
   {
    "type": "portatil",
@@ -1505,7 +1659,9 @@ window.OLX_DATA = {
     "n": 4,
     "pct": -35,
     "g": "portatil-dell-latitude-7200"
-   }
+   },
+   "seller": "James PC",
+   "sellerId": "9791351"
   },
   {
    "type": "portatil",
@@ -1520,7 +1676,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Agualva E Mira-Sintra",
    "date": "07 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/microsoft-surface-pro-de-5-IDJKo4E.html"
+   "url": "https://www.olx.pt/d/anuncio/microsoft-surface-pro-de-5-IDJKo4E.html",
+   "seller": "luisrapaz506",
+   "sellerId": "163831503"
   },
   {
    "type": "portatil",
@@ -1535,7 +1693,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Avenidas Novas",
    "date": "06 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/macbook-pro-recondicionados-compre-usados-premium-em-3x-sem-juros-IDIRI7u.html"
+   "url": "https://www.olx.pt/d/anuncio/macbook-pro-recondicionados-compre-usados-premium-em-3x-sem-juros-IDIRI7u.html",
+   "seller": "Tecnoloja Sales &amp; Repairs",
+   "sellerId": "23034545"
   },
   {
    "type": "portatil",
@@ -1557,7 +1717,9 @@ window.OLX_DATA = {
     "n": 7,
     "pct": -12,
     "g": "portatil-lenovo-thinkpad-e14"
-   }
+   },
+   "seller": "JPCM",
+   "sellerId": "9791351"
   },
   {
    "type": "portatil",
@@ -1579,7 +1741,9 @@ window.OLX_DATA = {
     "n": 3,
     "pct": 3,
     "g": "portatil-dell-latitude-e7250"
-   }
+   },
+   "seller": "Ricardo",
+   "sellerId": "22560551"
   },
   {
    "type": "portatil",
@@ -1594,7 +1758,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Algueirão-Mem Martins",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkpad-core-i5-8gb-256gb-ssd-14-IDJfU97.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkpad-core-i5-8gb-256gb-ssd-14-IDJfU97.html",
+   "seller": "Bruno",
+   "sellerId": "3451476"
   },
   {
    "type": "portatil",
@@ -1609,7 +1775,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Rio de Mouro",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/porttil-hp-IDJKPzY.html"
+   "url": "https://www.olx.pt/d/anuncio/porttil-hp-IDJKPzY.html",
+   "seller": "ml28",
+   "sellerId": "450240520"
   },
   {
    "type": "portatil",
@@ -1624,7 +1792,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Alvalade",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/thinkpad-64gb-de-ram-IDJDg6c.html"
+   "url": "https://www.olx.pt/d/anuncio/thinkpad-64gb-de-ram-IDJDg6c.html",
+   "seller": "Joao",
+   "sellerId": "63998880"
   },
   {
    "type": "portatil",
@@ -1639,7 +1809,9 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\"",
    "location": "Venda Do Pinheiro E Santo Estêvão Das Galés",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/chromebook-como-novo-IDJJzo2.html"
+   "url": "https://www.olx.pt/d/anuncio/chromebook-como-novo-IDJJzo2.html",
+   "seller": "C Rosa",
+   "sellerId": "45670455"
   },
   {
    "type": "portatil",
@@ -1654,7 +1826,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Seixal, Arrentela E Aldeia De Paio Pires",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/quero-vender-meu-notebook-IDJKPtz.html"
+   "url": "https://www.olx.pt/d/anuncio/quero-vender-meu-notebook-IDJKPtz.html",
+   "seller": "Tati",
+   "sellerId": "313151371"
   },
   {
    "type": "portatil",
@@ -1669,7 +1843,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Oeiras E São Julião Da Barra, Paço De Arcos E Caxias",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/porttil-insys-g-force-w76sua-100-funcional-IDIuJ6M.html"
+   "url": "https://www.olx.pt/d/anuncio/porttil-insys-g-force-w76sua-100-funcional-IDIuJ6M.html",
+   "seller": "Nelson Nobre",
+   "sellerId": "10053099"
   },
   {
    "type": "portatil",
@@ -1684,7 +1860,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Lumiar",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/microsoft-surface-pro-5-com-carregador-original-caneta-oficial-teclado-oficial-IDJzUj4.html"
+   "url": "https://www.olx.pt/d/anuncio/microsoft-surface-pro-5-com-carregador-original-caneta-oficial-teclado-oficial-IDJzUj4.html",
+   "seller": "João Paulo",
+   "sellerId": "3796828"
   },
   {
    "type": "portatil",
@@ -1699,7 +1877,9 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\"",
    "location": "Amora",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/porttil-insys-branco-bem-estimado-como-novo-IDJieov.html"
+   "url": "https://www.olx.pt/d/anuncio/porttil-insys-branco-bem-estimado-como-novo-IDJieov.html",
+   "seller": "costa",
+   "sellerId": "8482372"
   },
   {
    "type": "portatil",
@@ -1721,7 +1901,9 @@ window.OLX_DATA = {
     "n": 14,
     "pct": -7,
     "g": "portatil-macbook-pro-m2"
-   }
+   },
+   "seller": "Nuno Silva",
+   "sellerId": "3209857"
   },
   {
    "type": "portatil",
@@ -1743,7 +1925,9 @@ window.OLX_DATA = {
     "n": 16,
     "pct": -20,
     "g": "portatil-hp-probook-440"
-   }
+   },
+   "seller": "Gisela",
+   "sellerId": "155371531"
   },
   {
    "type": "portatil",
@@ -1758,7 +1942,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Queluz E Belas",
    "date": "02 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/hp-probook-4-g1i-16-ai-pc-16-fullhd-ultra-5-225u-c-16gb-ram-garantia-IDJvzVn.html"
+   "url": "https://www.olx.pt/d/anuncio/hp-probook-4-g1i-16-ai-pc-16-fullhd-ultra-5-225u-c-16gb-ram-garantia-IDJvzVn.html",
+   "seller": "James PC",
+   "sellerId": "9791351"
   },
   {
    "type": "portatil",
@@ -1773,7 +1959,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Queluz E Belas",
    "date": "05 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/hp-elitebook-8-g1a-ai-ryzen-ai-5-pro-230-24g-512g-radeon-4gb-garantia-IDJyjgO.html"
+   "url": "https://www.olx.pt/d/anuncio/hp-elitebook-8-g1a-ai-ryzen-ai-5-pro-230-24g-512g-radeon-4gb-garantia-IDJyjgO.html",
+   "seller": "James PC",
+   "sellerId": "9791351"
   },
   {
    "type": "portatil",
@@ -1788,7 +1976,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Odivelas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/pc-porttil-lenovo-256gb-IDJKPhH.html"
+   "url": "https://www.olx.pt/d/anuncio/pc-porttil-lenovo-256gb-IDJKPhH.html",
+   "seller": "Júlia Rosa",
+   "sellerId": "23811267"
   },
   {
    "type": "portatil",
@@ -1803,7 +1993,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Cascais E Estoril",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/acer-aspire-switch-10-IDJb33A.html"
+   "url": "https://www.olx.pt/d/anuncio/acer-aspire-switch-10-IDJb33A.html",
+   "seller": "Nelson",
+   "sellerId": "114833724"
   },
   {
    "type": "portatil",
@@ -1818,7 +2010,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Algueirão-Mem Martins",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/porttil-acer-com-processador-amd-IDIHFST.html"
+   "url": "https://www.olx.pt/d/anuncio/porttil-acer-com-processador-amd-IDIHFST.html",
+   "seller": "Bruno",
+   "sellerId": "3451476"
   },
   {
    "type": "portatil",
@@ -1833,7 +2027,9 @@ window.OLX_DATA = {
    "note": "Teclado qwerty",
    "location": "Odivelas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/dell-latitude-3450-i7-1355u-16gb-ddr5-512gb-ssd-nvme-IDJJz1F.html"
+   "url": "https://www.olx.pt/d/anuncio/dell-latitude-3450-i7-1355u-16gb-ddr5-512gb-ssd-nvme-IDJJz1F.html",
+   "seller": "Guilherme Lucas",
+   "sellerId": "446857928"
   },
   {
    "type": "portatil",
@@ -1848,7 +2044,9 @@ window.OLX_DATA = {
    "note": "Bateria 70%",
    "location": "Oeiras E São Julião Da Barra, Paço De Arcos E Caxias",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-yoga-6-2-em-1-ttil-13-3-ryzen-5-16gb-ram-windows-11-IDJKP19.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-yoga-6-2-em-1-ttil-13-3-ryzen-5-16gb-ram-windows-11-IDJKP19.html",
+   "seller": "Jannis",
+   "sellerId": "449356873"
   },
   {
    "type": "portatil",
@@ -1863,7 +2061,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Almada, Cova Da Piedade, Pragal E Cacilhas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/computador-portatil-asus-f507l-IDIowvk.html"
+   "url": "https://www.olx.pt/d/anuncio/computador-portatil-asus-f507l-IDIowvk.html",
+   "seller": "Raquel Sousa",
+   "sellerId": "241259896"
   },
   {
    "type": "portatil",
@@ -1885,7 +2085,9 @@ window.OLX_DATA = {
     "n": 6,
     "pct": 41,
     "g": "portatil-dell-latitude-5400"
-   }
+   },
+   "seller": "Lopes",
+   "sellerId": "23569573"
   },
   {
    "type": "portatil",
@@ -1900,7 +2102,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Corroios",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/avariado-pc-computador-porttil-avariado-acer-aspire-5710z-IDIrlln.html"
+   "url": "https://www.olx.pt/d/anuncio/avariado-pc-computador-porttil-avariado-acer-aspire-5710z-IDIrlln.html",
+   "seller": "Camera21",
+   "sellerId": "69626901"
   },
   {
    "type": "portatil",
@@ -1915,7 +2119,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Odivelas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/ttulo-porttil-asus-vivobook-16-core-ultra-7-32-gb-ram-ssd-1-tb-IDJzU0H.html"
+   "url": "https://www.olx.pt/d/anuncio/ttulo-porttil-asus-vivobook-16-core-ultra-7-32-gb-ram-ssd-1-tb-IDJzU0H.html",
+   "seller": "OdivelasKids",
+   "sellerId": "185053783"
   },
   {
    "type": "portatil",
@@ -1930,7 +2136,9 @@ window.OLX_DATA = {
    "note": "",
    "location": "Sacavém E Prior Velho",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/porttil-hp-omen-015-gamer-IDITDhb.html"
+   "url": "https://www.olx.pt/d/anuncio/porttil-hp-omen-015-gamer-IDITDhb.html",
+   "seller": "Pedro Santos",
+   "sellerId": "8560238"
   }
  ],
  "groups": {
@@ -1980,7 +2188,9 @@ window.OLX_DATA = {
       "n": 3,
       "pct": -2,
       "g": "telemovel-vivo-x500-pro-max"
-     }
+     },
+     "seller": "Ferreira",
+     "sellerId": "121264164"
     },
     {
      "type": "telemovel",
@@ -2030,21 +2240,23 @@ window.OLX_DATA = {
       "n": 7,
       "pct": -25,
       "g": "telemovel-iphone-xr-128gb"
-     }
+     },
+     "seller": "Oleksandr",
+     "sellerId": "449480984"
     },
     {
      "type": "telemovel",
      "device": "Iphone XR 128 gb",
      "price": 125,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Sim",
+     "note": "Bateria 90%",
+     "location": "Alcabideche",
+     "date": "26 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-xr-128-gb-IDJBsJF.html",
      "cmp": {
       "label": "iPhone XR 128GB",
@@ -2052,20 +2264,22 @@ window.OLX_DATA = {
       "n": 7,
       "pct": -21,
       "g": "telemovel-iphone-xr-128gb"
-     }
+     },
+     "seller": "gpagliara1848",
+     "sellerId": "322511755"
     },
     {
      "type": "telemovel",
      "device": "iPhone XR 128Gb",
      "price": 139,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Mafra",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-xr-128gb-IDJJwgf.html",
      "cmp": {
@@ -2074,20 +2288,22 @@ window.OLX_DATA = {
       "n": 7,
       "pct": -13,
       "g": "telemovel-iphone-xr-128gb"
-     }
+     },
+     "seller": "BoeiraM",
+     "sellerId": "450520574"
     },
     {
      "type": "telemovel",
      "device": "iPhone XR 128Gb como novo",
      "price": 139,
      "estado": "Usado",
-     "negociavel": "Não indicado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "Descrito como \"como novo\"",
+     "location": "Mafra",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-xr-128gb-como-novo-IDJJwli.html",
      "cmp": {
@@ -2096,21 +2312,23 @@ window.OLX_DATA = {
       "n": 7,
       "pct": -13,
       "g": "telemovel-iphone-xr-128gb"
-     }
+     },
+     "seller": "BoeiraM",
+     "sellerId": "450520574"
     },
     {
      "type": "telemovel",
      "device": "Iphone XR 128GB black",
      "price": 180,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "garantia": "Sim",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "Bateria 100%",
+     "location": "Ajuda",
+     "date": "20 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-xr-128gb-black-IDJmuLX.html",
      "cmp": {
       "label": "iPhone XR 128GB",
@@ -2118,21 +2336,23 @@ window.OLX_DATA = {
       "n": 7,
       "pct": 13,
       "g": "telemovel-iphone-xr-128gb"
-     }
+     },
+     "seller": "Gustavo",
+     "sellerId": "11772327"
     },
     {
      "type": "telemovel",
      "device": "iPhone XR 128GB Branco",
      "price": 190,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Recondicionado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Sim",
+     "note": "Bateria 80%",
+     "location": "Barcarena",
+     "date": "30 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-xr-128gb-branco-IDJn58R.html",
      "cmp": {
       "label": "iPhone XR 128GB",
@@ -2140,21 +2360,23 @@ window.OLX_DATA = {
       "n": 7,
       "pct": 19,
       "g": "telemovel-iphone-xr-128gb"
-     }
+     },
+     "seller": "Catarina",
+     "sellerId": "22441749"
     },
     {
      "type": "telemovel",
      "device": "Iphone XR 128 GB Branco em excelente estado",
      "price": 220,
      "estado": "Usado",
-     "negociavel": "Não indicado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Sim",
+     "note": "",
+     "location": "Benfica",
+     "date": "01 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-xr-128-gb-branco-em-excelente-estado-IDJwCIb.html",
      "cmp": {
       "label": "iPhone XR 128GB",
@@ -2162,7 +2384,9 @@ window.OLX_DATA = {
       "n": 7,
       "pct": 38,
       "g": "telemovel-iphone-xr-128gb"
-     }
+     },
+     "seller": "Fortuna",
+     "sellerId": "11546825"
     }
    ]
   },
@@ -2174,15 +2398,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "Iphone 18 Pro 512GB",
      "price": 1530,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Moscavide E Portela",
+     "date": "11 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-512gb-IDJA9td.html",
      "cmp": {
       "label": "iPhone 18 Pro 512GB",
@@ -2190,21 +2414,23 @@ window.OLX_DATA = {
       "n": 3,
       "pct": -1,
       "g": "telemovel-iphone-18-pro-512gb"
-     }
+     },
+     "seller": "Esto",
+     "sellerId": "450288985"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 Pro 512GB",
      "price": 1530,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Moscavide E Portela",
+     "date": "19 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-512gb-IDJASf0.html",
      "cmp": {
       "label": "iPhone 18 Pro 512GB",
@@ -2212,7 +2438,9 @@ window.OLX_DATA = {
       "n": 3,
       "pct": -1,
       "g": "telemovel-iphone-18-pro-512gb"
-     }
+     },
+     "seller": "Esto",
+     "sellerId": "450288985"
     },
     {
      "type": "telemovel",
@@ -2234,7 +2462,9 @@ window.OLX_DATA = {
       "n": 3,
       "pct": 1,
       "g": "telemovel-iphone-18-pro-512gb"
-     }
+     },
+     "seller": "NexoratechP",
+     "sellerId": "450524969"
     }
    ]
   },
@@ -2416,7 +2646,9 @@ window.OLX_DATA = {
       "n": 10,
       "pct": 14,
       "g": "telemovel-iphone-13-pro-128gb"
-     }
+     },
+     "seller": "Pll",
+     "sellerId": "449268186"
     },
     {
      "type": "telemovel",
@@ -2438,7 +2670,9 @@ window.OLX_DATA = {
       "n": 10,
       "pct": 14,
       "g": "telemovel-iphone-13-pro-128gb"
-     }
+     },
+     "seller": "ANN",
+     "sellerId": "449264347"
     },
     {
      "type": "telemovel",
@@ -2532,7 +2766,9 @@ window.OLX_DATA = {
       "n": 10,
       "pct": -9,
       "g": "telemovel-iphone-12-pro-128gb"
-     }
+     },
+     "seller": "Guilherme Coimbra",
+     "sellerId": "12135890"
     },
     {
      "type": "telemovel",
@@ -2686,7 +2922,9 @@ window.OLX_DATA = {
       "n": 10,
       "pct": 27,
       "g": "telemovel-iphone-12-pro-128gb"
-     }
+     },
+     "seller": "Pll",
+     "sellerId": "449268186"
     }
    ]
   },
@@ -2736,7 +2974,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": -5,
       "g": "telemovel-redmi-note-12-128gb"
-     }
+     },
+     "seller": "Rita Alves",
+     "sellerId": "268407466"
     },
     {
      "type": "telemovel",
@@ -2836,15 +3076,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "Smartphone Samsung Galaxy S23 Ultra 5g - 256gb",
      "price": 350,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Loures",
+     "date": "01 dezembro",
      "url": "https://www.olx.pt/d/anuncio/smartphone-samsung-galaxy-s23-ultra-5g-256gb-IDJKhG8.html",
      "cmp": {
       "label": "Samsung Galaxy S23 Ultra",
@@ -2852,7 +3092,9 @@ window.OLX_DATA = {
       "n": 15,
       "pct": -18,
       "g": "telemovel-samsung-galaxy-s23-ultra"
-     }
+     },
+     "seller": "Teresa",
+     "sellerId": "126385623"
     },
     {
      "type": "telemovel",
@@ -2940,7 +3182,9 @@ window.OLX_DATA = {
       "n": 15,
       "pct": 1,
       "g": "telemovel-samsung-galaxy-s23-ultra"
-     }
+     },
+     "seller": "Selma Sofia",
+     "sellerId": "26421993"
     },
     {
      "type": "telemovel",
@@ -3144,7 +3388,9 @@ window.OLX_DATA = {
       "n": 33,
       "pct": -19,
       "g": "telemovel-iphone-16-pro-max"
-     }
+     },
+     "seller": "larasilvat06",
+     "sellerId": "434899593"
     },
     {
      "type": "telemovel",
@@ -3590,15 +3836,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "iphone 16 pro max",
      "price": 750,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "Descrito como \"como novo\"",
+     "location": "Alfragide",
+     "date": "02 dezembro",
      "url": "https://www.olx.pt/d/anuncio/vendo-iphone-16-pro-max-IDJKjSz.html",
      "cmp": {
       "label": "iPhone 16 Pro Max",
@@ -3606,7 +3852,9 @@ window.OLX_DATA = {
       "n": 33,
       "pct": 1,
       "g": "telemovel-iphone-16-pro-max"
-     }
+     },
+     "seller": "alfredo",
+     "sellerId": "448060639"
     },
     {
      "type": "telemovel",
@@ -4030,7 +4278,9 @@ window.OLX_DATA = {
       "n": 9,
       "pct": 32,
       "g": "telemovel-iphone-15-pro-256gb"
-     }
+     },
+     "seller": "Américo Tavares",
+     "sellerId": "3094305"
     },
     {
      "type": "telemovel",
@@ -4052,7 +4302,9 @@ window.OLX_DATA = {
       "n": 9,
       "pct": 58,
       "g": "telemovel-iphone-15-pro-256gb"
-     }
+     },
+     "seller": "bruno.2025",
+     "sellerId": "449332455"
     }
    ]
   },
@@ -4080,7 +4332,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": -21,
       "g": "telemovel-xiaomi-15t-pro-1tb"
-     }
+     },
+     "seller": "Ricardo",
+     "sellerId": "363884641"
     },
     {
      "type": "telemovel",
@@ -4218,7 +4472,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": -3,
       "g": "telemovel-iphone-17-air-256gb"
-     }
+     },
+     "seller": "Antonio iPhones | Compra e Venda",
+     "sellerId": "449381848"
     },
     {
      "type": "telemovel",
@@ -4296,15 +4552,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "Troco/Vendo iPhone 15 Pro Max 512gb azul com fatura e garantia!",
      "price": 600,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Sim",
      "fatura": "Sim",
      "garantia": "Sim",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Algueirão-Mem Martins",
+     "date": "01 dezembro",
      "url": "https://www.olx.pt/d/anuncio/troco-vendo-iphone-15-pro-max-512gb-azul-com-fatura-e-garantia-IDJGjBs.html",
      "cmp": {
       "label": "iPhone 15 Pro Max 512GB",
@@ -4312,7 +4568,9 @@ window.OLX_DATA = {
       "n": 7,
       "pct": -12,
       "g": "telemovel-iphone-15-pro-max-512gb"
-     }
+     },
+     "seller": "Francisco",
+     "sellerId": "40813766"
     },
     {
      "type": "telemovel",
@@ -4400,7 +4658,9 @@ window.OLX_DATA = {
       "n": 7,
       "pct": 46,
       "g": "telemovel-iphone-15-pro-max-512gb"
-     }
+     },
+     "seller": "bruno.2025",
+     "sellerId": "449332455"
     }
    ]
   },
@@ -4560,7 +4820,9 @@ window.OLX_DATA = {
       "n": 9,
       "pct": 9,
       "g": "telemovel-iphone-16-pro-256gb"
-     }
+     },
+     "seller": "Luís",
+     "sellerId": "248620702"
     },
     {
      "type": "telemovel",
@@ -4589,14 +4851,14 @@ window.OLX_DATA = {
      "device": "Oportunidade Iphone 16 pro 256 novo na caixa com seguro Apple",
      "price": 840,
      "estado": "Novo",
-     "negociavel": "Não indicado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Barreiro E Lavradio",
+     "date": "13 novembro",
      "url": "https://www.olx.pt/d/anuncio/oportunidade-iphone-16-pro-256-novo-na-caixa-com-seguro-apple-IDJE2Gs.html",
      "cmp": {
       "label": "iPhone 16 Pro 256GB",
@@ -4604,7 +4866,9 @@ window.OLX_DATA = {
       "n": 9,
       "pct": 25,
       "g": "telemovel-iphone-16-pro-256gb"
-     }
+     },
+     "seller": "João",
+     "sellerId": "8615853"
     }
    ]
   },
@@ -4617,14 +4881,14 @@ window.OLX_DATA = {
      "device": "iPhone 17 Pro Max 1TB, 512GB SELADO, 256, 17 Pro NOVO. Troca/retoma. Fatura,garantia",
      "price": 985,
      "estado": "Novo",
-     "negociavel": "Não indicado",
+     "negociavel": "Não",
      "retoma": "Sim",
      "fatura": "Sim",
      "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Benfica",
+     "date": "10 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-max-1tb-512gb-selado-256-17-pro-novo-troca-retoma-fatura-garantia-IDJbkwl.html",
      "cmp": {
       "label": "iPhone 17 Pro Max 1TB",
@@ -4632,21 +4896,23 @@ window.OLX_DATA = {
       "n": 5,
       "pct": -14,
       "g": "telemovel-iphone-17-pro-max-1tb"
-     }
+     },
+     "seller": "Hugo Ferreira",
+     "sellerId": "11594079"
     },
     {
      "type": "telemovel",
      "device": "iPhone 17 Pro Max 1TB ESIM",
      "price": 1000,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Loures",
+     "date": "07 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-max-1tb-esim-IDJKH6H.html",
      "cmp": {
       "label": "iPhone 17 Pro Max 1TB",
@@ -4654,7 +4920,9 @@ window.OLX_DATA = {
       "n": 5,
       "pct": -13,
       "g": "telemovel-iphone-17-pro-max-1tb"
-     }
+     },
+     "seller": "Mario Canga",
+     "sellerId": "26127463"
     },
     {
      "type": "telemovel",
@@ -4676,21 +4944,23 @@ window.OLX_DATA = {
       "n": 5,
       "pct": -4,
       "g": "telemovel-iphone-17-pro-max-1tb"
-     }
+     },
+     "seller": "srthiagopadua",
+     "sellerId": "433870671"
     },
     {
      "type": "telemovel",
      "device": "Iphone 17 Pro Max 1tb Laranja ( 17 Ciclos de bateria )",
      "price": 1150,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Benfica",
+     "date": "01 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-max-1tb-laranja-17-ciclos-de-bateria-IDJKfll.html",
      "cmp": {
       "label": "iPhone 17 Pro Max 1TB",
@@ -4698,21 +4968,23 @@ window.OLX_DATA = {
       "n": 5,
       "pct": 0,
       "g": "telemovel-iphone-17-pro-max-1tb"
-     }
+     },
+     "seller": "Gonçalo",
+     "sellerId": "28220978"
     },
     {
      "type": "telemovel",
      "device": "Iphone 17 pro max 1 tb",
      "price": 1500,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "Descrito como \"como novo\"",
+     "location": "Parque das Nações",
+     "date": "25 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-max-1-tb-IDJJjbr.html",
      "cmp": {
       "label": "iPhone 17 Pro Max 1TB",
@@ -4720,7 +4992,9 @@ window.OLX_DATA = {
       "n": 5,
       "pct": 31,
       "g": "telemovel-iphone-17-pro-max-1tb"
-     }
+     },
+     "seller": "Robson",
+     "sellerId": "188548179"
     }
    ]
   },
@@ -4776,15 +5050,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "ou troco meu iphone 16 preto de 128 gigas estado da bateria 94",
      "price": 490,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
+     "retoma": "Sim",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "Bateria 94%",
+     "location": "Campolide",
+     "date": "02 dezembro",
      "url": "https://www.olx.pt/d/anuncio/vendo-ou-troco-meu-iphone-16-preto-de-128-gigas-estado-da-bateria-94-IDJKiWG.html",
      "cmp": {
       "label": "iPhone 16 128GB",
@@ -4792,7 +5066,9 @@ window.OLX_DATA = {
       "n": 12,
       "pct": -6,
       "g": "telemovel-iphone-16-128gb"
-     }
+     },
+     "seller": "Luis",
+     "sellerId": "231229412"
     },
     {
      "type": "telemovel",
@@ -4858,7 +5134,9 @@ window.OLX_DATA = {
       "n": 12,
       "pct": -4,
       "g": "telemovel-iphone-16-128gb"
-     }
+     },
+     "seller": "Eduarda Barreto",
+     "sellerId": "203212009"
     },
     {
      "type": "telemovel",
@@ -5150,7 +5428,9 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -7,
       "g": "telemovel-iphone-13"
-     }
+     },
+     "seller": "Brus",
+     "sellerId": "450147727"
     },
     {
      "type": "telemovel",
@@ -5612,7 +5892,9 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 17,
       "g": "telemovel-iphone-13"
-     }
+     },
+     "seller": "matheus.f",
+     "sellerId": "301809654"
     },
     {
      "type": "telemovel",
@@ -5634,7 +5916,9 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 50,
       "g": "telemovel-iphone-13"
-     }
+     },
+     "seller": "Carl",
+     "sellerId": "286756611"
     }
    ]
   },
@@ -5646,15 +5930,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "iphone 6 64gb ..",
      "price": 25,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Para peças",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Sim",
+     "note": "",
+     "location": "Benfica",
+     "date": "24 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-6-64gb-IDJBKin.html",
      "cmp": {
       "label": "iPhone 6 64GB",
@@ -5662,7 +5946,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": -39,
       "g": "telemovel-iphone-6-64gb"
-     }
+     },
+     "seller": "jose",
+     "sellerId": "193888086"
     },
     {
      "type": "telemovel",
@@ -5691,14 +5977,14 @@ window.OLX_DATA = {
      "device": "Iphone 6 64gb Cinzento APPLE usado, excelentes condições.",
      "price": 50,
      "estado": "Usado",
-     "negociavel": "Não indicado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "Descrito como \"como novo\"",
+     "location": "Vila Franca de Xira",
+     "date": "24 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-6-64gb-cinzento-apple-usado-excelentes-condies-IDJzRcB.html",
      "cmp": {
       "label": "iPhone 6 64GB",
@@ -5706,7 +5992,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": 22,
       "g": "telemovel-iphone-6-64gb"
-     }
+     },
+     "seller": "Fernando",
+     "sellerId": "10562703"
     },
     {
      "type": "telemovel",
@@ -5728,7 +6016,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": 34,
       "g": "telemovel-iphone-6-64gb"
-     }
+     },
+     "seller": "Pedro",
+     "sellerId": "263835990"
     }
    ]
   },
@@ -5762,15 +6052,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "Iphone 17 Pro 256GB - Prateado",
      "price": 900,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
-     "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "garantia": "Sim",
+     "danos": "Não",
+     "note": "Bateria 92%",
+     "location": "Odivelas",
+     "date": "27 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-256gb-prateado-IDJAG0D.html",
      "cmp": {
       "label": "iPhone 17 Pro 256GB",
@@ -5778,7 +6068,9 @@ window.OLX_DATA = {
       "n": 9,
       "pct": -6,
       "g": "telemovel-iphone-17-pro-256gb"
-     }
+     },
+     "seller": "rc",
+     "sellerId": "447086600"
     },
     {
      "type": "telemovel",
@@ -5806,15 +6098,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "iPhone 17 Pro Azul Intenso 256GB",
      "price": 930,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Sim",
+     "note": "Bateria 91%",
+     "location": "Ajuda",
+     "date": "08 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-azul-intenso-256gb-IDJHgQ5.html",
      "cmp": {
       "label": "iPhone 17 Pro 256GB",
@@ -5822,21 +6114,23 @@ window.OLX_DATA = {
       "n": 9,
       "pct": -3,
       "g": "telemovel-iphone-17-pro-256gb"
-     }
+     },
+     "seller": "Diogo Castro",
+     "sellerId": "186487348"
     },
     {
      "type": "telemovel",
      "device": "iPhone 17 Pro 256Gb livre laranja fatura e garantia",
      "price": 939,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
+     "retoma": "Sim",
      "fatura": "Sim",
      "garantia": "Sim",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Sim",
+     "note": "Descrito como \"como novo\"",
+     "location": "Benfica",
+     "date": "21 novembro",
      "url": "https://www.olx.pt/d/anuncio/vendo-iphone-17-pro-256gb-livre-laranja-fatura-e-garantia-IDJIVEI.html",
      "cmp": {
       "label": "iPhone 17 Pro 256GB",
@@ -5844,21 +6138,23 @@ window.OLX_DATA = {
       "n": 9,
       "pct": -2,
       "g": "telemovel-iphone-17-pro-256gb"
-     }
+     },
+     "seller": "Sérgio Costa",
+     "sellerId": "24934309"
     },
     {
      "type": "telemovel",
      "device": "iPhone 17 Pro 256gb",
      "price": 950,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "Bateria 100%",
+     "location": "Cascais E Estoril",
+     "date": "08 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-256gb-IDJoSvR.html",
      "cmp": {
       "label": "iPhone 17 Pro 256GB",
@@ -5866,7 +6162,9 @@ window.OLX_DATA = {
       "n": 9,
       "pct": -1,
       "g": "telemovel-iphone-17-pro-256gb"
-     }
+     },
+     "seller": "JewImports",
+     "sellerId": "247473873"
     },
     {
      "type": "telemovel",
@@ -5916,14 +6214,14 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "iPhone 17 Pro 256Gb Troca/retoma",
      "price": 1050,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Sim",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "fatura": "Sim",
+     "garantia": "Sim",
+     "danos": "Não",
+     "note": "Descrito como \"como novo\" · bateria 100%",
+     "location": "Odivelas",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-256gb-troca-retoma-IDJJxGx.html",
      "cmp": {
@@ -5932,7 +6230,9 @@ window.OLX_DATA = {
       "n": 9,
       "pct": 10,
       "g": "telemovel-iphone-17-pro-256gb"
-     }
+     },
+     "seller": "Emanuel MM",
+     "sellerId": "154338532"
     }
    ]
   },
@@ -6026,7 +6326,9 @@ window.OLX_DATA = {
       "n": 8,
       "pct": -10,
       "g": "telemovel-redmi-note-11"
-     }
+     },
+     "seller": "Jason",
+     "sellerId": "10967167"
     },
     {
      "type": "telemovel",
@@ -6296,7 +6598,9 @@ window.OLX_DATA = {
       "n": 8,
       "pct": 20,
       "g": "telemovel-iphone-13-256gb"
-     }
+     },
+     "seller": "matheus.f",
+     "sellerId": "301809654"
     }
    ]
   },
@@ -6308,15 +6612,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "iPhone 18 pro 256gb",
      "price": 1150,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Alcabideche",
+     "date": "11 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-IDJHMA6.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6324,7 +6628,9 @@ window.OLX_DATA = {
       "n": 19,
       "pct": -11,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "djppbooking",
+     "sellerId": "449227396"
     },
     {
      "type": "telemovel",
@@ -6346,21 +6652,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": -11,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Amorim",
+     "sellerId": "27410323"
     },
     {
      "type": "telemovel",
      "device": "iPhone 18 Pro 256 gb",
      "price": 1200,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Santo António Dos Cavaleiros E Frielas",
+     "date": "15 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256-gb-IDJIbWl.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6368,21 +6676,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": -7,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "mm3ng0abr",
+     "sellerId": "243953198"
     },
     {
      "type": "telemovel",
      "device": "IPhone 18 Pro 256 GB",
      "price": 1200,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Carnaxide E Queijas",
+     "date": "26 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256-gb-IDJJx1P.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6390,21 +6700,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": -7,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Aléxis Cardoso",
+     "sellerId": "446932764"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 Pro 256GB prateado",
      "price": 1200,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "São Domingos de Rana",
+     "date": "02 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-prateado-IDJKih4.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6412,21 +6724,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": -7,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "jose",
+     "sellerId": "3341410"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 pro 256gb preto",
      "price": 1250,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Cascais E Estoril",
+     "date": "30 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-preto-IDJK2VO.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6434,21 +6748,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": -3,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Carolina",
+     "sellerId": "20539315"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 pro black 256gb",
      "price": 1250,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "fatura": "Sim",
+     "garantia": "Sim",
+     "danos": "Sim",
+     "note": "Bateria 100%",
+     "location": "Odivelas",
+     "date": "12 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-black-256gb-IDJDVdM.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6456,21 +6772,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": -3,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Vendas",
+     "sellerId": "51131387"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 pro 256Gb Black",
      "price": 1275,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Não",
      "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "fatura": "Sim",
+     "garantia": "Sim",
+     "danos": "Não",
+     "note": "",
+     "location": "Charneca De Caparica E Sobreda",
+     "date": "27 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-black-IDJFxJR.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6478,21 +6796,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": -1,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Tech",
+     "sellerId": "27415155"
     },
     {
      "type": "telemovel",
      "device": "IPHONE 18 Pro 256GB",
      "price": 1290,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Benfica",
+     "date": "29 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-IDJBL3U.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6500,21 +6820,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 0,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Tiod",
+     "sellerId": "450335342"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 Pro 256gb SELADO",
      "price": 1300,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Não",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Palhais E Coina",
+     "date": "21 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-selado-IDJBbzp.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6522,21 +6844,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 1,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Diogo",
+     "sellerId": "3455643"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 Pro 256Gb",
      "price": 1315,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Não",
+     "garantia": "Sim",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Benfica",
+     "date": "27 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-IDJJDPA.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6544,20 +6868,22 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 2,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "João Silva",
+     "sellerId": "9039755"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 pro Azul Nevoa 256Gigas",
      "price": 1320,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Odivelas",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-azul-nevoa-256gigas-IDJIQ93.html",
      "cmp": {
@@ -6566,21 +6892,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 2,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Antonio iPhones | Compra e Venda",
+     "sellerId": "449381848"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 Pro 256GB",
      "price": 1330,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Moscavide E Portela",
+     "date": "14 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-IDJEfgP.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6588,21 +6916,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 3,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Esto",
+     "sellerId": "450288985"
     },
     {
      "type": "telemovel",
      "device": "iPhone 18 Pro 256 GB — Novo na Caixa",
      "price": 1350,
      "estado": "Novo",
-     "negociavel": "Não indicado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
-     "fatura": "Não indicado",
+     "fatura": "Não",
      "garantia": "Não indicado",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Montijo E Afonsoeiro",
+     "date": "14 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256-gb-novo-na-caixa-IDJI6Xu.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6610,21 +6940,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 5,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Bruno",
+     "sellerId": "98866341"
     },
     {
      "type": "telemovel",
      "device": "IPhone 18 pro 256gb",
      "price": 1350,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
-     "fatura": "Não indicado",
+     "fatura": "Sim",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Avenidas Novas",
+     "date": "16 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-IDJIdae.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6632,21 +6964,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 5,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Bruno",
+     "sellerId": "98866341"
     },
     {
      "type": "telemovel",
      "device": "iPhone 18 Pro 256Gb Azul selado",
      "price": 1375,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
      "garantia": "Não indicado",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Moscavide E Portela",
+     "date": "01 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-azul-selado-IDJGrLf.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6654,21 +6988,23 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 7,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Luís Filipe",
+     "sellerId": "64305821"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 pro silver 256 GB",
      "price": 1385,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
-     "fatura": "Não indicado",
+     "fatura": "Sim",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Montijo E Afonsoeiro",
+     "date": "30 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-silver-256-gb-IDJK6xO.html",
      "cmp": {
       "label": "iPhone 18 Pro 256GB",
@@ -6676,20 +7012,22 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 8,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "Brea",
+     "sellerId": "450530383"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 Pro 256GB Burgundy Selado !",
      "price": 1389,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
      "garantia": "Não indicado",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Parque das Nações",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-burgundy-selado-IDJBq3r.html",
      "cmp": {
@@ -6698,20 +7036,22 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 8,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "LUIS",
+     "sellerId": "151572296"
     },
     {
      "type": "telemovel",
      "device": "Iphone 18 pro 256gb Preto Selado .",
      "price": 1389,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Parque das Nações",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-256gb-preto-selado-IDJemrM.html",
      "cmp": {
@@ -6720,7 +7060,9 @@ window.OLX_DATA = {
       "n": 19,
       "pct": 8,
       "g": "telemovel-iphone-18-pro-256gb"
-     }
+     },
+     "seller": "LUIS",
+     "sellerId": "151572296"
     }
    ]
   },
@@ -6732,15 +7074,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "Iphone xs max 64gb",
      "price": 88,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Santo António",
+     "date": "27 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-xs-max-64gb-IDJJG7E.html",
      "cmp": {
       "label": "iPhone XS MAX 64GB",
@@ -6748,7 +7090,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": -33,
       "g": "telemovel-iphone-xs-max-64gb"
-     }
+     },
+     "seller": "Hugo",
+     "sellerId": "450056999"
     },
     {
      "type": "telemovel",
@@ -6770,21 +7114,23 @@ window.OLX_DATA = {
       "n": 4,
       "pct": -9,
       "g": "telemovel-iphone-xs-max-64gb"
-     }
+     },
+     "seller": "Oleksandr",
+     "sellerId": "449480984"
     },
     {
      "type": "telemovel",
      "device": "Iphone xs max de 64Gb",
      "price": 150,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Almargem Do Bispo, Pêro Pinheiro E Montelavar",
+     "date": "23 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-xs-max-de-64gb-IDISCK0.html",
      "cmp": {
       "label": "iPhone XS MAX 64GB",
@@ -6792,21 +7138,23 @@ window.OLX_DATA = {
       "n": 4,
       "pct": 14,
       "g": "telemovel-iphone-xs-max-64gb"
-     }
+     },
+     "seller": "alex",
+     "sellerId": "113959949"
     },
     {
      "type": "telemovel",
      "device": "iPhone XS MAX 64 GB",
      "price": 170,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "Bateria 80%",
+     "location": "Santo António",
+     "date": "03 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-xs-max-64-gb-IDIP79A.html",
      "cmp": {
       "label": "iPhone XS MAX 64GB",
@@ -6814,7 +7162,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": 29,
       "g": "telemovel-iphone-xs-max-64gb"
-     }
+     },
+     "seller": "iamdiogo2283",
+     "sellerId": "218172703"
     }
    ]
   },
@@ -6826,15 +7176,15 @@ window.OLX_DATA = {
      "type": "telemovel",
      "device": "iPhone DUO 256GB BRANCO",
      "price": 1800,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Não",
      "retoma": "Não indicado",
-     "fatura": "Não indicado",
+     "fatura": "Não",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Sim",
+     "note": "",
+     "location": "Póvoa De Santo Adrião E Olival Basto",
+     "date": "07 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-branco-IDJKARN.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -6842,7 +7192,9 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -20,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Bapt",
+     "sellerId": "449951966"
     },
     {
      "type": "telemovel",
@@ -6864,21 +7216,23 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -18,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Bapt",
+     "sellerId": "449951966"
     },
     {
      "type": "telemovel",
      "device": "iphone duo 256gb - selado - aproveita",
      "price": 2100,
      "estado": "Novo",
-     "negociavel": "Não indicado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Areeiro",
+     "date": "02 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-selado-aproveita-IDJKhL1.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -6886,21 +7240,23 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -7,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Mobicare",
+     "sellerId": "340860540"
     },
     {
      "type": "telemovel",
      "device": "iPhone Duo Night Sky 256GB - Como Novo",
      "price": 2100,
      "estado": "Usado",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Não",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "Descrito como \"como novo\"",
+     "location": "São Domingos de Rana",
+     "date": "07 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-night-sky-256gb-como-novo-IDJH7FO.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -6908,21 +7264,23 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -7,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Amorim",
+     "sellerId": "27410323"
     },
     {
      "type": "telemovel",
      "device": "Iphone duo 256gb c garantia",
      "price": 2150,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
-     "fatura": "Não indicado",
+     "fatura": "Sim",
      "garantia": "Sim",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Lumiar",
+     "date": "06 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-c-garantia-IDJKzfm.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -6930,20 +7288,22 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -5,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Luis",
+     "sellerId": "4608098"
     },
     {
      "type": "telemovel",
      "device": "iPhone Duo 256 GB Branco – como novo, com fatura e garantia",
      "price": 2180,
      "estado": "Usado",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Não",
      "fatura": "Sim",
      "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "Descrito como \"como novo\" · bateria 100%",
+     "location": "Oeiras E São Julião Da Barra, Paço De Arcos E Caxias",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256-gb-branco-como-novo-com-fatura-e-garantia-IDJKujo.html",
      "cmp": {
@@ -6952,21 +7312,23 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -3,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Rui Alves",
+     "sellerId": "9154203"
     },
     {
      "type": "telemovel",
      "device": "Iphone Duo 256GB Novo selado",
      "price": 2200,
      "estado": "Novo",
-     "negociavel": "Não indicado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Não indicado",
      "garantia": "Não indicado",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Belém",
+     "date": "26 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-novo-selado-IDJJzge.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -6974,21 +7336,23 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -2,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Ricardo Lopes",
+     "sellerId": "2235443"
     },
     {
      "type": "telemovel",
      "device": "Iphone duo 256gb Novo Selado Fatura",
      "price": 2200,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
      "fatura": "Sim",
-     "garantia": "Não indicado",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Areeiro",
+     "date": "02 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-novo-selado-fatura-IDJKjHz.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -6996,20 +7360,22 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -2,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Ruben",
+     "sellerId": "8780504"
     },
     {
      "type": "telemovel",
      "device": "Iphone duo silver 256gb 1 semana de uso com fatura nacional",
      "price": 2200,
      "estado": "Usado",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
      "fatura": "Sim",
      "garantia": "Não indicado",
      "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Avenidas Novas",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-silver-256gb-1-semana-de-uso-com-fatura-nacional-IDJIaio.html",
      "cmp": {
@@ -7018,20 +7384,22 @@ window.OLX_DATA = {
       "n": 29,
       "pct": -2,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Gonçalo",
+     "sellerId": "11543083"
     },
     {
      "type": "telemovel",
      "device": "iPhone Duo 256GB Branco selado !",
      "price": 2249,
-     "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Parque das Nações",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-branco-selado-IDJDZNn.html",
      "cmp": {
@@ -7040,20 +7408,22 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 0,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "LUIS",
+     "sellerId": "151572296"
     },
     {
      "type": "telemovel",
      "device": "Iphone Duo 256GB Branco selado !",
      "price": 2249,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Parque das Nações",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-branco-selado-IDJFbDf.html",
      "cmp": {
@@ -7062,20 +7432,22 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 0,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "LUIS",
+     "sellerId": "151572296"
     },
     {
      "type": "telemovel",
      "device": "Iphone Duo 256Gb Star White ( Branco) selado",
      "price": 2249,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Parque das Nações",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-star-white-branco-selado-IDJGrqS.html",
      "cmp": {
@@ -7084,20 +7456,22 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 0,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "LUIS",
+     "sellerId": "151572296"
     },
     {
      "type": "telemovel",
      "device": "Iphone Duo 256Gb Star White ( Branco) selado !",
      "price": 2249,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Parque das Nações",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-star-white-branco-selado-IDJJrHg.html",
      "cmp": {
@@ -7106,20 +7480,22 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 0,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "LUIS",
+     "sellerId": "151572296"
     },
     {
      "type": "telemovel",
      "device": "Iphone Duo 256Gb Star White ( Branco) selado !",
      "price": 2249,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Parque das Nações",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-star-white-branco-selado-IDJiIRs.html",
      "cmp": {
@@ -7128,20 +7504,22 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 0,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "LUIS",
+     "sellerId": "151572296"
     },
     {
      "type": "telemovel",
      "device": "Iphone Duo 256Gb Star White selado .",
      "price": 2249,
-     "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
+     "note": "",
+     "location": "Parque das Nações",
      "date": "",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-star-white-selado-IDJI0bP.html",
      "cmp": {
@@ -7150,21 +7528,23 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 0,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "LUIS",
+     "sellerId": "151572296"
     },
     {
      "type": "telemovel",
      "device": "iPhone DUO 256GB Silver - Fatura e garantia",
      "price": 2250,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
      "fatura": "Sim",
      "garantia": "Sim",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "Descrito como \"como novo\"",
+     "location": "Areeiro",
+     "date": "22 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-silver-fatura-e-garantia-IDJJ4WN.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -7172,7 +7552,9 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 0,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Rod",
+     "sellerId": "12853756"
     },
     {
      "type": "telemovel",
@@ -7194,21 +7576,23 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 0,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Ferreira",
+     "sellerId": "121264164"
     },
     {
      "type": "telemovel",
      "device": "Iphone Duo 256gb Azul",
      "price": 2275,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Novo",
+     "negociavel": "Sim",
      "retoma": "Não indicado",
-     "fatura": "Não indicado",
+     "fatura": "Sim",
      "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "danos": "Não",
+     "note": "",
+     "location": "Odivelas",
+     "date": "07 dezembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-azul-IDJKD85.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -7216,21 +7600,23 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 1,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Marco Sousa",
+     "sellerId": "20344829"
     },
     {
      "type": "telemovel",
      "device": "iPhone Duo 256GB Night Sky",
      "price": 2299,
-     "estado": "Não indicado",
-     "negociavel": "Não indicado",
+     "estado": "Usado",
+     "negociavel": "Não",
      "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
-     "danos": "Não indicado",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "fatura": "Sim",
+     "garantia": "Sim",
+     "danos": "Não",
+     "note": "",
+     "location": "Parque das Nações",
+     "date": "14 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-night-sky-IDJI5t7.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -7238,21 +7624,23 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 2,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Vasco Azinheira",
+     "sellerId": "74918183"
     },
     {
      "type": "telemovel",
      "device": "iPhone Duo Star White 256gb selado.",
      "price": 2299,
      "estado": "Novo",
-     "negociavel": "Não indicado",
-     "retoma": "Não indicado",
-     "fatura": "Não indicado",
-     "garantia": "Não indicado",
+     "negociavel": "Não",
+     "retoma": "Sim",
+     "fatura": "Sim",
+     "garantia": "Sim",
      "danos": "Não",
-     "note": "Detalhes não disponíveis: só o título e o preço",
-     "location": "",
-     "date": "",
+     "note": "",
+     "location": "Olivais",
+     "date": "25 novembro",
      "url": "https://www.olx.pt/d/anuncio/iphone-duo-star-white-256gb-selado-IDJAfUh.html",
      "cmp": {
       "label": "iPhone DUO 256GB",
@@ -7260,7 +7648,9 @@ window.OLX_DATA = {
       "n": 29,
       "pct": 2,
       "g": "telemovel-iphone-duo-256gb"
-     }
+     },
+     "seller": "Luís Filipe",
+     "sellerId": "64305821"
     },
     {
      "type": "telemovel",
@@ -7646,7 +8036,9 @@ window.OLX_DATA = {
       "n": 28,
       "pct": -6,
       "g": "telemovel-iphone-18-pro-max-256gb"
-     }
+     },
+     "seller": "Ferreira",
+     "sellerId": "121264164"
     },
     {
      "type": "telemovel",
@@ -7668,7 +8060,9 @@ window.OLX_DATA = {
       "n": 28,
       "pct": -6,
       "g": "telemovel-iphone-18-pro-max-256gb"
-     }
+     },
+     "seller": "Bapt",
+     "sellerId": "449951966"
     },
     {
      "type": "telemovel",
@@ -8268,7 +8662,9 @@ window.OLX_DATA = {
       "n": 26,
       "pct": -17,
       "g": "telemovel-iphone-12-pro"
-     }
+     },
+     "seller": "Guilherme Coimbra",
+     "sellerId": "12135890"
     },
     {
      "type": "telemovel",
@@ -8686,7 +9082,9 @@ window.OLX_DATA = {
       "n": 26,
       "pct": 17,
       "g": "telemovel-iphone-12-pro"
-     }
+     },
+     "seller": "Pll",
+     "sellerId": "449268186"
     },
     {
      "type": "telemovel",
@@ -8752,7 +9150,9 @@ window.OLX_DATA = {
       "n": 26,
       "pct": 35,
       "g": "telemovel-iphone-12-pro"
-     }
+     },
+     "seller": "Neiva",
+     "sellerId": "10659283"
     }
    ]
   },
@@ -8846,7 +9246,9 @@ window.OLX_DATA = {
       "n": 44,
       "pct": -10,
       "g": "telemovel-iphone-18-pro-max"
-     }
+     },
+     "seller": "Ferreira",
+     "sellerId": "121264164"
     },
     {
      "type": "telemovel",
@@ -8868,7 +9270,9 @@ window.OLX_DATA = {
       "n": 44,
       "pct": -10,
       "g": "telemovel-iphone-18-pro-max"
-     }
+     },
+     "seller": "Bapt",
+     "sellerId": "449951966"
     },
     {
      "type": "telemovel",
@@ -8934,7 +9338,9 @@ window.OLX_DATA = {
       "n": 44,
       "pct": -8,
       "g": "telemovel-iphone-18-pro-max"
-     }
+     },
+     "seller": "Carlos Araujo",
+     "sellerId": "175921221"
     },
     {
      "type": "telemovel",
@@ -9776,7 +10182,9 @@ window.OLX_DATA = {
       "n": 6,
       "pct": 2,
       "g": "telemovel-samsung-galaxy-z-fold-6"
-     }
+     },
+     "seller": "Pedro Faria",
+     "sellerId": "417814036"
     },
     {
      "type": "telemovel",
@@ -9892,7 +10300,9 @@ window.OLX_DATA = {
       "n": 5,
       "pct": -29,
       "g": "telemovel-iphone-14-plus-256gb"
-     }
+     },
+     "seller": "duartebtl",
+     "sellerId": "378091948"
     },
     {
      "type": "telemovel",
@@ -10074,7 +10484,9 @@ window.OLX_DATA = {
       "n": 14,
       "pct": -10,
       "g": "telemovel-iphone-17-256gb"
-     }
+     },
+     "seller": "Pedro",
+     "sellerId": "450192260"
     },
     {
      "type": "telemovel",
@@ -10322,7 +10734,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": -21,
       "g": "telemovel-xiaomi-17t-pro"
-     }
+     },
+     "seller": "Vergílio ",
+     "sellerId": "730749"
     },
     {
      "type": "telemovel",
@@ -10460,7 +10874,9 @@ window.OLX_DATA = {
       "n": 14,
       "pct": -8,
       "g": "telemovel-iphone-13-128gb"
-     }
+     },
+     "seller": "Brus",
+     "sellerId": "450147727"
     },
     {
      "type": "telemovel",
@@ -11060,7 +11476,9 @@ window.OLX_DATA = {
       "n": 30,
       "pct": -4,
       "g": "telemovel-iphone-14-pro-max"
-     }
+     },
+     "seller": "Ana Santos",
+     "sellerId": "450464753"
     },
     {
      "type": "telemovel",
@@ -11616,7 +12034,9 @@ window.OLX_DATA = {
       "n": 11,
       "pct": 70,
       "g": "telemovel-samsung-galaxy-a22"
-     }
+     },
+     "seller": "Miguel",
+     "sellerId": "9302254"
     }
    ]
   },
@@ -11776,7 +12196,9 @@ window.OLX_DATA = {
       "n": 10,
       "pct": 3,
       "g": "telemovel-iphone-12-128gb"
-     }
+     },
+     "seller": "ml28",
+     "sellerId": "450240520"
     },
     {
      "type": "telemovel",
@@ -11892,7 +12314,9 @@ window.OLX_DATA = {
       "n": 5,
       "pct": -9,
       "g": "telemovel-oppo-a17"
-     }
+     },
+     "seller": "lopes525",
+     "sellerId": "353823067"
     },
     {
      "type": "telemovel",
@@ -12030,7 +12454,9 @@ window.OLX_DATA = {
       "n": 11,
       "pct": -20,
       "g": "portatil-hp-elitebook-830"
-     }
+     },
+     "seller": "Gisela",
+     "sellerId": "155371531"
     },
     {
      "type": "portatil",
@@ -12432,7 +12858,9 @@ window.OLX_DATA = {
       "n": 10,
       "pct": 36,
       "g": "portatil-hp-elitebook-850"
-     }
+     },
+     "seller": "JPCM",
+     "sellerId": "9791351"
     }
    ]
   },
@@ -12658,7 +13086,9 @@ window.OLX_DATA = {
       "n": 15,
       "pct": 11,
       "g": "portatil-acer-aspire-3"
-     }
+     },
+     "seller": "Alexandre",
+     "sellerId": "330833703"
     },
     {
      "type": "portatil",
@@ -12840,7 +13270,9 @@ window.OLX_DATA = {
       "n": 3,
       "pct": 45,
       "g": "portatil-dell-latitude-5440"
-     }
+     },
+     "seller": "James PC",
+     "sellerId": "9791351"
     }
    ]
   },
@@ -12890,7 +13322,9 @@ window.OLX_DATA = {
       "n": 7,
       "pct": -32,
       "g": "portatil-lenovo-thinkbook-14"
-     }
+     },
+     "seller": "Gisela",
+     "sellerId": "155371531"
     },
     {
      "type": "portatil",
@@ -13094,7 +13528,9 @@ window.OLX_DATA = {
       "n": 5,
       "pct": 22,
       "g": "portatil-lenovo-thinkpad-l13"
-     }
+     },
+     "seller": "James PC",
+     "sellerId": "9791351"
     },
     {
      "type": "portatil",
@@ -13144,7 +13580,9 @@ window.OLX_DATA = {
       "n": 4,
       "pct": -35,
       "g": "portatil-dell-latitude-7200"
-     }
+     },
+     "seller": "James PC",
+     "sellerId": "9791351"
     },
     {
      "type": "portatil",
@@ -13282,7 +13720,9 @@ window.OLX_DATA = {
       "n": 7,
       "pct": -12,
       "g": "portatil-lenovo-thinkpad-e14"
-     }
+     },
+     "seller": "JPCM",
+     "sellerId": "9791351"
     },
     {
      "type": "portatil",
@@ -13420,7 +13860,9 @@ window.OLX_DATA = {
       "n": 3,
       "pct": 3,
       "g": "portatil-dell-latitude-e7250"
-     }
+     },
+     "seller": "Ricardo",
+     "sellerId": "22560551"
     },
     {
      "type": "portatil",
@@ -13580,7 +14022,9 @@ window.OLX_DATA = {
       "n": 14,
       "pct": -7,
       "g": "portatil-macbook-pro-m2"
-     }
+     },
+     "seller": "Nuno Silva",
+     "sellerId": "3209857"
     },
     {
      "type": "portatil",
@@ -13872,7 +14316,9 @@ window.OLX_DATA = {
       "n": 16,
       "pct": -20,
       "g": "portatil-hp-probook-440"
-     }
+     },
+     "seller": "Gisela",
+     "sellerId": "155371531"
     },
     {
      "type": "portatil",
@@ -14252,7 +14698,9 @@ window.OLX_DATA = {
       "n": 6,
       "pct": 41,
       "g": "portatil-dell-latitude-5400"
-     }
+     },
+     "seller": "Lopes",
+     "sellerId": "23569573"
     }
    ]
   }
