@@ -33,6 +33,7 @@
   select, input[type=search]{ font-family:inherit; font-size:13px; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:8px; height:38px; padding:0 12px; }
   input[type=search]{ flex:1; min-width:200px; }
   input[type=search]:focus, select:focus, .dd-btn:focus-visible{ outline:2px solid rgba(37,99,235,0.35); outline-offset:0; border-color:var(--teal); }
+  .sort-note{ font-size:12px; color:var(--text-faint); white-space:nowrap; }
   .count{ font-size:12.5px; color:var(--text-dim); margin-left:auto; white-space:nowrap; }
   .filters{ display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:8px; }
   @media (max-width:1100px){ .filters{ grid-template-columns:repeat(3, minmax(0, 1fr)); } }
@@ -304,12 +305,7 @@
   <div class="controls">
     <div class="toolbar">
       <input type="search" id="q" placeholder="Procurar modelo (ex.: iPhone 13, ThinkPad)">
-      <select id="sort" aria-label="Ordenar">
-        <option value="recent">Mais recentes</option>
-        <option value="asc">Preço: mais baixo</option>
-        <option value="desc">Preço: mais alto</option>
-        <option value="deal">Mais abaixo da média</option>
-      </select>
+      <span class="sort-note">Ordenado do mais recente para o mais antigo</span>
       <span id="fClear"></span>
       <div class="count"><b id="count">0</b>anúncios</div>
     </div>
@@ -337,7 +333,7 @@
   </footer>
 </div>
 
-<script src="data.js?v=20261209-0255"></script>
+<script src="data.js?v=20261209-1055"></script>
 <script>
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
@@ -485,9 +481,8 @@ function render(){
     </div>` : '';
   if (grp) document.getElementById('backBtn').onclick = () => { history.pushState('', '', location.pathname); openGroup(null); };
   let items = (grp ? grp.members : DATA.items).filter(i => passes(i, state.sel, ANUNCIOS_KEYS) && (!q || i.device.toLowerCase().includes(q)));
-  if (state.sort === 'asc') items = items.slice().sort((a,b) => (a.price ?? 1e9) - (b.price ?? 1e9));
-  if (state.sort === 'deal') items = items.slice().sort((a,b) => (a.cmp ? a.cmp.pct : 999) - (b.cmp ? b.cmp.pct : 999));
-  if (state.sort === 'desc') items = items.slice().sort((a,b) => (b.price ?? -1) - (a.price ?? -1));
+  // Sempre do mais recente para o mais antigo (data de publicação ou de subida ao topo); empates mantêm a ordem do OLX
+  items = items.map((i, k) => [i, k]).sort((a, b) => (b[0].ts || '').localeCompare(a[0].ts || '') || a[1] - b[1]).map(x => x[0]);
 
   document.getElementById('count').textContent = items.length;
   const total = items.length;
@@ -520,7 +515,6 @@ function renderPager(pages){
     `<button data-p="${p + 1}" ${p === pages ? 'disabled' : ''}>Seguinte ›</button>`;
 }
 
-document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; state.page = 1; render(); });
 document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; state.page = 1; render(); });
 document.getElementById('pageSize').addEventListener('change', e => {
   state.size = e.target.value === 'all' ? 'all' : parseInt(e.target.value, 10);
@@ -534,20 +528,19 @@ document.getElementById('pagerNav').addEventListener('click', e => {
 let saved = null;
 function syncControls(){
   fBar.draw();
-  document.getElementById('sort').value = state.sort;
   document.getElementById('q').value = state.q;
 }
 function openGroup(gid, from){
   const g = gid && GROUPS[gid] ? gid : null;
   if (g && !state.group){
-    saved = {sel: JSON.parse(JSON.stringify(state.sel)), sort: state.sort, q: state.q, page: state.page};
+    saved = {sel: JSON.parse(JSON.stringify(state.sel)), q: state.q, page: state.page};
     for (const k of Object.keys(state.sel)) state.sel[k] = [];
     state.q = '';
   }
-  if (!g && state.group && saved){ Object.assign(state.sel, saved.sel); state.sort = saved.sort; state.q = saved.q; state.page = saved.page; saved = null; }
+  if (!g && state.group && saved){ Object.assign(state.sel, saved.sel); state.q = saved.q; state.page = saved.page; saved = null; }
   state.group = g;
   state.from = from || null;
-  if (g){ state.page = 1; state.sort = 'asc'; }
+  if (g) state.page = 1;
   syncControls();
   render();
   window.scrollTo(0, 0);
@@ -595,6 +588,8 @@ const fBar = makeFilterBar(document.getElementById('fBar'), ANUNCIOS_KEYS, state
 const HIST = DATA.history || {};
 const TODAY = new Date();
 const fmtDay = (iso) => new Date(iso).toLocaleDateString('pt-PT', {day:'numeric', month:'short'}).replace('.', '');
+const fmtWhen = (iso, all) => { const sameDay = all.filter(x => x[0].slice(0, 10) === iso.slice(0, 10)).length > 1; return fmtDay(iso) + (sameDay && iso.length > 10 ? ', ' + iso.slice(11, 16) : ''); };
+const since = (iso) => { const n = daysAgo(iso); return n === 0 ? 'acompanhado desde hoje' : `acompanhado há ${n} ${n === 1 ? 'dia' : 'dias'}`; };
 const daysAgo = (iso) => Math.max(0, Math.round((TODAY - new Date(iso)) / 864e5));
 const dState = {period:'7', sort:'pct'};
 const AD_BY_URL = new Map(ALL_ADS.map(i => [i.url, i]));
@@ -625,11 +620,11 @@ function dropCard(m){
       <div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
       <div class="device">${esc(i.device)}${isMine(i) ? '<span class="tag-mine">HUGO</span>' : ''}</div>
       ${i.seller ? `<div class="seller">👤 Anunciante: <b>${esc(i.seller)}</b></div>` : ''}
-      <div class="meta">📍 ${[i.location, i.estado, 'acompanhado há ' + daysAgo(m.hist[0][0]) + ' dias'].filter(Boolean).map(esc).join(' · ')}</div>
-      <div class="hist">${m.hist.map(([d, p]) => `<span>${fmtDay(d)}: <b>${eur(p)}</b></span>`).join(' → ')}</div>
+      <div class="meta">📍 ${[i.location, i.estado, since(m.hist[0][0])].filter(Boolean).map(esc).join(' · ')}</div>
+      <div class="hist">${m.hist.map(([d, p]) => `<span>${fmtWhen(d, m.hist)}: <b>${eur(p)}</b></span>`).join(' → ')}</div>
       ${i.cmp ? `<div class="avg">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b> · agora ${i.cmp.pct <= 0 ? Math.abs(i.cmp.pct) + '% abaixo' : i.cmp.pct + '% acima'}</div>` : ''}
     </div>
-    <div class="spark-wrap">${spark(m.hist)}<div class="spark-cap"><span>${fmtDay(m.hist[0][0])}</span><span>${n} ${n === 1 ? 'descida' : 'descidas'}</span><span>${fmtDay(m.hist[m.hist.length - 1][0])}</span></div></div>
+    <div class="spark-wrap">${spark(m.hist)}<div class="spark-cap"><span>${fmtWhen(m.hist[0][0], m.hist)}</span><span>${n} ${n === 1 ? 'descida' : 'descidas'}</span><span>${fmtWhen(m.hist[m.hist.length - 1][0], m.hist)}</span></div></div>
     <div class="c-side">
       <div class="was">${eur(m.first)}</div>
       <div class="price">${eur(m.now)}</div>
@@ -642,7 +637,7 @@ function renderDescidas(){
   const d = (m) => m.first - m.now, p = (m) => d(m) / m.first;
   let list = DROPS.filter(m => dState.period === 'all' || daysAgo(m.lastDrop) <= +dState.period);
   list = list.slice().sort(dState.sort === 'eur' ? (a, b) => d(b) - d(a) : dState.sort === 'recent' ? (a, b) => new Date(b.lastDrop) - new Date(a.lastDrop) : (a, b) => p(b) - p(a));
-  const tracked = Object.keys(HIST).length, snaps = new Set(Object.values(HIST).flatMap(h => h.map(x => x[0]))).size;
+  const tracked = Object.keys(HIST).length, snaps = (DATA.runs || []).length || 1;
   document.getElementById('dCount').textContent = list.length;
   document.getElementById('dStats').innerHTML = `
     <div class="stat"><div class="stat-v">${list.length}</div><div class="stat-l">anúncios baixaram de preço</div></div>
