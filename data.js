@@ -13,7 +13,13 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\"",
    "location": "Loures",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/vivo-x500-pro-max-silver-16gb-512gb-como-novo-aceito-retomas-IDJJL6s.html"
+   "url": "https://www.olx.pt/d/anuncio/vivo-x500-pro-max-silver-16gb-512gb-como-novo-aceito-retomas-IDJJL6s.html",
+   "cmp": {
+    "label": "Vivo X500 Pro Max",
+    "avg": 1066,
+    "n": 3,
+    "pct": -2
+   }
   },
   {
    "type": "telemovel",
@@ -27,7 +33,13 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\" · bateria 100%",
    "location": "Pontinha E Famões",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-xr-128gb-como-novo-IDJHN1Y.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-xr-128gb-como-novo-IDJHN1Y.html",
+   "cmp": {
+    "label": "iPhone XR 128GB",
+    "avg": 159,
+    "n": 7,
+    "pct": -25
+   }
   },
   {
    "type": "telemovel",
@@ -41,7 +53,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Falagueira-Venda Nova",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/18-pro-burgundy-512-gb-IDJKMny.html"
+   "url": "https://www.olx.pt/d/anuncio/18-pro-burgundy-512-gb-IDJKMny.html",
+   "cmp": {
+    "label": "iPhone 18 Pro 512GB",
+    "avg": 1540,
+    "n": 3,
+    "pct": 1
+   }
   },
   {
    "type": "telemovel",
@@ -83,7 +101,13 @@ window.OLX_DATA = {
    "note": "Bateria 100%",
    "location": "Castanheira Do Ribatejo E Cachoeiras",
    "date": "Hoje, 01:00",
-   "url": "https://www.olx.pt/d/anuncio/iphone-13pro-128gb-100-bateria-excelente-IDJHkFh.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-13pro-128gb-100-bateria-excelente-IDJHkFh.html",
+   "cmp": {
+    "label": "iPhone 13 Pro 128GB",
+    "avg": 306,
+    "n": 10,
+    "pct": 14
+   }
   },
   {
    "type": "telemovel",
@@ -97,7 +121,13 @@ window.OLX_DATA = {
    "note": "Bateria 100%",
    "location": "Vila Franca de Xira",
    "date": "Hoje, 00:54",
-   "url": "https://www.olx.pt/d/anuncio/iphone-12pro-128gb-100-bateria-muito-bom-IDJHkDH.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-12pro-128gb-100-bateria-muito-bom-IDJHkDH.html",
+   "cmp": {
+    "label": "iPhone 12 Pro 128GB",
+    "avg": 204,
+    "n": 10,
+    "pct": 27
+   }
   },
   {
    "type": "telemovel",
@@ -111,7 +141,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Alverca Do Ribatejo E Sobralinho",
    "date": "Hoje, 00:39",
-   "url": "https://www.olx.pt/d/anuncio/xiaomi-redmi-note-12-4g-nfc-128gb-IDJKQon.html"
+   "url": "https://www.olx.pt/d/anuncio/xiaomi-redmi-note-12-4g-nfc-128gb-IDJKQon.html",
+   "cmp": {
+    "label": "Redmi Note 12 128GB",
+    "avg": 95,
+    "n": 4,
+    "pct": -5
+   }
   },
   {
    "type": "telemovel",
@@ -153,7 +189,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Almada, Cova Da Piedade, Pragal E Cacilhas",
    "date": "Hoje, 00:23",
-   "url": "https://www.olx.pt/d/anuncio/samsung-galaxy-s23-ultra-5g-como-novo-IDJz4oG.html"
+   "url": "https://www.olx.pt/d/anuncio/samsung-galaxy-s23-ultra-5g-como-novo-IDJz4oG.html",
+   "cmp": {
+    "label": "Samsung Galaxy S23 Ultra",
+    "avg": 426,
+    "n": 15,
+    "pct": 1
+   }
   },
   {
    "type": "telemovel",
@@ -167,7 +209,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Amora",
    "date": "Hoje, 00:19",
-   "url": "https://www.olx.pt/d/anuncio/16pro-max-usado-IDJKQjx.html"
+   "url": "https://www.olx.pt/d/anuncio/16pro-max-usado-IDJKQjx.html",
+   "cmp": {
+    "label": "iPhone 16 Pro Max",
+    "avg": 742,
+    "n": 33,
+    "pct": -19
+   }
   },
   {
    "type": "telemovel",
@@ -181,7 +229,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Benfica",
    "date": "Hoje, 00:11",
-   "url": "https://www.olx.pt/d/anuncio/iphone-15-pro-256-gb-preto-IDJ9142.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-15-pro-256-gb-preto-IDJ9142.html",
+   "cmp": {
+    "label": "iPhone 15 Pro 256GB",
+    "avg": 569,
+    "n": 9,
+    "pct": 58
+   }
   },
   {
    "type": "telemovel",
@@ -209,7 +263,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Costa Da Caparica",
    "date": "07 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/xiaomi-15t-pro-1t-IDJIfvB.html"
+   "url": "https://www.olx.pt/d/anuncio/xiaomi-15t-pro-1t-IDJIfvB.html",
+   "cmp": {
+    "label": "Xiaomi 15T Pro 1TB",
+    "avg": 472,
+    "n": 4,
+    "pct": -21
+   }
   },
   {
    "type": "telemovel",
@@ -223,7 +283,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Odivelas",
    "date": "06 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-17-air-branco-256-gigas-IDJIQa8.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-17-air-branco-256-gigas-IDJIQa8.html",
+   "cmp": {
+    "label": "iPhone 17 Air 256GB",
+    "avg": 721,
+    "n": 4,
+    "pct": -3
+   }
   },
   {
    "type": "telemovel",
@@ -237,7 +303,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Benfica",
    "date": "Hoje, 00:08",
-   "url": "https://www.olx.pt/d/anuncio/iphone-15-pro-max-512-azul-titanium-IDJ912C.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-15-pro-max-512-azul-titanium-IDJ912C.html",
+   "cmp": {
+    "label": "iPhone 15 Pro Max 512GB",
+    "avg": 724,
+    "n": 8,
+    "pct": 38
+   }
   },
   {
    "type": "telemovel",
@@ -265,7 +337,13 @@ window.OLX_DATA = {
    "note": "Bateria 90%",
    "location": "Cascais E Estoril",
    "date": "Hoje, 00:01",
-   "url": "https://www.olx.pt/d/anuncio/iphone-16-pro-256gb-IDJKQcf.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-16-pro-256gb-IDJKQcf.html",
+   "cmp": {
+    "label": "iPhone 16 Pro 256GB",
+    "avg": 672,
+    "n": 9,
+    "pct": 9
+   }
   },
   {
    "type": "telemovel",
@@ -279,7 +357,13 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\"",
    "location": "Massamá E Monte Abraão",
    "date": "Hoje, 00:03",
-   "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-max-1-t-de-memria-IDJKGgW.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-max-1-t-de-memria-IDJKGgW.html",
+   "cmp": {
+    "label": "iPhone 17 Pro Max 1TB",
+    "avg": 1147,
+    "n": 5,
+    "pct": -4
+   }
   },
   {
    "type": "telemovel",
@@ -293,7 +377,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Alfragide",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-16-128gb-IDJKPYe.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-16-128gb-IDJKPYe.html",
+   "cmp": {
+    "label": "iPhone 16 128GB",
+    "avg": 523,
+    "n": 12,
+    "pct": -4
+   }
   },
   {
    "type": "telemovel",
@@ -307,7 +397,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Vila Franca de Xira",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-13pro-128gb-100-bateria-muito-bom-IDJKPKy.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-13pro-128gb-100-bateria-muito-bom-IDJKPKy.html",
+   "cmp": {
+    "label": "iPhone 13 Pro 128GB",
+    "avg": 306,
+    "n": 10,
+    "pct": 14
+   }
   },
   {
    "type": "telemovel",
@@ -321,7 +417,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Algés, Linda-A-Velha E Cruz Quebrada-Dafundo",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-13-timo-estado-IDJieKY.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-13-timo-estado-IDJieKY.html",
+   "cmp": {
+    "label": "iPhone 13",
+    "avg": 214,
+    "n": 29,
+    "pct": 50
+   }
   },
   {
    "type": "telemovel",
@@ -335,7 +437,13 @@ window.OLX_DATA = {
    "note": "Bateria 100%",
    "location": "São Domingos de Benfica",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-6-64gb-space-grey-IDICKHq.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-6-64gb-space-grey-IDICKHq.html",
+   "cmp": {
+    "label": "iPhone 6 64GB",
+    "avg": 41,
+    "n": 4,
+    "pct": 34
+   }
   },
   {
    "type": "telemovel",
@@ -349,7 +457,13 @@ window.OLX_DATA = {
    "note": "Bateria 96%",
    "location": "Alcântara",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-256-gb-prateado-com-caixa-e-capa-original-apple-IDJKQ3D.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-17-pro-256-gb-prateado-com-caixa-e-capa-original-apple-IDJKQ3D.html",
+   "cmp": {
+    "label": "iPhone 17 Pro 256GB",
+    "avg": 956,
+    "n": 9,
+    "pct": -6
+   }
   },
   {
    "type": "telemovel",
@@ -363,7 +477,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Lumiar",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/xiaomi-redmi-note-11-IDJKQ3q.html"
+   "url": "https://www.olx.pt/d/anuncio/xiaomi-redmi-note-11-IDJKQ3q.html",
+   "cmp": {
+    "label": "Redmi Note 11",
+    "avg": 89,
+    "n": 8,
+    "pct": -10
+   }
   },
   {
    "type": "telemovel",
@@ -377,7 +497,13 @@ window.OLX_DATA = {
    "note": "Bateria 74%",
    "location": "Avenidas Novas",
    "date": "06 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-13-verde-256gb-em-timo-estado-IDJKzZU.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-13-verde-256gb-em-timo-estado-IDJKzZU.html",
+   "cmp": {
+    "label": "iPhone 13 256GB",
+    "avg": 208,
+    "n": 8,
+    "pct": 20
+   }
   },
   {
    "type": "telemovel",
@@ -391,7 +517,13 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\"",
    "location": "São Domingos de Rana",
    "date": "07 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-preto-256gb-como-novo-IDJJrxT.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-preto-256gb-como-novo-IDJJrxT.html",
+   "cmp": {
+    "label": "iPhone 18 Pro 256GB",
+    "avg": 1288,
+    "n": 19,
+    "pct": -11
+   }
   },
   {
    "type": "telemovel",
@@ -405,7 +537,13 @@ window.OLX_DATA = {
    "note": "Descrito como \"como novo\"",
    "location": "Odivelas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-xs-max-64gb-como-novo-IDJI5Gp.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-xs-max-64gb-como-novo-IDJI5Gp.html",
+   "cmp": {
+    "label": "iPhone XS MAX 64GB",
+    "avg": 132,
+    "n": 4,
+    "pct": -9
+   }
   },
   {
    "type": "telemovel",
@@ -419,7 +557,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Oeiras E São Julião Da Barra, Paço De Arcos E Caxias",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-12-pro-128gb-preto-sideral-IDJKQ17.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-12-pro-128gb-preto-sideral-IDJKQ17.html",
+   "cmp": {
+    "label": "iPhone 12 Pro 128GB",
+    "avg": 204,
+    "n": 10,
+    "pct": -9
+   }
   },
   {
    "type": "telemovel",
@@ -447,7 +591,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Benfica",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-duo-azul-escuro-256gb-sem-fatura-IDJKPZi.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-duo-azul-escuro-256gb-sem-fatura-IDJKPZi.html",
+   "cmp": {
+    "label": "iPhone DUO 256GB",
+    "avg": 2253,
+    "n": 29,
+    "pct": -18
+   }
   },
   {
    "type": "telemovel",
@@ -461,7 +611,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Cascais E Estoril",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-se-64gb-2nd-generation-2021-IDIHGu4.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-se-64gb-2nd-generation-2021-IDIHGu4.html",
+   "cmp": {
+    "label": "iPhone SE (2020) 64GB",
+    "avg": 73,
+    "n": 4,
+    "pct": 173
+   }
   },
   {
    "type": "telemovel",
@@ -475,7 +631,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Benfica",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-max-256gb-roxo-2-unidades-sem-fatura-IDJKPYQ.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-max-256gb-roxo-2-unidades-sem-fatura-IDJKPYQ.html",
+   "cmp": {
+    "label": "iPhone 18 Pro Max 256GB",
+    "avg": 1489,
+    "n": 28,
+    "pct": -6
+   }
   },
   {
    "type": "telemovel",
@@ -503,7 +665,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Algueirão-Mem Martins",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-12-pro-com-garantia-bem-estimado-IDJDgJn.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-12-pro-com-garantia-bem-estimado-IDJDgJn.html",
+   "cmp": {
+    "label": "iPhone 12 Pro",
+    "avg": 222,
+    "n": 26,
+    "pct": 35
+   }
   },
   {
    "type": "telemovel",
@@ -531,7 +699,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Loures",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-star-white-selado-aceito-retomas-IDJJwdq.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-duo-256gb-star-white-selado-aceito-retomas-IDJJwdq.html",
+   "cmp": {
+    "label": "iPhone DUO 256GB",
+    "avg": 2253,
+    "n": 29,
+    "pct": 0
+   }
   },
   {
    "type": "telemovel",
@@ -559,7 +733,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Loures",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-max-256gb-glacier-aceito-retomas-IDJI5Xm.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-max-256gb-glacier-aceito-retomas-IDJI5Xm.html",
+   "cmp": {
+    "label": "iPhone 18 Pro Max 256GB",
+    "avg": 1489,
+    "n": 28,
+    "pct": -6
+   }
   },
   {
    "type": "telemovel",
@@ -573,7 +753,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Venteira",
    "date": "07 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-max-IDJKBJ7.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-18-pro-max-IDJKBJ7.html",
+   "cmp": {
+    "label": "iPhone 18 Pro Max",
+    "avg": 1551,
+    "n": 44,
+    "pct": -8
+   }
   },
   {
    "type": "telemovel",
@@ -587,7 +773,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Loures",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/100-testado-num-centro-tcnico-samsung-z-fold-6-512gb-preo-negocivel-garantia-at-02-2028-IDJIlxw.html"
+   "url": "https://www.olx.pt/d/anuncio/100-testado-num-centro-tcnico-samsung-z-fold-6-512gb-preo-negocivel-garantia-at-02-2028-IDJIlxw.html",
+   "cmp": {
+    "label": "Samsung Galaxy Z Fold 6",
+    "avg": 638,
+    "n": 6,
+    "pct": 2
+   }
   },
   {
    "type": "telemovel",
@@ -601,7 +793,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Algueirão-Mem Martins",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-15-pro-256gb-novo-IDJHjZy.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-15-pro-256gb-novo-IDJHjZy.html",
+   "cmp": {
+    "label": "iPhone 15 Pro 256GB",
+    "avg": 569,
+    "n": 9,
+    "pct": 32
+   }
   },
   {
    "type": "telemovel",
@@ -629,7 +827,13 @@ window.OLX_DATA = {
    "note": "Bateria 78%",
    "location": "Alvalade",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-14-plus-256gb-roxo-IDJl3ip.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-14-plus-256gb-roxo-IDJl3ip.html",
+   "cmp": {
+    "label": "iPhone 14 Plus 256GB",
+    "avg": 396,
+    "n": 5,
+    "pct": -29
+   }
   },
   {
    "type": "telemovel",
@@ -643,7 +847,13 @@ window.OLX_DATA = {
    "note": "Bateria 91%",
    "location": "Carcavelos E Parede",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-17-256gb-preto-excelente-estado-IDJKPEv.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-17-256gb-preto-excelente-estado-IDJKPEv.html",
+   "cmp": {
+    "label": "iPhone 17 256GB",
+    "avg": 778,
+    "n": 14,
+    "pct": -10
+   }
   },
   {
    "type": "telemovel",
@@ -657,7 +867,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Almada, Cova Da Piedade, Pragal E Cacilhas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/xiaomi-17t-pro-de-512gb-novo-IDJKPE2.html"
+   "url": "https://www.olx.pt/d/anuncio/xiaomi-17t-pro-de-512gb-novo-IDJKPE2.html",
+   "cmp": {
+    "label": "Xiaomi 17T Pro",
+    "avg": 700,
+    "n": 4,
+    "pct": -21
+   }
   },
   {
    "type": "telemovel",
@@ -671,7 +887,13 @@ window.OLX_DATA = {
    "note": "Bateria 63%",
    "location": "Corroios",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-13-128gb-1-ano-e-10-meses-de-uso-IDJyIvh.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-13-128gb-1-ano-e-10-meses-de-uso-IDJyIvh.html",
+   "cmp": {
+    "label": "iPhone 13 128GB",
+    "avg": 218,
+    "n": 14,
+    "pct": -8
+   }
   },
   {
    "type": "telemovel",
@@ -685,7 +907,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Loures",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-14-pro-max-IDJKPBC.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-14-pro-max-IDJKPBC.html",
+   "cmp": {
+    "label": "iPhone 14 Pro Max",
+    "avg": 435,
+    "n": 31,
+    "pct": -3
+   }
   },
   {
    "type": "telemovel",
@@ -699,7 +927,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Charneca De Caparica E Sobreda",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/samsung-a22-5g-novo-IDHB1jN.html"
+   "url": "https://www.olx.pt/d/anuncio/samsung-a22-5g-novo-IDHB1jN.html",
+   "cmp": {
+    "label": "Samsung Galaxy A22",
+    "avg": 105,
+    "n": 11,
+    "pct": 70
+   }
   },
   {
    "type": "telemovel",
@@ -713,7 +947,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Rio de Mouro",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/iphone-12-128gb-IDJKPxj.html"
+   "url": "https://www.olx.pt/d/anuncio/iphone-12-128gb-IDJKPxj.html",
+   "cmp": {
+    "label": "iPhone 12 128GB",
+    "avg": 156,
+    "n": 10,
+    "pct": 3
+   }
   },
   {
    "type": "telemovel",
@@ -727,7 +967,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Vila Franca de Xira",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/telemvel-oppo-a17-cph2477-64gb-rom-4gb-ram-IDIijxd.html"
+   "url": "https://www.olx.pt/d/anuncio/telemvel-oppo-a17-cph2477-64gb-rom-4gb-ram-IDIijxd.html",
+   "cmp": {
+    "label": "OPPO A17",
+    "avg": 77,
+    "n": 5,
+    "pct": -9
+   }
   },
   {
    "type": "portatil",
@@ -741,7 +987,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Avenidas Novas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/hp-elitebook-830-g7-i5-10310u-8g-16g-256g-512g-IDJJ4x4.html"
+   "url": "https://www.olx.pt/d/anuncio/hp-elitebook-830-g7-i5-10310u-8g-16g-256g-512g-IDJJ4x4.html",
+   "cmp": {
+    "label": "HP EliteBook 830",
+    "avg": 299,
+    "n": 11,
+    "pct": -20
+   }
   },
   {
    "type": "portatil",
@@ -769,7 +1021,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Queluz E Belas",
    "date": "05 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/hp-elitebook-850-g7-c-ecran-15-6-tactil-i5-10310u-16gb-ram-ssd-512gb-IDJ9oG5.html"
+   "url": "https://www.olx.pt/d/anuncio/hp-elitebook-850-g7-c-ecran-15-6-tactil-i5-10310u-16gb-ram-ssd-512gb-IDJ9oG5.html",
+   "cmp": {
+    "label": "HP EliteBook 850",
+    "avg": 352,
+    "n": 10,
+    "pct": 36
+   }
   },
   {
    "type": "portatil",
@@ -867,7 +1125,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Seixal, Arrentela E Aldeia De Paio Pires",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/porttil-acer-aspire-3-a315-55g-IDJHkpB.html"
+   "url": "https://www.olx.pt/d/anuncio/porttil-acer-aspire-3-a315-55g-IDJHkpB.html",
+   "cmp": {
+    "label": "Acer Aspire 3",
+    "avg": 207,
+    "n": 15,
+    "pct": 11
+   }
   },
   {
    "type": "portatil",
@@ -909,7 +1173,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Queluz E Belas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/dell-latitude-5440-14-fullhd-i7-1365u-c-10-cores-32gb-ram-ssd-512gb-IDJvund.html"
+   "url": "https://www.olx.pt/d/anuncio/dell-latitude-5440-14-fullhd-i7-1365u-c-10-cores-32gb-ram-ssd-512gb-IDJvund.html",
+   "cmp": {
+    "label": "Dell Latitude 5440",
+    "avg": 546,
+    "n": 3,
+    "pct": 45
+   }
   },
   {
    "type": "portatil",
@@ -923,7 +1193,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Avenidas Novas",
    "date": "07 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkbook-14-g3-ryzen-5500u-16g-nvme-256gb-IDIdR9m.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkbook-14-g3-ryzen-5500u-16g-nvme-256gb-IDIdR9m.html",
+   "cmp": {
+    "label": "Lenovo ThinkBook 14",
+    "avg": 443,
+    "n": 7,
+    "pct": -32
+   }
   },
   {
    "type": "portatil",
@@ -937,7 +1213,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Queluz E Belas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkpad-l13-13-3-fullhd-i7-10510u-quad-core-16gb-ram-ssd-nvme-500gb-portatil-leve-IDJInvS.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkpad-l13-13-3-fullhd-i7-10510u-quad-core-16gb-ram-ssd-nvme-500gb-portatil-leve-IDJInvS.html",
+   "cmp": {
+    "label": "Lenovo ThinkPad L13",
+    "avg": 402,
+    "n": 5,
+    "pct": 22
+   }
   },
   {
    "type": "portatil",
@@ -1091,7 +1373,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Queluz E Belas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/dell-latitude-7200-ecran-12-3-fullhd-i5-8365u-quad-core-8gb-ram-ssd-nvme-256gb-IDJJzGO.html"
+   "url": "https://www.olx.pt/d/anuncio/dell-latitude-7200-ecran-12-3-fullhd-i5-8365u-quad-core-8gb-ram-ssd-nvme-256gb-IDJJzGO.html",
+   "cmp": {
+    "label": "Dell Latitude 7200",
+    "avg": 292,
+    "n": 4,
+    "pct": -35
+   }
   },
   {
    "type": "portatil",
@@ -1133,7 +1421,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Queluz E Belas",
    "date": "05 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkpad-e14-14-1-fullhd-i7-10510u-quad-core-16gb-ram-2-discos-IDISy7k.html"
+   "url": "https://www.olx.pt/d/anuncio/lenovo-thinkpad-e14-14-1-fullhd-i7-10510u-quad-core-16gb-ram-2-discos-IDISy7k.html",
+   "cmp": {
+    "label": "Lenovo ThinkPad E14",
+    "avg": 512,
+    "n": 7,
+    "pct": -12
+   }
   },
   {
    "type": "portatil",
@@ -1147,7 +1441,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Lumiar",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/dell-latitude-e7250-i7-16gb-ram-ssd-256gb-12-5-IDJydkC.html"
+   "url": "https://www.olx.pt/d/anuncio/dell-latitude-e7250-i7-16gb-ram-ssd-256gb-12-5-IDJydkC.html",
+   "cmp": {
+    "label": "Dell Latitude E7250",
+    "avg": 243,
+    "n": 3,
+    "pct": 3
+   }
   },
   {
    "type": "portatil",
@@ -1273,7 +1573,13 @@ window.OLX_DATA = {
    "note": "Bateria 81%",
    "location": "Venda Do Pinheiro E Santo Estêvão Das Galés",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/apple-macbook-pro-14-2023-chip-m2-pro-16gb-ram-512gb-ssd-IDJJzdd.html"
+   "url": "https://www.olx.pt/d/anuncio/apple-macbook-pro-14-2023-chip-m2-pro-16gb-ram-512gb-ssd-IDJJzdd.html",
+   "cmp": {
+    "label": "MacBook Pro M2",
+    "avg": 1130,
+    "n": 14,
+    "pct": -7
+   }
   },
   {
    "type": "portatil",
@@ -1287,7 +1593,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Avenidas Novas",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/hp-probook-440-g8-i5-1145g7-16g-256gb-IDIUh5c.html"
+   "url": "https://www.olx.pt/d/anuncio/hp-probook-440-g8-i5-1145g7-16g-256gb-IDIUh5c.html",
+   "cmp": {
+    "label": "HP ProBook 440",
+    "avg": 361,
+    "n": 16,
+    "pct": -20
+   }
   },
   {
    "type": "portatil",
@@ -1413,7 +1725,13 @@ window.OLX_DATA = {
    "note": "",
    "location": "Santo António da Charneca",
    "date": "08 dezembro",
-   "url": "https://www.olx.pt/d/anuncio/dell-latitude-5400-inte-core-i5-16gb-ssd-256gb-full-hd-windows-11-IDJHD5a.html"
+   "url": "https://www.olx.pt/d/anuncio/dell-latitude-5400-inte-core-i5-16gb-ssd-256gb-full-hd-windows-11-IDJHD5a.html",
+   "cmp": {
+    "label": "Dell Latitude 5400",
+    "avg": 233,
+    "n": 6,
+    "pct": 41
+   }
   },
   {
    "type": "portatil",
