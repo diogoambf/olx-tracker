@@ -231,7 +231,6 @@
   </div>
 
   <div id="viewDescidas" hidden>
-    <div class="mock-banner"><b>Exemplo de demonstração.</b> Os anúncios e preços desta página são inventados, para mostrar como vão aparecer as descidas de preço. O registo real começa na próxima atualização: as descidas aparecem a partir da segunda recolha.</div>
     <div class="an-head">
       <div>
         <h2>Descidas de preço</h2>
@@ -249,9 +248,6 @@
       </div>
     </div>
     <div class="list" id="dList"></div>
-    <h3 class="d-sub">Desapareceram desde a última recolha</h3>
-    <p class="d-subp">Anúncios que deixaram de aparecer no OLX: provavelmente foram vendidos. Ajudam a perceber a que preço as coisas saem.</p>
-    <div class="list" id="dGone"></div>
   </div>
 
   <div id="viewQa" class="qa" hidden>
@@ -287,8 +283,8 @@
     <details><summary>Que anúncios entram na Análise?</summary><p>Os que estão pelo menos 3% abaixo da média do seu modelo e têm o estado indicado (sem peças nem avarias). Inclui os anúncios da lista e os usados nas comparações.</p></details>
 
     <h3>Descidas de preço</h3>
-    <details><summary>Como são registadas as descidas de preço?</summary><p>O OLX não mostra o histórico de preços, por isso o TecHugo guarda o preço de cada anúncio em cada atualização e compara com a anterior. Quando um preço desce, o anúncio aparece no separador <b>Descidas</b>, com o preço antigo, o novo, quanto baixou e um gráfico da evolução. Os anúncios que deixam de aparecer ficam em "Desapareceram" (provavelmente foram vendidos).</p></details>
-    <details><summary>Porque é que o separador Descidas diz "Exemplo de demonstração"?</summary><p>Porque o registo ainda não começou: para haver uma descida é preciso pelo menos duas recolhas. Até lá, a página mostra anúncios inventados só para se perceber como vai ficar.</p></details>
+    <details><summary>Como são registadas as descidas de preço?</summary><p>O OLX não mostra o histórico de preços, por isso o TecHugo guarda o preço de cada anúncio em cada atualização e compara com as anteriores. Quando um preço desce, o anúncio aparece no separador <b>Descidas</b>, com o preço antigo, o novo, quanto baixou e um gráfico da evolução.</p></details>
+    <details><summary>Porque é que o separador Descidas está vazio?</summary><p>O registo começou a 9 de dezembro de 2026, com os preços desse dia como ponto de partida. Para haver uma descida é preciso pelo menos uma segunda recolha.</p></details>
     <details><summary>Para que serve o botão "Pedir atualização"?</summary><p>Abre a conversa no Claude onde o TecHugo é mantido, para pedir uma nova recolha dos anúncios. Só funciona para quem tem acesso a essa conversa. O site não se atualiza sozinho porque é estático: a recolha tem de ser feita a partir do browser, no computador do dono.</p></details>
 
     <h3>Filtros</h3>
@@ -341,7 +337,7 @@
   </footer>
 </div>
 
-<script src="data.js?v=20261209-0315"></script>
+<script src="data.js?v=20261209-0255"></script>
 <script>
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
@@ -595,25 +591,22 @@ document.getElementById('anMore').addEventListener('click', () => { an.shown += 
 
 const fBar = makeFilterBar(document.getElementById('fBar'), ANUNCIOS_KEYS, state.sel, () => state.group && GROUPS[state.group] ? GROUPS[state.group].members : DATA.items, () => { state.page = 1; render(); }, document.getElementById('fClear'));
 
-// ---------- Descidas (exemplo com dados inventados) ----------
-const MOCK_TODAY = new Date('2026-12-09');
-const MOCK_DROPS = [
-  {device:'iPhone 14 Pro 128GB Roxo-escuro', type:'telemovel', estado:'Usado', loc:'Odivelas', avg:430, hist:[['2026-12-01',520],['2026-12-04',480],['2026-12-08',445]]},
-  {device:'Lenovo ThinkPad T14 Gen 2 i5 16GB', type:'portatil', estado:'Usado', loc:'Lumiar', avg:390, hist:[['2026-11-20',450],['2026-12-06',380]]},
-  {device:'Samsung Galaxy S24 256GB', type:'telemovel', estado:'Novo', loc:'Amadora', avg:610, hist:[['2026-12-02',690],['2026-12-07',640],['2026-12-09',600]]},
-  {device:'MacBook Air M2 8GB 256GB', type:'portatil', estado:'Usado', loc:'Loures', avg:760, hist:[['2026-11-18',850],['2026-11-27',800]]},
-  {device:'iPhone 13 128GB Meia-noite', type:'telemovel', estado:'Usado', loc:'Pontinha', avg:215, hist:[['2026-12-05',240],['2026-12-08',225]]},
-  {device:'HP EliteBook 840 G8 i5 16GB', type:'portatil', estado:'Recondicionado', loc:'Benfica', avg:360, hist:[['2026-11-10',420],['2026-11-21',395],['2026-11-26',370]]},
-  {device:'Xiaomi Redmi Note 13 Pro 256GB', type:'telemovel', estado:'Usado', loc:'Odivelas', avg:205, hist:[['2026-11-30',230],['2026-12-09',210]]},
-];
-const MOCK_GONE = [
-  {device:'iPhone 15 Pro 256GB Titânio Natural', type:'telemovel', estado:'Usado', loc:'Arroios', avg:569, last:530, days:6, lastSeen:'2026-12-08'},
-  {device:'Dell Latitude 7420 i7 16GB', type:'portatil', estado:'Usado', loc:'Oeiras', avg:410, last:380, days:12, lastSeen:'2026-12-07'},
-  {device:'Samsung Galaxy A54 128GB', type:'telemovel', estado:'Usado', loc:'Odivelas', avg:190, last:200, days:3, lastSeen:'2026-12-08'},
-];
+// ---------- Descidas: comparam o preço de cada anúncio entre recolhas ----------
+const HIST = DATA.history || {};
+const TODAY = new Date();
 const fmtDay = (iso) => new Date(iso).toLocaleDateString('pt-PT', {day:'numeric', month:'short'}).replace('.', '');
-const daysAgo = (iso) => Math.round((MOCK_TODAY - new Date(iso)) / 864e5);
+const daysAgo = (iso) => Math.max(0, Math.round((TODAY - new Date(iso)) / 864e5));
 const dState = {period:'7', sort:'pct'};
+const AD_BY_URL = new Map(ALL_ADS.map(i => [i.url, i]));
+const DROPS = Object.entries(HIST).map(([url, h]) => {
+  const ad = AD_BY_URL.get(url);
+  if (!ad || h.length < 2) return null;
+  // só conta como descida se o preço atual for mais baixo do que o primeiro registado
+  const first = h[0][1], now = h[h.length - 1][1];
+  if (!(now < first)) return null;
+  const lastDrop = [...h].reverse().find((x, k, arr) => k < arr.length - 1 && x[1] < arr[k + 1][1]) || h[h.length - 1];
+  return {ad, hist: h, first, now, lastDrop: lastDrop[0]};
+}).filter(Boolean);
 function spark(hist){
   const W = 230, H = 64, P = 6, ps = hist.map(h => h[1]), lo = Math.min(...ps), hi = Math.max(...ps);
   const t0 = new Date(hist[0][0]), t1 = new Date(hist[hist.length - 1][0]), span = Math.max(1, t1 - t0);
@@ -625,44 +618,39 @@ function spark(hist){
   </svg>`;
 }
 function dropCard(m){
-  const first = m.hist[0][1], now = m.hist[m.hist.length - 1][1], diff = first - now, pct = Math.round(diff / first * 100);
-  const lastDrop = m.hist[m.hist.length - 1][0], n = m.hist.length - 1, vs = Math.round((now - m.avg) / m.avg * 100);
-  return `<div class="card drop">
+  const i = m.ad, diff = m.first - m.now, pct = Math.round(diff / m.first * 100);
+  const n = m.hist.filter((x, k) => k && x[1] < m.hist[k - 1][1]).length;
+  return `<div class="card drop${isMine(i) ? ' mine' : ''}">
     <div>
-      <div class="type">${m.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
-      <div class="device">${esc(m.device)}</div>
-      <div class="meta">📍 ${esc(m.loc)} · ${esc(m.estado)} · a ser acompanhado há ${daysAgo(m.hist[0][0])} dias</div>
+      <div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
+      <div class="device">${esc(i.device)}${isMine(i) ? '<span class="tag-mine">HUGO</span>' : ''}</div>
+      ${i.seller ? `<div class="seller">👤 Anunciante: <b>${esc(i.seller)}</b></div>` : ''}
+      <div class="meta">📍 ${[i.location, i.estado, 'acompanhado há ' + daysAgo(m.hist[0][0]) + ' dias'].filter(Boolean).map(esc).join(' · ')}</div>
       <div class="hist">${m.hist.map(([d, p]) => `<span>${fmtDay(d)}: <b>${eur(p)}</b></span>`).join(' → ')}</div>
-      <div class="avg">Média do modelo: <b>${eur(m.avg)}</b> · agora ${vs <= 0 ? `${Math.abs(vs)}% abaixo` : `${vs}% acima`}</div>
+      ${i.cmp ? `<div class="avg">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b> · agora ${i.cmp.pct <= 0 ? Math.abs(i.cmp.pct) + '% abaixo' : i.cmp.pct + '% acima'}</div>` : ''}
     </div>
-    <div class="spark-wrap">${spark(m.hist)}<div class="spark-cap"><span>${fmtDay(m.hist[0][0])}</span><span>${n} ${n === 1 ? 'descida' : 'descidas'}</span><span>${fmtDay(lastDrop)}</span></div></div>
+    <div class="spark-wrap">${spark(m.hist)}<div class="spark-cap"><span>${fmtDay(m.hist[0][0])}</span><span>${n} ${n === 1 ? 'descida' : 'descidas'}</span><span>${fmtDay(m.hist[m.hist.length - 1][0])}</span></div></div>
     <div class="c-side">
-      <div class="was">${eur(first)}</div>
-      <div class="price">${eur(now)}</div>
-      <div class="drop-badge">↓ ${eur(diff)} (−${pct}%)<small>última descida ${daysAgo(lastDrop) === 0 ? 'hoje' : `há ${daysAgo(lastDrop)} ${daysAgo(lastDrop) === 1 ? 'dia' : 'dias'}`}</small></div>
-      <a href="#descidas" onclick="return false" style="color:var(--text-faint);cursor:default">Ver no OLX (exemplo)</a>
+      <div class="was">${eur(m.first)}</div>
+      <div class="price">${eur(m.now)}</div>
+      <div class="drop-badge">↓ ${eur(diff)} (−${pct}%)<small>última descida ${daysAgo(m.lastDrop) === 0 ? 'hoje' : `há ${daysAgo(m.lastDrop)} ${daysAgo(m.lastDrop) === 1 ? 'dia' : 'dias'}`}</small></div>
+      <a href="${esc(i.url)}" target="_blank" rel="noopener">Ver no OLX →</a>
     </div>
   </div>`;
 }
 function renderDescidas(){
-  let list = MOCK_DROPS.filter(m => dState.period === 'all' || daysAgo(m.hist[m.hist.length - 1][0]) <= +dState.period);
-  const d = (m) => m.hist[0][1] - m.hist[m.hist.length - 1][1];
-  const p = (m) => d(m) / m.hist[0][1];
-  list = list.slice().sort(dState.sort === 'eur' ? (a, b) => d(b) - d(a) : dState.sort === 'recent' ? (a, b) => new Date(b.hist[b.hist.length - 1][0]) - new Date(a.hist[a.hist.length - 1][0]) : (a, b) => p(b) - p(a));
+  const d = (m) => m.first - m.now, p = (m) => d(m) / m.first;
+  let list = DROPS.filter(m => dState.period === 'all' || daysAgo(m.lastDrop) <= +dState.period);
+  list = list.slice().sort(dState.sort === 'eur' ? (a, b) => d(b) - d(a) : dState.sort === 'recent' ? (a, b) => new Date(b.lastDrop) - new Date(a.lastDrop) : (a, b) => p(b) - p(a));
+  const tracked = Object.keys(HIST).length, snaps = new Set(Object.values(HIST).flatMap(h => h.map(x => x[0]))).size;
   document.getElementById('dCount').textContent = list.length;
-  const total = list.reduce((s, m) => s + d(m), 0), best = list[0] ? Math.max(...list.map(p)) : 0;
   document.getElementById('dStats').innerHTML = `
     <div class="stat"><div class="stat-v">${list.length}</div><div class="stat-l">anúncios baixaram de preço</div></div>
-    <div class="stat"><div class="stat-v good">${list.length ? eur(Math.round(total / list.length)) : '—'}</div><div class="stat-l">descida média</div></div>
-    <div class="stat"><div class="stat-v good">${list.length ? '−' + Math.round(best * 100) + '%' : '—'}</div><div class="stat-l">maior descida</div></div>
-    <div class="stat"><div class="stat-v">${MOCK_GONE.length}</div><div class="stat-l">desapareceram (vendidos?)</div></div>`;
-  document.getElementById('dList').innerHTML = list.length ? list.map(dropCard).join('') : '<div class="empty">Nenhuma descida neste período.</div>';
-  document.getElementById('dGone').innerHTML = MOCK_GONE.map(m => `<div class="card drop gone">
-    <div><div class="type">${m.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div><div class="device">${esc(m.device)}<span class="gone-tag">SAIU</span></div>
-      <div class="meta">📍 ${esc(m.loc)} · ${esc(m.estado)} · esteve à venda ${m.days} dias · visto pela última vez a ${fmtDay(m.lastSeen)}</div></div>
-    <div class="avg">Média do modelo: <b>${eur(m.avg)}</b><br>Último preço ${m.last <= m.avg ? `${Math.round((m.avg - m.last) / m.avg * 100)}% abaixo` : `${Math.round((m.last - m.avg) / m.avg * 100)}% acima`} da média</div>
-    <div class="c-side"><div class="price">${eur(m.last)}</div><div class="stat-l">último preço pedido</div></div>
-  </div>`).join('');
+    <div class="stat"><div class="stat-v good">${list.length ? eur(Math.round(list.reduce((s, m) => s + d(m), 0) / list.length)) : '—'}</div><div class="stat-l">descida média</div></div>
+    <div class="stat"><div class="stat-v good">${list.length ? '−' + Math.round(Math.max(...list.map(p)) * 100) + '%' : '—'}</div><div class="stat-l">maior descida</div></div>
+    <div class="stat"><div class="stat-v">${tracked}</div><div class="stat-l">anúncios acompanhados · ${snaps} ${snaps === 1 ? 'recolha' : 'recolhas'}</div></div>`;
+  document.getElementById('dList').innerHTML = list.length ? list.map(dropCard).join('') :
+    `<div class="empty">${snaps < 2 ? 'Ainda não há descidas registadas.<br>Os preços de hoje ficaram guardados como ponto de partida: as descidas aparecem a partir da próxima atualização.' : 'Nenhuma descida neste período.'}</div>`;
 }
 document.getElementById('dPeriod').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
