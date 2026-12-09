@@ -170,6 +170,17 @@
   .m-hint{ font-size:12px; color:var(--text-dim); background:#F1F5F9; border-radius:8px; padding:8px 10px; }
   .m-hint:empty{ display:none; }
   .m-actions{ display:flex; justify-content:flex-end; gap:8px; margin-top:4px; }
+  .star{ font-size:18px; line-height:1; color:#94A3B8; background:none; border:none; padding:0 6px 0 0; cursor:pointer; vertical-align:-2px; font-family:inherit; }
+  .star:hover, .star.on{ color:#F59E0B; }
+  .tag-edit{ display:inline-block; font-size:10px; font-weight:700; letter-spacing:0.06em; color:#5B21B6; background:#EDE9FE; padding:2px 6px; border-radius:4px; margin-left:8px; vertical-align:1px; }
+  .fact.edited{ background:#F5F3FF !important; box-shadow:inset 0 -2px 0 #8B5CF6; }
+  .edited-price{ text-decoration:underline; text-decoration-color:#8B5CF6; text-decoration-thickness:2px; text-underline-offset:4px; }
+  .mynote{ font-size:12px; color:#5B21B6; background:#F5F3FF; border-radius:6px; padding:4px 8px; margin-top:6px; display:inline-block; }
+  .edit-btn{ font-family:inherit; font-size:12px; font-weight:600; color:var(--text-dim); background:none; border:1px solid var(--line); border-radius:6px; padding:4px 10px; cursor:pointer; }
+  .edit-btn:hover{ color:var(--teal); border-color:var(--teal); }
+  .tab-n{ display:inline-block; min-width:18px; font-size:11px; font-weight:700; color:#FFFFFF; background:#F59E0B; border-radius:9px; padding:1px 6px; margin-left:4px; vertical-align:1px; text-align:center; }
+  .tab-n:empty{ display:none; }
+  .m-actions [hidden]{ display:none; }
   .tabs{ display:flex; gap:4px; overflow-x:auto; scrollbar-width:none; border-bottom:1px solid var(--line); margin-top:4px; }
   .tabs a{ white-space:nowrap; flex-shrink:0; padding:14px 18px 12px; font-size:14px; font-weight:600; color:var(--text-dim); text-decoration:none; border-bottom:3px solid transparent; margin-bottom:-1px; }
   .tabs a:hover{ color:var(--text); }
@@ -260,6 +271,7 @@
     <a href="#analise" id="tabAnalise">Análise</a>
     <a href="#descidas" id="tabDescidas">Descidas</a>
     <a href="#retoma" id="tabRetoma">Retoma</a>
+    <a href="#favoritos" id="tabFavoritos">Favoritos <span class="tab-n" id="favN"></span></a>
     <a href="#qa" id="tabQa">Q&amp;A</a>
   </nav>
 
@@ -277,6 +289,7 @@
           <li><b>Garantia: 18 pontos.</b></li>
           <li><b>Fatura: 12 pontos.</b></li>
           <li><b>Danos referidos na descrição: menos 15 pontos.</b></li>
+          <li>Se editares um anúncio (✎ Editar), a pontuação usa os teus dados.</li>
           <li>Só entram anúncios com o estado indicado (sem peças nem avarias) e pelo menos 3% abaixo da média.</li>
         </ul>
       </details>
@@ -307,6 +320,35 @@
       </div>
     </div>
     <div class="list" id="dList"></div>
+  </div>
+
+  <div id="viewFavoritos" hidden>
+    <div class="an-head"><div><h2>Favoritos</h2><p>Os anúncios que marcaste com ☆, do mais recente para o mais antigo. Ficam guardados neste browser.</p></div></div>
+    <div class="controls"><div class="toolbar"><span id="favClear"></span><div class="count"><b id="favCount">0</b>favoritos</div></div></div>
+    <div class="list" id="favList"></div>
+  </div>
+
+  <div class="modal-bg" id="edModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="edTitle">
+      <h3 id="edTitle">Editar anúncio</h3>
+      <div class="m-hint" id="edDevice"></div>
+      <div class="m-row">
+        <label class="m-field"><span class="rt-lab">Preço</span><div class="rt-eur"><input type="number" id="edPrice" min="0" step="5"><span>€</span></div></label>
+        <label class="m-field"><span class="rt-lab">Estado</span><select id="edEstado"><option>Novo</option><option>Usado</option><option>Recondicionado</option><option>Para peças</option><option>Não indicado</option></select></label>
+      </div>
+      <div class="m-row">
+        <label class="m-field"><span class="rt-lab">Fatura</span><select id="edFatura"><option>Sim</option><option>Não</option><option>Não indicado</option></select></label>
+        <label class="m-field"><span class="rt-lab">Garantia</span><select id="edGarantia"><option>Sim</option><option>Não</option><option>Não indicado</option></select></label>
+      </div>
+      <div class="m-row">
+        <label class="m-field"><span class="rt-lab">Danos</span><select id="edDanos"><option>Sim</option><option>Não</option><option>Não indicado</option></select></label>
+        <label class="m-field"><span class="rt-lab">Negociável</span><select id="edNeg"><option>Sim</option><option>Não</option><option>Não indicado</option></select></label>
+      </div>
+      <label class="m-field"><span class="rt-lab">Aceita retoma</span><select id="edRetoma"><option>Sim</option><option>Não</option><option>Não indicado</option></select></label>
+      <label class="m-field"><span class="rt-lab">As minhas notas</span><input type="text" id="edNote" maxlength="200" placeholder="Ex.: falei com o vendedor a 9/12, aceita 400 €"></label>
+      <div id="edError" class="rt-error" hidden></div>
+      <div class="m-actions"><button type="button" class="rt-clear" id="edReset">Repor original</button><span style="flex:1"></span><button type="button" class="rt-clear" id="edCancel">Cancelar</button><button type="button" class="rt-sim" id="edSave">Guardar</button></div>
+    </div>
   </div>
 
   <div id="viewRetoma" hidden>
@@ -378,7 +420,7 @@
 
     <h3>Sobre o TecHugo</h3>
     <details open><summary>O que é o TecHugo?</summary><p>É uma lista de telemóveis e portáteis à venda no OLX.pt, num raio de 20 km de Odivelas. Para cada anúncio mostra o preço, o estado, se é negociável, se aceita retoma, se tem fatura, garantia ou danos, e se o preço está acima ou abaixo da média de anúncios parecidos.</p></details>
-    <details><summary>Que separadores existem?</summary><p><b>Anúncios</b>: a lista principal, com filtros e pesquisa. <b>Análise</b>: os melhores negócios ordenados por pontuação. <b>Descidas</b>: anúncios que baixaram de preço. <b>Retoma</b>: simulador para saber se uma troca compensa. <b>Q&amp;A</b>: esta página.</p></details>
+    <details><summary>Que separadores existem?</summary><p><b>Anúncios</b>: a lista principal, com filtros e pesquisa. <b>Análise</b>: os melhores negócios ordenados por pontuação. <b>Descidas</b>: anúncios que baixaram de preço. <b>Retoma</b>: simulador para saber se uma troca compensa. <b>Favoritos</b>: os anúncios que marcaste com ☆. <b>Q&amp;A</b>: esta página.</p></details>
     <details><summary>Que zona e que categorias cobre?</summary><p>Odivelas e tudo o que o OLX considera num raio de 20 km (por exemplo Lisboa, Loures, Amadora, Oeiras, Almada, Sintra e Vila Franca de Xira). Só as categorias Telemóveis e Portáteis.</p></details>
 
     <h3>Dados</h3>
@@ -413,6 +455,11 @@
     <details><summary>Como funciona o simulador de retoma?</summary><p>Indicas o equipamento que dás, os equipamentos que recebes e o dinheiro que recebes ou pagas. Para cada equipamento, o simulador usa a <b>mediana dos preços pedidos</b> nos anúncios desse modelo na zona (por capacidade e estado, quando há anúncios suficientes) e ajusta: Novo +15%, Recondicionado −8%, Para peças −70%, com danos −15%, com garantia +5%, com fatura +3%. Depois tira 10% de negociação para chegar a um valor de revenda realista. O negócio <b>compensa</b> se o que recebes vale mais de 5% acima do que dás, é <b>equilibrado</b> se a diferença for menor do que 5%, e <b>não compensa</b> abaixo disso.</p></details>
     <details><summary>O que é a "confiança" da estimativa?</summary><p>Depende de quantos anúncios parecidos existem: alta com 8 ou mais, média com 4 a 7, baixa com menos ou quando o modelo é genérico (as versões variam muito de preço). Se o modelo não estiver na lista, podes indicar tu um valor, e a confiança fica baixa.</p></details>
     <details><summary>O que preencho no simulador fica guardado?</summary><p>Fica guardado só no teu browser, para não teres de voltar a preencher. Ninguém mais o vê. "Limpar tudo" apaga.</p></details>
+
+    <h3>Favoritos e edições</h3>
+    <details><summary>Como funcionam os favoritos?</summary><p>Carrega na estrela ☆ de qualquer anúncio (em Anúncios, nas páginas de comparação ou na Análise) para o guardar no separador <b>Favoritos</b>. Carrega outra vez para o tirar.</p></details>
+    <details><summary>Posso corrigir a informação de um anúncio?</summary><p>Sim. Em "✎ Editar" podes mudar o preço, o estado, a fatura, a garantia, os danos, se é negociável e se aceita retoma, e juntar uma nota tua (por exemplo, o que o vendedor te disse). O anúncio fica com a etiqueta <b>EDITADO</b>, os campos alterados ficam assinalados, e a comparação com a média, a pontuação da Análise e os filtros passam a usar os teus dados. "Repor original" volta aos dados recolhidos do OLX.</p></details>
+    <details><summary>Os favoritos e as edições são partilhados?</summary><p>Não. Ficam guardados só no browser onde os fizeste: não aparecem noutro computador ou telemóvel, nem a outras pessoas que abram o site. Se limpares os dados do browser, perdem-se.</p></details>
 
     <h3>Filtros</h3>
     <details><summary>Como funcionam os filtros?</summary><p>Em cada filtro podes escolher um ou vários valores. Sem nenhum valor escolhido, ou com todos escolhidos, o filtro fica em "Todos" e não restringe nada. Com um ou mais valores (mas não todos), só aparecem os anúncios com um desses valores. Nos filtros Sim/Não, os anúncios "Não indicado" só aparecem quando o filtro está em "Todos".</p></details>
@@ -468,6 +515,24 @@ document.getElementById('updated').textContent = DATA.updated;
 const state = { sel:{}, sort:'recent', q:'', page:1, size:10, group:null, from:null };
 const YN = ['Sim', 'Não'];
 const ALL_ADS = (() => { const m = new Map(); for (const i of DATA.items) m.set(i.url, i); for (const g of Object.values(DATA.groups || {})) for (const i of g.members) if (!m.has(i.url)) m.set(i.url, i); return [...m.values()]; })();
+// Favoritos e edições ficam guardados neste browser.
+const store = { get(k, d){ try { return JSON.parse(localStorage.getItem(k)) || d; } catch(e) { return d; } }, set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} } };
+const FAVS = store.get('techugo-favs', {});
+const EDITS = store.get('techugo-edits', {});
+const EDIT_FIELDS = ['price','estado','negociavel','retoma','fatura','garantia','danos','myNote'];
+const sameUrl = (url) => [...DATA.items, ...Object.values(DATA.groups || {}).flatMap(g => g.members)].filter(i => i.url === url);
+const ORIG = {};
+for (const i of [...DATA.items, ...Object.values(DATA.groups || {}).flatMap(g => g.members)]) if (!ORIG[i.url]) ORIG[i.url] = Object.fromEntries(EDIT_FIELDS.map(f => [f, i[f]]));
+function applyEdit(url){
+  const e = EDITS[url] || {}, o = ORIG[url];
+  if (!o) return;
+  for (const i of sameUrl(url)){
+    for (const f of EDIT_FIELDS) i[f] = f in e ? e[f] : o[f];
+    i.edited = Object.keys(e).filter(f => f !== 'myNote' && e[f] !== o[f]);
+    if (i.cmp && i.price != null) i.cmp.pct = Math.round((i.price - i.cmp.avg) / i.cmp.avg * 100);
+  }
+}
+Object.keys(EDITS).forEach(applyEdit);
 const brandsOf = (t) => { const c = {}; ALL_ADS.filter(i => i.type === t).forEach(i => c[i.brand] = (c[i.brand] || 0) + 1); return Object.keys(c).sort((a, b) => (a === 'Outra') - (b === 'Outra') || c[b] - c[a]); };
 const FILTERS = {
   type:     {label:'Tipo', get: i => i.type, options: [['telemovel','Telemóveis'], ['portatil','Portáteis']]},
@@ -557,27 +622,30 @@ function cardHtml(i, o = {}){
     <div class="card card-row${o.current ? ' current' : ''}${isMine(i) ? ' mine' : ''}">
       <div>
         ${o.top || ''}<div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
-        <div class="device">${esc(i.device)}${o.current ? '<span class="tag-current">ESTE ANÚNCIO</span>' : ''}${isMine(i) ? '<span class="tag-mine">HUGO</span>' : ''}</div>
+        <div class="device"><button type="button" class="star${FAVS[i.url] ? ' on' : ''}" data-fav="${esc(i.url)}" aria-label="${FAVS[i.url] ? 'Tirar dos favoritos' : 'Adicionar aos favoritos'}" title="${FAVS[i.url] ? 'Tirar dos favoritos' : 'Adicionar aos favoritos'}">${FAVS[i.url] ? '★' : '☆'}</button>${esc(i.device)}${o.current ? '<span class="tag-current">ESTE ANÚNCIO</span>' : ''}${isMine(i) ? '<span class="tag-mine">HUGO</span>' : ''}${i.edited && i.edited.length ? '<span class="tag-edit">EDITADO</span>' : ''}</div>
         ${i.seller ? `<div class="seller">👤 Anunciante: <b>${esc(i.seller)}</b></div>` : ''}
+        ${i.myNote ? `<div class="mynote">📝 ${esc(i.myNote)}</div>` : ''}
         ${i.note ? `<div class="note" style="margin-top:5px">${esc(i.note)}</div>` : ''}
         ${[i.location, i.date].filter(Boolean).length ? `<div class="meta">📍 ${[i.location, i.date].filter(Boolean).map(esc).join(' · ')}</div>` : ''}
         ${i.cmp ? (o.grp ? `<div class="avg">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b></div>` : `<div class="avg"><a class="avg-link" href="#media=${encodeURIComponent(i.cmp.g)}&de=${encodeURIComponent(i.url)}">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b> · ver os ${i.cmp.n} anúncios →</a></div>`) : (i.price != null ? `<div class="avg">Poucos anúncios parecidos para calcular a média.</div>` : '')}
       </div>
       <div class="facts">
-        <div class="fact"><div class="fact-label">ESTADO</div><div class="fact-value ${estadoClass(i.estado)}">${esc(i.estado)}</div></div>
-        <div class="fact"><div class="fact-label">NEGOCIÁVEL</div><div class="fact-value">${yn(i.negociavel)}</div></div>
-        <div class="fact"><div class="fact-label">RETOMA</div><div class="fact-value">${yn(i.retoma)}</div></div>
-        <div class="fact"><div class="fact-label">FATURA</div><div class="fact-value">${yn(i.fatura)}</div></div>
-        <div class="fact"><div class="fact-label">GARANTIA</div><div class="fact-value">${yn(i.garantia)}</div></div>
-        <div class="fact"><div class="fact-label">DANOS</div><div class="fact-value">${ynBad(i.danos)}</div></div>
+        <div class="fact${ed(i,'estado')}"><div class="fact-label">ESTADO</div><div class="fact-value ${estadoClass(i.estado)}">${esc(i.estado)}</div></div>
+        <div class="fact${ed(i,'negociavel')}"><div class="fact-label">NEGOCIÁVEL</div><div class="fact-value">${yn(i.negociavel)}</div></div>
+        <div class="fact${ed(i,'retoma')}"><div class="fact-label">RETOMA</div><div class="fact-value">${yn(i.retoma)}</div></div>
+        <div class="fact${ed(i,'fatura')}"><div class="fact-label">FATURA</div><div class="fact-value">${yn(i.fatura)}</div></div>
+        <div class="fact${ed(i,'garantia')}"><div class="fact-label">GARANTIA</div><div class="fact-value">${yn(i.garantia)}</div></div>
+        <div class="fact${ed(i,'danos')}"><div class="fact-label">DANOS</div><div class="fact-value">${ynBad(i.danos)}</div></div>
       </div>
       <div class="c-side">
-        ${i.price != null ? `<div class="price">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
+        ${i.price != null ? `<div class="price${ed(i,'price') ? ' edited-price' : ''}">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
         ${o.side || ''}${vsHtml(i)}
         <a href="${esc(i.url)}" target="_blank" rel="noopener">Ver no OLX →</a>
+        <button type="button" class="edit-btn" data-edit="${esc(i.url)}">✎ Editar</button>
       </div>
     </div>`;
 }
+const ed = (i, f) => i.edited && i.edited.includes(f) ? ' edited' : '';
 function vsHtml(i){
   if (!i.cmp) return '';
   const c = i.cmp, diff = Math.abs(i.price - c.avg);
@@ -692,8 +760,9 @@ function dealScore(i){
   if (dmg) parts.push(['Com danos', dmg]);
   return {total: disc + est + gar + fat + dmg, parts};
 }
-const DEALS = POOL.map(i => ({i, s: dealScore(i)})).filter(x => x.s)
-  .sort((a, b) => b.s.total - a.s.total || a.i.cmp.pct - b.i.cmp.pct);
+let DEALS = [];
+function computeDeals(){ DEALS = POOL.map(i => ({i, s: dealScore(i)})).filter(x => x.s).sort((a, b) => b.s.total - a.s.total || a.i.cmp.pct - b.i.cmp.pct); }
+computeDeals();
 const an = {sel:{}, shown:20};
 const ANALISE_KEYS = ['type','marcaTel','marcaPort','estado','negociavel','retoma','fatura','garantia','danos'];
 function renderAnalise(){
@@ -927,18 +996,77 @@ document.getElementById('rtSim').addEventListener('click', () => {
   document.getElementById('rtResult').scrollIntoView({behavior:'smooth', block:'start'});
 });
 
+// ---------- Favoritos ----------
+function updateFavCount(){ const n = Object.keys(FAVS).filter(u => ORIG[u]).length; document.getElementById('favN').textContent = n || ''; }
+function renderFavoritos(){
+  const byUrl = new Map(POOL.map(i => [i.url, i]));
+  const list = Object.entries(FAVS).filter(([u]) => byUrl.has(u)).sort((a, b) => b[1] - a[1]).map(([u]) => byUrl.get(u));
+  document.getElementById('favCount').textContent = list.length;
+  document.getElementById('favClear').innerHTML = list.length ? '<button type="button" class="clear" id="favClearBtn">Limpar favoritos</button>' : '';
+  document.getElementById('favList').innerHTML = list.length ? list.map(i => cardHtml(i)).join('') : '<div class="empty">Ainda não tens favoritos.<br>Carrega na estrela ☆ de um anúncio para o guardar aqui.</div>';
+}
+function refreshAll(){
+  computeDeals(); updateFavCount();
+  render(); fBar.draw(); anBar.draw();
+  if (!document.getElementById('viewAnalise').hidden) renderAnalise();
+  if (!document.getElementById('viewFavoritos').hidden) renderFavoritos();
+}
+document.addEventListener('click', e => {
+  const st = e.target.closest('[data-fav]');
+  if (st){ const u = st.dataset.fav; if (FAVS[u]) delete FAVS[u]; else FAVS[u] = Date.now(); store.set('techugo-favs', FAVS); refreshAll(); return; }
+  const eb = e.target.closest('[data-edit]');
+  if (eb){ openEdit(eb.dataset.edit); return; }
+  if (e.target.id === 'favClearBtn' && confirm('Tirar todos os anúncios dos favoritos?')){ for (const k of Object.keys(FAVS)) delete FAVS[k]; store.set('techugo-favs', FAVS); refreshAll(); }
+});
+// ---------- Editar anúncio: os dados que indicares substituem os recolhidos e o anúncio é reavaliado ----------
+let editingUrl = null;
+const edEl = (id) => document.getElementById(id);
+const triVal = (v) => v === 'Sim' || v === 'Não' ? v : 'Não indicado';
+function openEdit(url){
+  editingUrl = url;
+  const i = sameUrl(url)[0];
+  edEl('edDevice').textContent = i.device + (i.seller ? ' · ' + i.seller : '');
+  edEl('edPrice').value = i.price ?? '';
+  edEl('edEstado').value = ['Novo','Usado','Recondicionado','Para peças'].includes(i.estado) ? i.estado : 'Não indicado';
+  edEl('edFatura').value = triVal(i.fatura); edEl('edGarantia').value = triVal(i.garantia); edEl('edDanos').value = triVal(i.danos);
+  edEl('edNeg').value = triVal(i.negociavel); edEl('edRetoma').value = triVal(i.retoma);
+  edEl('edNote').value = i.myNote || '';
+  edEl('edReset').hidden = !EDITS[url];
+  edEl('edError').hidden = true;
+  edEl('edModal').hidden = false; edEl('edPrice').focus();
+}
+function closeEdit(){ edEl('edModal').hidden = true; editingUrl = null; }
+edEl('edCancel').addEventListener('click', closeEdit);
+edEl('edModal').addEventListener('click', e => { if (e.target.id === 'edModal') closeEdit(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !edEl('edModal').hidden) closeEdit(); });
+edEl('edPrice').addEventListener('input', () => edEl('edError').hidden = true);
+edEl('edSave').addEventListener('click', () => {
+  const o = ORIG[editingUrl], raw = edEl('edPrice').value.trim();
+  const price = raw === '' ? o.price : Math.round(parseFloat(raw));
+  if (raw !== '' && !(price > 0)){ edEl('edError').textContent = 'O preço tem de ser maior que 0 €.'; edEl('edError').hidden = false; return; }
+  const v = {price, estado: edEl('edEstado').value, fatura: edEl('edFatura').value, garantia: edEl('edGarantia').value, danos: edEl('edDanos').value, negociavel: edEl('edNeg').value, retoma: edEl('edRetoma').value, myNote: edEl('edNote').value.trim()};
+  const norm = (f, x) => (['fatura','garantia','danos','negociavel','retoma'].includes(f) ? triVal(x) : x);
+  const e = {};
+  for (const [f, val] of Object.entries(v)) if (f === 'myNote' ? val : val !== norm(f, o[f])) e[f] = val;
+  if (Object.keys(e).length) EDITS[editingUrl] = e; else delete EDITS[editingUrl];
+  store.set('techugo-edits', EDITS); applyEdit(editingUrl); closeEdit(); refreshAll();
+});
+edEl('edReset').addEventListener('click', () => { delete EDITS[editingUrl]; store.set('techugo-edits', EDITS); applyEdit(editingUrl); closeEdit(); refreshAll(); });
+updateFavCount();
+
 function setView(v){
+  if (v === 'favoritos') renderFavoritos();
   if (v === 'retoma') renderRetoma();
   if (v === 'descidas') renderDescidas();
   if (v === 'analise') renderAnalise();
-  for (const [id, view] of [['Anuncios','anuncios'], ['Analise','analise'], ['Descidas','descidas'], ['Retoma','retoma'], ['Qa','qa']]){
+  for (const [id, view] of [['Anuncios','anuncios'], ['Analise','analise'], ['Descidas','descidas'], ['Retoma','retoma'], ['Favoritos','favoritos'], ['Qa','qa']]){
     document.getElementById('view' + id).hidden = v !== view;
     document.getElementById('tab' + id).classList.toggle('on', v === view);
   }
-  document.title = ({analise:'Análise', descidas:'Descidas', retoma:'Retoma', qa:'Q&A'}[v] || 'Anúncios') + ' — TecHugo';
+  document.title = ({analise:'Análise', descidas:'Descidas', retoma:'Retoma', favoritos:'Favoritos', qa:'Q&A'}[v] || 'Anúncios') + ' — TecHugo';
 }
 function fromHash(){
-  if (['#analise', '#descidas', '#retoma', '#qa'].includes(location.hash)){ setView(location.hash.slice(1)); window.scrollTo(0, 0); return; }
+  if (['#analise', '#descidas', '#retoma', '#favoritos', '#qa'].includes(location.hash)){ setView(location.hash.slice(1)); window.scrollTo(0, 0); return; }
   setView('anuncios');
   const h = new URLSearchParams(location.hash.slice(1));
   openGroup(h.get('media'), h.get('de'));
