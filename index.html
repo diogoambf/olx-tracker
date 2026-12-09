@@ -52,6 +52,17 @@
   .meta{ font-size:11.5px; color:var(--text-faint); margin-top:6px; }
   .avg{ font-size:11.5px; color:var(--text-dim); margin-top:6px; }
   .avg b{ color:var(--text); font-weight:600; }
+  a.avg-link{ color:inherit; text-decoration:none; border-bottom:1px dashed var(--gold-dim); cursor:pointer; }
+  a.avg-link:hover{ color:var(--teal); border-bottom-color:var(--teal); }
+  a.avg-link:hover b{ color:var(--teal); }
+  .group-banner{ display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; margin-top:20px; padding:16px 18px; background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--teal); border-radius:0 10px 10px 0; }
+  .group-banner h2{ margin:0 0 4px; font-size:17px; font-weight:700; }
+  .group-banner p{ margin:0; font-size:12.5px; color:var(--text-dim); }
+  .group-banner .big{ font-family:'Bebas Neue', sans-serif; font-size:30px; color:var(--gold); line-height:1; text-align:right; }
+  .group-banner .big small{ display:block; font-family:'IBM Plex Sans', sans-serif; font-size:11px; color:var(--text-faint); }
+  .back{ font-family:inherit; font-size:12.5px; color:var(--teal); background:none; border:none; padding:0; cursor:pointer; font-weight:600; margin-top:18px; }
+  .card.current{ border-color:var(--teal); box-shadow:0 0 0 2px rgba(37,99,235,0.15); }
+  .tag-current{ display:inline-block; font-size:10px; font-weight:700; letter-spacing:0.06em; color:#FFFFFF; background:var(--teal); padding:2px 6px; border-radius:4px; margin-left:8px; vertical-align:1px; }
   .vs{ font-size:11.5px; font-weight:700; padding:4px 8px; border-radius:5px; text-align:right; line-height:1.3; white-space:nowrap; }
   .vs small{ display:block; font-weight:500; font-size:10.5px; }
   .vs.below{ background:rgba(4,120,87,0.10); color:var(--win); }
@@ -107,6 +118,7 @@
     <div class="topbar-meta">Odivelas <b>+20 km</b> · Telemóveis e portáteis<br>Recolhido a <b id="updated"></b></div>
   </div>
 
+  <div id="groupHead"></div>
   <div class="controls">
     <div class="seg" id="typeSeg">
       <button data-v="all" class="on">Tudo</button>
@@ -152,12 +164,13 @@
   </footer>
 </div>
 
-<script src="data.js?v=20261209-0205"></script>
+<script src="data.js?v=20261209-0230"></script>
 <script>
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
 
-const state = { type:'all', retoma:false, neg:false, fatura:false, garantia:false, below:false, estado:'', sort:'recent', q:'', page:1, size:10 };
+const state = { type:'all', retoma:false, neg:false, fatura:false, garantia:false, below:false, estado:'', sort:'recent', q:'', page:1, size:10, group:null, from:null };
+const GROUPS = DATA.groups || {};
 const eur = (n) => n.toLocaleString('pt-PT') + ' €';
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
@@ -179,7 +192,18 @@ function estadoClass(e){
 
 function render(){
   const q = state.q.trim().toLowerCase();
-  let items = DATA.items.filter(i =>
+  const grp = state.group && GROUPS[state.group];
+  document.getElementById('groupHead').innerHTML = grp ? `
+    <button class="back" id="backBtn">← Voltar à lista completa</button>
+    <div class="group-banner">
+      <div>
+        <h2>Anúncios usados na média de ${esc(grp.label)}</h2>
+        <p>${grp.members.length} anúncios na zona de Odivelas (+20 km). Peças, avarias e preços fora do normal não entram na média.</p>
+      </div>
+      <div class="big">${eur(grp.avg)}<small>preço médio</small></div>
+    </div>` : '';
+  if (grp) document.getElementById('backBtn').onclick = () => { history.pushState('', '', location.pathname); openGroup(null); };
+  let items = (grp ? grp.members : DATA.items).filter(i =>
     (state.type === 'all' || i.type === state.type) &&
     (!state.retoma || i.retoma === 'Sim') &&
     (!state.neg || i.negociavel === 'Sim') &&
@@ -205,13 +229,13 @@ function render(){
   document.getElementById('range').textContent = total ? `${start + 1}–${start + pageItems.length}` : '0';
 
   document.getElementById('list').innerHTML = pageItems.length ? pageItems.map(i => `
-    <div class="card card-row">
+    <div class="card card-row${grp && i.url === state.from ? ' current' : ''}">
       <div>
         <div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
-        <div class="device">${esc(i.device)}</div>
+        <div class="device">${esc(i.device)}${grp && i.url === state.from ? '<span class="tag-current">ESTE ANÚNCIO</span>' : ''}</div>
         ${i.note ? `<div class="note" style="margin-top:5px">${esc(i.note)}</div>` : ''}
-        <div class="meta">📍 ${esc(i.location)} · ${esc(i.date)}</div>
-        ${i.cmp ? `<div class="avg">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b> · ${i.cmp.n} anúncios na zona</div>` : (i.price != null ? `<div class="avg">Poucos anúncios parecidos para calcular a média.</div>` : '')}
+        ${[i.location, i.date].filter(Boolean).length ? `<div class="meta">📍 ${[i.location, i.date].filter(Boolean).map(esc).join(' · ')}</div>` : ''}
+        ${i.cmp ? (grp ? `<div class="avg">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b></div>` : `<div class="avg"><a class="avg-link" href="#media=${encodeURIComponent(i.cmp.g)}&de=${encodeURIComponent(i.url)}">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b> · ver os ${i.cmp.n} anúncios →</a></div>`) : (i.price != null ? `<div class="avg">Poucos anúncios parecidos para calcular a média.</div>` : '')}
       </div>
       <div class="facts">
         <div class="fact"><div class="fact-label">ESTADO</div><div class="fact-value ${estadoClass(i.estado)}">${esc(i.estado)}</div></div>
@@ -268,7 +292,35 @@ document.getElementById('pagerNav').addEventListener('click', e => {
   state.page = parseInt(b.dataset.p, 10); render();
   document.querySelector('.controls').scrollIntoView({behavior:'smooth'});
 });
-render();
+const FILTER_KEYS = ['type','retoma','neg','fatura','garantia','below','estado','sort','q','page'];
+let saved = null;
+function syncControls(){
+  document.querySelectorAll('#typeSeg button').forEach(b => b.classList.toggle('on', b.dataset.v === state.type));
+  [['fRetoma','retoma'],['fNeg','neg'],['fFatura','fatura'],['fGarantia','garantia'],['fBelow','below']].forEach(([id,k]) => document.getElementById(id).classList.toggle('on', state[k]));
+  document.getElementById('fEstado').value = state.estado;
+  document.getElementById('sort').value = state.sort;
+  document.getElementById('q').value = state.q;
+}
+function openGroup(gid, from){
+  const g = gid && GROUPS[gid] ? gid : null;
+  if (g && !state.group){
+    saved = Object.fromEntries(FILTER_KEYS.map(k => [k, state[k]]));
+    Object.assign(state, {type:'all', retoma:false, neg:false, fatura:false, garantia:false, below:false, estado:'', q:''});
+  }
+  if (!g && state.group && saved){ Object.assign(state, saved); saved = null; }
+  state.group = g;
+  state.from = from || null;
+  if (g){ state.page = 1; state.sort = 'asc'; }
+  syncControls();
+  render();
+  window.scrollTo(0, 0);
+}
+function fromHash(){
+  const h = new URLSearchParams(location.hash.slice(1));
+  openGroup(h.get('media'), h.get('de'));
+}
+window.addEventListener('hashchange', fromHash);
+if (location.hash) fromHash(); else render();
 </script>
 </body>
 </html>
