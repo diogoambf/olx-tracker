@@ -34,9 +34,8 @@
   input[type=search]{ flex:1; min-width:200px; }
   input[type=search]:focus, select:focus, .dd-btn:focus-visible{ outline:2px solid rgba(37,99,235,0.35); outline-offset:0; border-color:var(--teal); }
   .count{ font-size:12.5px; color:var(--text-dim); margin-left:auto; white-space:nowrap; }
-  .filters{ display:grid; grid-template-columns:repeat(8, minmax(0, 1fr)); gap:8px; }
-  #anBar{ grid-template-columns:repeat(7, minmax(0, 1fr)); }
-  @media (max-width:1100px){ .filters, #anBar{ grid-template-columns:repeat(4, minmax(0, 1fr)); } }
+  .filters{ display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:8px; }
+  @media (max-width:1100px){ .filters{ grid-template-columns:repeat(3, minmax(0, 1fr)); } }
   .dd{ position:relative; }
   .dd-btn{ width:100%; height:46px; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:1px; padding:0 30px 0 12px; font-family:inherit; text-align:left; background:var(--panel); border:1px solid var(--line); border-radius:8px; cursor:pointer; position:relative; }
   .dd-btn:hover{ border-color:#CBD5E1; }
@@ -46,7 +45,8 @@
   .dd-btn.active{ border-color:var(--teal); background:rgba(37,99,235,0.06); }
   .dd-btn.active .dd-val{ color:var(--teal); }
   .dd-menu{ position:absolute; z-index:20; top:calc(100% + 6px); left:0; min-width:100%; background:#FFFFFF; border:1px solid var(--line); border-radius:10px; box-shadow:0 10px 30px rgba(15,23,42,0.12); padding:6px; }
-  .dd:nth-child(n+7) .dd-menu{ left:auto; right:0; }
+  .dd:nth-child(5n) .dd-menu, .dd:nth-child(5n-1) .dd-menu{ left:auto; right:0; }
+  .dd-menu{ max-height:340px; overflow:auto; }
   .dd-menu label{ display:flex; align-items:center; gap:10px; padding:8px 10px; border-radius:6px; font-size:13px; color:var(--text); cursor:pointer; white-space:nowrap; }
   .dd-menu label:hover{ background:#F1F5F9; }
   .dd-menu input{ width:16px; height:16px; accent-color:var(--teal); margin:0; }
@@ -55,7 +55,7 @@
   .dd-foot button, .clear{ font-family:inherit; font-size:12px; font-weight:600; color:var(--teal); background:none; border:none; cursor:pointer; padding:4px 6px; }
   .clear{ height:38px; padding:0 4px; }
   .clear:hover{ text-decoration:underline; }
-  @media (max-width:600px){ .filters, #anBar{ grid-template-columns:1fr 1fr; } }
+  @media (max-width:600px){ .filters{ grid-template-columns:1fr 1fr; } }
   .count b{ color:var(--teal); font-family:'Sora', sans-serif; font-size:15px; font-weight:700; margin-right:4px; }
 
   .list{ display:flex; flex-direction:column; gap:10px; padding:22px 0 18px; }
@@ -74,6 +74,17 @@
   .group-banner p{ margin:0; font-size:12.5px; color:var(--text-dim); }
   .group-banner .big{ font-family:'Sora', sans-serif; font-weight:700; font-size:26px; color:var(--gold); line-height:1; text-align:right; }
   .group-banner .big small{ display:block; font-family:'Manrope', sans-serif; font-weight:500; font-size:11px; color:var(--text-faint); margin-top:4px; }
+  .qa{ padding:26px 0 50px; max-width:820px; }
+  .qa h2{ margin:0 0 6px; font-size:20px; font-family:'Sora', sans-serif; font-weight:700; }
+  .qa-intro{ margin:0 0 18px; color:var(--text-dim); font-size:14px; line-height:1.55; }
+  .qa h3{ margin:26px 0 10px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-faint); }
+  .qa details{ background:var(--panel); border:1px solid var(--line); border-radius:10px; margin-bottom:8px; }
+  .qa summary{ padding:14px 44px 14px 16px; font-size:14.5px; font-weight:600; cursor:pointer; list-style:none; position:relative; }
+  .qa summary::-webkit-details-marker{ display:none; }
+  .qa summary::after{ content:'+'; position:absolute; right:16px; top:50%; transform:translateY(-50%); font-size:20px; font-weight:400; color:var(--teal); }
+  .qa details[open] summary::after{ content:'−'; }
+  .qa details p{ margin:0; padding:0 16px 16px; font-size:14px; line-height:1.6; color:var(--text-dim); }
+  .qa details p b{ color:var(--text); }
   .tabs{ display:flex; gap:4px; border-bottom:1px solid var(--line); margin-top:4px; }
   .tabs a{ padding:14px 18px 12px; font-size:14px; font-weight:600; color:var(--text-dim); text-decoration:none; border-bottom:3px solid transparent; margin-bottom:-1px; }
   .tabs a:hover{ color:var(--text); }
@@ -162,6 +173,7 @@
   <nav class="tabs" aria-label="Secções">
     <a href="#" id="tabAnuncios" class="on">Anúncios</a>
     <a href="#analise" id="tabAnalise">Análise</a>
+    <a href="#qa" id="tabQa">Q&amp;A</a>
   </nav>
 
   <div id="viewAnalise" hidden>
@@ -188,6 +200,50 @@
     </div>
     <div class="list" id="anList"></div>
     <div style="text-align:center; padding:0 0 40px"><button class="toggle" id="anMore">Mostrar mais</button></div>
+  </div>
+
+  <div id="viewQa" class="qa" hidden>
+    <h2>Perguntas e respostas</h2>
+    <p class="qa-intro">Tudo o que precisas de saber sobre o TecHugo: de onde vêm os dados, como são calculadas as médias e a pontuação, e o que ainda não faz.</p>
+
+    <h3>Sobre o TecHugo</h3>
+    <details open><summary>O que é o TecHugo?</summary><p>É uma lista de telemóveis e portáteis à venda no OLX.pt, num raio de 20 km de Odivelas. Para cada anúncio mostra o preço, o estado, se é negociável, se aceita retoma, se tem fatura, garantia ou danos, e se o preço está acima ou abaixo da média de anúncios parecidos.</p></details>
+    <details><summary>Que separadores existem?</summary><p><b>Anúncios</b>: a lista principal, com filtros e pesquisa. <b>Análise</b>: os melhores negócios ordenados por pontuação. <b>Q&amp;A</b>: esta página.</p></details>
+    <details><summary>Que zona e que categorias cobre?</summary><p>Odivelas e tudo o que o OLX considera num raio de 20 km (por exemplo Lisboa, Loures, Amadora, Oeiras, Almada, Sintra e Vila Franca de Xira). Só as categorias Telemóveis e Portáteis.</p></details>
+
+    <h3>Dados</h3>
+    <details><summary>De onde vêm os dados?</summary><p>Das páginas públicas do OLX.pt: a pesquisa de Odivelas +20 km (os anúncios mais recentes de cada categoria) e a página de cada anúncio, para ler a descrição, o estado e o nome do anunciante.</p></details>
+    <details><summary>Os dados estão sempre atualizados?</summary><p>Não. São uma fotografia do momento indicado no topo ("Atualizado a…"). O site não se atualiza sozinho: anúncios vendidos ou apagados podem continuar na lista, e preços podem ter mudado. Confirma sempre no OLX antes de contactar o vendedor.</p></details>
+    <details><summary>Quantos anúncios há?</summary><p>A lista principal tem os anúncios mais recentes de cada categoria (cerca de 50 telemóveis e 50 portáteis). Para calcular as médias foram também consultados mais de 2000 resultados de pesquisa por modelo na mesma zona.</p></details>
+    <details><summary>Porque é que alguns anúncios dizem "Detalhes não disponíveis"?</summary><p>O OLX limita o número de páginas que se podem abrir seguidas. Quando bloqueou o acesso, parámos para não insistir. Nesses anúncios sabemos o título e o preço, mas não a descrição, por isso as outras características aparecem como "Não indicado". O preço entra na média normalmente.</p></details>
+
+    <h3>Características de cada anúncio</h3>
+    <details><summary>Como sabem o estado, a fatura, a garantia, a retoma e os danos?</summary><p>O <b>estado</b> vem do campo do OLX quando existe (Novo/Usado); caso contrário, do texto. A <b>fatura</b>, a <b>garantia</b>, a <b>retoma</b> e os <b>danos</b> não são campos do OLX: são lidos no título e na descrição que o vendedor escreveu (por exemplo "com fatura", "aceito retomas", "pequenos riscos", "sem marcas de uso").</p></details>
+    <details><summary>O que quer dizer "Não indicado"?</summary><p>Que o anúncio não fala nisso. Não quer dizer que seja "Não": vale a pena perguntar ao vendedor.</p></details>
+    <details><summary>Como funciona o "Danos"?</summary><p>"Sim" quando a descrição refere riscos, fissuras, ecrã partido, defeitos, avarias ou marcas de uso, ou quando o anúncio é para peças. "Não" quando o anúncio é novo ou diz expressamente "sem riscos", "impecável", "como novo", etc. As fotos ainda não são analisadas.</p></details>
+    <details><summary>Como é escolhida a marca?</summary><p>Pelo título (por exemplo "iPhone" → Apple, "ThinkPad" → Lenovo, "EliteBook" → HP) e, nos portáteis, pelo campo Marca do OLX. Imitações e marcas pouco comuns aparecem como "Outra".</p></details>
+
+    <h3>Médias e comparação</h3>
+    <details><summary>Como é calculada a média?</summary><p>Cada anúncio é comparado com todos os anúncios do mesmo modelo na mesma zona (por exemplo, um iPhone 15 Pro só com outros iPhone 15 Pro). Quando há pelo menos 3 anúncios com a mesma capacidade, compara-se também por capacidade (iPhone 15 Pro 256GB). Ficam de fora peças, avarias, acessórios e preços muito fora do normal.</p></details>
+    <details><summary>O que significam "Mais barato", "Preço normal" e "Mais caro"?</summary><p>"Preço normal" quando o preço está a menos de 5% da média. Abaixo disso é "Mais barato", acima é "Mais caro". A percentagem e a diferença em euros aparecem por baixo.</p></details>
+    <details><summary>Posso ver os anúncios usados numa média?</summary><p>Sim: clica na linha "Média de … · ver os N anúncios" de qualquer anúncio. Abre a lista desses anúncios no mesmo formato, com o anúncio de onde vieste destacado.</p></details>
+    <details><summary>Porque é que alguns anúncios não têm média?</summary><p>Porque há menos de 3 anúncios parecidos, o modelo é demasiado genérico (por exemplo "Lenovo Yoga" ou "MacBook Pro" sem chip, que juntam máquinas muito diferentes), ou o anúncio é para peças ou para troca.</p></details>
+    <details><summary>A média é o preço real de venda?</summary><p>Não. É a média dos preços pedidos nos anúncios, não de vendas feitas. Nos portáteis é mais aproximada, porque o mesmo modelo pode ter processadores e memória muito diferentes.</p></details>
+
+    <h3>Análise e pontuação</h3>
+    <details><summary>Como é calculada a pontuação dos melhores negócios?</summary><p>Até 100 pontos: preço abaixo da média até 45 (40% ou mais abaixo dá os 45), estado até 25 (Novo 25, Recondicionado 18, Usado "como novo" 15, Usado 10), garantia 18 e fatura 12. Danos referidos na descrição tiram 15 pontos.</p></details>
+    <details><summary>Que anúncios entram na Análise?</summary><p>Os que estão pelo menos 3% abaixo da média do seu modelo e têm o estado indicado (sem peças nem avarias). Inclui os anúncios da lista e os usados nas comparações.</p></details>
+
+    <h3>Filtros</h3>
+    <details><summary>Como funcionam os filtros?</summary><p>Em cada filtro podes escolher um ou vários valores. Sem nenhum valor escolhido, ou com todos escolhidos, o filtro fica em "Todos" e não restringe nada. Com um ou mais valores (mas não todos), só aparecem os anúncios com um desses valores. Nos filtros Sim/Não, os anúncios "Não indicado" só aparecem quando o filtro está em "Todos".</p></details>
+    <details><summary>Como funcionam os filtros de marca?</summary><p>A marca de telemóvel só se aplica a telemóveis e a de portátil só a portáteis. Se escolheres só marcas de telemóvel, aparecem só esses telemóveis. Se escolheres marcas nos dois filtros (por exemplo Apple nos telemóveis e Dell nos portáteis), aparecem os dois.</p></details>
+
+    <h3>Anunciantes</h3>
+    <details><summary>O que é o "Anunciante"?</summary><p>O nome público que o vendedor usa no OLX, tal como aparece no anúncio.</p></details>
+    <details><summary>O que são os anúncios com fundo amarelo e a etiqueta "HUGO"?</summary><p>São os anúncios do Hugo, assim que o perfil dele no OLX estiver identificado. Aparecem destacados, mas contam normalmente para as médias e para a pontuação.</p></details>
+
+    <h3>Limitações</h3>
+    <details><summary>O que o TecHugo ainda não faz?</summary><p>Não se atualiza sozinho, não guarda o histórico de preços (por isso não mostra a evolução ao longo do tempo), não analisa as fotos e só sabe o que o vendedor escreveu. A informação pode ter erros: confirma sempre com o vendedor e vê o anúncio no OLX antes de decidir.</p></details>
   </div>
 
   <div id="viewAnuncios">
@@ -228,15 +284,19 @@
   </footer>
 </div>
 
-<script src="data.js?v=20261209-0300"></script>
+<script src="data.js?v=20261209-0315"></script>
 <script>
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
 
 const state = { sel:{}, sort:'recent', q:'', page:1, size:10, group:null, from:null };
 const YN = ['Sim', 'Não'];
+const ALL_ADS = (() => { const m = new Map(); for (const i of DATA.items) m.set(i.url, i); for (const g of Object.values(DATA.groups || {})) for (const i of g.members) if (!m.has(i.url)) m.set(i.url, i); return [...m.values()]; })();
+const brandsOf = (t) => { const c = {}; ALL_ADS.filter(i => i.type === t).forEach(i => c[i.brand] = (c[i.brand] || 0) + 1); return Object.keys(c).sort((a, b) => (a === 'Outra') - (b === 'Outra') || c[b] - c[a]); };
 const FILTERS = {
   type:     {label:'Tipo', get: i => i.type, options: [['telemovel','Telemóveis'], ['portatil','Portáteis']]},
+  marcaTel: {label:'Marca telemóvel', brandOf:'telemovel', get: i => i.type === 'telemovel' ? i.brand : null, options: brandsOf('telemovel')},
+  marcaPort:{label:'Marca portátil', brandOf:'portatil', get: i => i.type === 'portatil' ? i.brand : null, options: brandsOf('portatil')},
   estado:   {label:'Estado', get: i => i.estado, options: ['Novo','Usado','Recondicionado','Para peças','Não indicado']},
   preco:    {label:'Preço', get: i => !i.cmp ? 'sem' : i.cmp.pct <= -5 ? 'barato' : i.cmp.pct >= 5 ? 'caro' : 'normal', options: [['barato','Mais barato'], ['normal','Preço normal'], ['caro','Mais caro'], ['sem','Sem média']]},
   negociavel: {label:'Negociável', get: i => i.negociavel, options: YN},
@@ -249,7 +309,17 @@ const optVal = (o) => Array.isArray(o) ? o[0] : o;
 const optLab = (o) => Array.isArray(o) ? o[1] : o;
 // Nenhum ou todos os valores escolhidos = filtro desligado; caso contrário, o valor tem de estar entre os escolhidos.
 const isActive = (k, sel) => (sel[k] || []).length > 0 && sel[k].length < FILTERS[k].options.length;
-const passes = (i, sel, keys) => keys.every(k => !isActive(k, sel) || sel[k].includes(FILTERS[k].get(i)));
+// Marcas: cada anúncio é filtrado pela marca do seu tipo. Se só um dos filtros de marca estiver ligado, o outro tipo fica de fora.
+const passes = (i, sel, keys) => keys.every(k => {
+  const f = FILTERS[k];
+  if (f.brandOf){
+    const anyBrand = keys.some(x => FILTERS[x].brandOf && isActive(x, sel));
+    if (!anyBrand) return true;
+    if (i.type !== f.brandOf) return true;
+    return isActive(k, sel) && sel[k].includes(i.brand);
+  }
+  return !isActive(k, sel) || sel[k].includes(f.get(i));
+});
 
 function makeFilterBar(el, keys, sel, source, onChange, clearEl){
   const summary = (k) => {
@@ -295,7 +365,7 @@ function makeFilterBar(el, keys, sel, source, onChange, clearEl){
   return {draw};
 }
 const GROUPS = DATA.groups || {};
-const ANUNCIOS_KEYS = ['type','estado','preco','negociavel','retoma','fatura','garantia','danos'];
+const ANUNCIOS_KEYS = ['type','marcaTel','marcaPort','estado','preco','negociavel','retoma','fatura','garantia','danos'];
 const BROTHER = { name: 'Hugo Ferreira', ids: DATA.brotherIds || [] };
 const isMine = (i) => !!i.seller && (BROTHER.ids.includes(String(i.sellerId)) || i.seller.trim().toLowerCase() === BROTHER.name.toLowerCase());
 const eur = (n) => n.toLocaleString('pt-PT') + ' €';
@@ -452,7 +522,7 @@ function dealScore(i){
 const DEALS = POOL.map(i => ({i, s: dealScore(i)})).filter(x => x.s)
   .sort((a, b) => b.s.total - a.s.total || a.i.cmp.pct - b.i.cmp.pct);
 const an = {sel:{}, shown:20};
-const ANALISE_KEYS = ['type','estado','negociavel','retoma','fatura','garantia','danos'];
+const ANALISE_KEYS = ['type','marcaTel','marcaPort','estado','negociavel','retoma','fatura','garantia','danos'];
 function renderAnalise(){
   const list = DEALS.filter(({i}) => passes(i, an.sel, ANALISE_KEYS));
   document.getElementById('anCount').textContent = list.length;
@@ -470,14 +540,14 @@ const fBar = makeFilterBar(document.getElementById('fBar'), ANUNCIOS_KEYS, state
 
 function setView(v){
   if (v === 'analise') renderAnalise();
-  document.getElementById('viewAnuncios').hidden = v !== 'anuncios';
-  document.getElementById('viewAnalise').hidden = v !== 'analise';
-  document.getElementById('tabAnuncios').classList.toggle('on', v === 'anuncios');
-  document.getElementById('tabAnalise').classList.toggle('on', v === 'analise');
-  document.title = (v === 'analise' ? 'Análise' : 'Anúncios') + ' — TecHugo';
+  for (const [id, view] of [['Anuncios','anuncios'], ['Analise','analise'], ['Qa','qa']]){
+    document.getElementById('view' + id).hidden = v !== view;
+    document.getElementById('tab' + id).classList.toggle('on', v === view);
+  }
+  document.title = ({analise:'Análise', qa:'Q&A'}[v] || 'Anúncios') + ' — TecHugo';
 }
 function fromHash(){
-  if (location.hash === '#analise'){ setView('analise'); window.scrollTo(0, 0); return; }
+  if (location.hash === '#analise' || location.hash === '#qa'){ setView(location.hash.slice(1)); window.scrollTo(0, 0); return; }
   setView('anuncios');
   const h = new URLSearchParams(location.hash.slice(1));
   openGroup(h.get('media'), h.get('de'));

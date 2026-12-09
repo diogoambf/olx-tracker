@@ -3,6 +3,7 @@ window.OLX_DATA = {
  "items": [
   {
    "type": "telemovel",
+   "brand": "Vivo",
    "device": "Vivo X500 Pro Max Silver 16GB/512GB como novo",
    "price": 1050,
    "estado": "Usado",
@@ -27,6 +28,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone XR 128gb como novo",
    "price": 120,
    "estado": "Usado",
@@ -51,6 +53,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "18 Pro Burgundy 512 Gb",
    "price": 1559,
    "estado": "Novo",
@@ -75,6 +78,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "OPPO",
    "device": "OPPO A74 128 GB (para peças)",
    "price": 20,
    "estado": "Para peças",
@@ -92,6 +96,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "OPPO",
    "device": "OPPO A94 5G 128Gb 11Gb Ram + Acessórios (Pack)",
    "price": 120,
    "estado": "Usado",
@@ -109,6 +114,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 13PRO 128GB. 100% Bateria Excelente",
    "price": 350,
    "estado": "Usado",
@@ -133,6 +139,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 12PRO 128GB. 100% Bateria. Muito bom",
    "price": 260,
    "estado": "Usado",
@@ -157,6 +164,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Xiaomi",
    "device": "Xiaomi Redmi Note 12 4G NFC – 128GB",
    "price": 90,
    "estado": "Usado",
@@ -181,6 +189,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 13 venda ou troca",
    "price": null,
    "estado": "Usado",
@@ -198,6 +207,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Xiaomi",
    "device": "Xiaomi Mi A2 lite display deixou de funcionar",
    "price": 20,
    "estado": "Para peças",
@@ -215,6 +225,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Samsung",
    "device": "Samsung Galaxy S23 Ultra 5G | Como Novo",
    "price": 430,
    "estado": "Novo",
@@ -239,6 +250,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "16pro max usado",
    "price": 600,
    "estado": "Usado",
@@ -263,6 +275,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 15 pro 256 gb preto",
    "price": 900,
    "estado": "Novo",
@@ -287,6 +300,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Xiaomi",
    "device": "Xiaomi poco X8 Pro Max",
    "price": 385,
    "estado": "Usado",
@@ -304,6 +318,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Xiaomi",
    "device": "Xiaomi 15t pro 1T",
    "price": 375,
    "estado": "Usado",
@@ -328,6 +343,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 17 Air branco 256 gigas",
    "price": 700,
    "estado": "Novo",
@@ -352,6 +368,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 15 pro Max 512 azul titanium",
    "price": 1000,
    "estado": "Usado",
@@ -376,6 +393,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Samsung",
    "device": "Samsung Galaxy S6 para peças e muitas capas",
    "price": 20,
    "estado": "Para peças",
@@ -393,6 +411,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 16 pro 256gb",
    "price": 730,
    "estado": "Usado",
@@ -417,6 +436,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 17 pro max 1 T de memória",
    "price": 1100,
    "estado": "Usado",
@@ -441,6 +461,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 16 128gb",
    "price": 500,
    "estado": "Usado",
@@ -465,6 +486,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 13PRO 128GB. 100% Bateria. Muito bom",
    "price": 350,
    "estado": "Usado",
@@ -489,6 +511,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 13 ótimo estado",
    "price": 320,
    "estado": "Usado",
@@ -513,6 +536,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 6 64GB space grey",
    "price": 55,
    "estado": "Usado",
@@ -537,6 +561,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 17 Pro 256 GB Prateado com caixa e capa original Apple",
    "price": 900,
    "estado": "Usado",
@@ -561,6 +586,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Xiaomi",
    "device": "Xiaomi redmi note 11",
    "price": 80,
    "estado": "Usado",
@@ -585,6 +611,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "IPHONE 13 verde 256gb em ótimo estado",
    "price": 250,
    "estado": "Usado",
@@ -609,6 +636,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 18 Pro Preto 256GB - Como Novo",
    "price": 1150,
    "estado": "Usado",
@@ -633,6 +661,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone XS Max 64gb como novo",
    "price": 120,
    "estado": "Usado",
@@ -657,6 +686,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 12 Pro 128GB Preto Sideral",
    "price": 185,
    "estado": "Novo",
@@ -681,6 +711,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Outra",
    "device": "Telemóvel CCIT S26 Ultra+ 1TB",
    "price": 190,
    "estado": "Novo",
@@ -698,6 +729,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone DUO Azul Escuro 256GB SEM FATURA",
    "price": 1850,
    "estado": "Novo",
@@ -722,6 +754,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone SE 64GB (2nd generation) 2021",
    "price": 199,
    "estado": "Novo",
@@ -746,6 +779,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 18 Pro Max 256GB ROXO 2 Unidades SEM FATURA",
    "price": 1400,
    "estado": "Novo",
@@ -770,6 +804,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "TCL",
    "device": "Smartphone TCL 305 Azul 3 camaras",
    "price": 69,
    "estado": "Usado",
@@ -787,6 +822,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 12 pro com garantia bem estimado",
    "price": 300,
    "estado": "Usado",
@@ -811,6 +847,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Alcatel",
    "device": "Alcatel onetoch Pix",
    "price": 50,
    "estado": "Usado",
@@ -828,6 +865,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone Duo 256GB Star White Selado",
    "price": 2250,
    "estado": "Novo",
@@ -852,6 +890,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Samsung",
    "device": "Samsung J5 para Peças visor bom as vezes acende outras não",
    "price": 20,
    "estado": "Para peças",
@@ -869,6 +908,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 18 Pro Max 256GB Glacier",
    "price": 1400,
    "estado": "Novo",
@@ -893,6 +933,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 18 Pro Max",
    "price": 1425,
    "estado": "Novo",
@@ -917,6 +958,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Samsung",
    "device": "100% testado num centro técnico Samsung Z Fold 6 512GB // Preço Negociável // Garantia até 02/2028",
    "price": 650,
    "estado": "Usado",
@@ -941,6 +983,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 15 pro 256GB *NOVO*",
    "price": 750,
    "estado": "Novo",
@@ -965,6 +1008,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Xiaomi",
    "device": "Smartphone Xiaomi Redmi A7 Pro 4GB 128GB",
    "price": 125,
    "estado": "Usado",
@@ -982,6 +1026,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 14 Plus 256GB roxo",
    "price": 280,
    "estado": "Usado",
@@ -1006,6 +1051,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "iPhone 17 256GB Preto – Excelente estado",
    "price": 700,
    "estado": "Usado",
@@ -1030,6 +1076,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Xiaomi",
    "device": "Xiaomi 17T Pro de 512gb NOVO",
    "price": 550,
    "estado": "Novo",
@@ -1054,6 +1101,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 13 128gb 1 ano e 10 meses de uso",
    "price": 200,
    "estado": "Usado",
@@ -1078,6 +1126,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 14 Pro Max",
    "price": 420,
    "estado": "Usado",
@@ -1102,6 +1151,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Samsung",
    "device": "Samsung A22 5G novo",
    "price": 179,
    "estado": "Novo",
@@ -1126,6 +1176,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "Apple",
    "device": "Iphone 12 128gb",
    "price": 160,
    "estado": "Novo",
@@ -1150,6 +1201,7 @@ window.OLX_DATA = {
   },
   {
    "type": "telemovel",
+   "brand": "OPPO",
    "device": "Telemóvel OPPO A17 (CPH2477) 64Gb rom - 4GB ram",
    "price": 70,
    "estado": "Usado",
@@ -1174,6 +1226,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "HP",
    "device": "HP Elitebook 830 G7 - i5 10310u 8g/16g 256g/512g",
    "price": 240,
    "estado": "Não indicado",
@@ -1198,6 +1251,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Dell",
    "device": "Dell Precision 7530 | i7-8365U | 16GB RAM | 512GB NVMe | NVIDIA Quadro 4GB | W11 Pro",
    "price": 499,
    "estado": "Não indicado",
@@ -1215,6 +1269,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "HP",
    "device": "HP Elitebook 850 G7 c/Ecran 15.6\" Tactil/i5-10310U/16Gb Ram/Ssd 512Gb",
    "price": 480,
    "estado": "Usado",
@@ -1239,6 +1294,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Toshiba",
    "device": "Toshiba NB500-108",
    "price": 60,
    "estado": "Usado",
@@ -1256,6 +1312,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "MSI",
    "device": "MSI GF63 Thin 11 Core i7 16GB SSD 512GB NVIDIA GeForce RTX 3050 QWERTY",
    "price": 600,
    "estado": "Usado",
@@ -1273,6 +1330,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "ASUS",
    "device": "notbook asus vivoBook",
    "price": 200,
    "estado": "Usado",
@@ -1290,6 +1348,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Acer",
    "device": "Acer TimelineX 3820TG – i7, SSD 500GB Crucial, 8GB RAM, bateria nova",
    "price": 300,
    "estado": "Usado",
@@ -1307,6 +1366,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Apple",
    "device": "Troco MacBook Pro APPLE Preto novo por CRF / KXF / RMZ matriculada",
    "price": null,
    "estado": "Novo",
@@ -1324,6 +1384,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Apple",
    "device": "Macbook pro 13 2018 TouchBar 256GB",
    "price": 500,
    "estado": "Não indicado",
@@ -1341,6 +1402,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Acer",
    "device": "Portátil Acer Aspire 3 A315-55G",
    "price": 230,
    "estado": "Não indicado",
@@ -1365,6 +1427,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "lenovo U330, processador i7-4500, display 14\"",
    "price": 145,
    "estado": "Não indicado",
@@ -1382,6 +1445,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Apple",
    "device": "Mac book pro novo",
    "price": 250,
    "estado": "Novo",
@@ -1399,6 +1463,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Dell",
    "device": "Dell Latitude 5440|14\"FullHD+|i7-1365u c/10 Cores|32Gb Ram|Ssd 512Gb",
    "price": 790,
    "estado": "Usado",
@@ -1423,6 +1488,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Lenovo ThinkBook 14 G3 - Ryzen 5500u, 16g, nvme 256gb",
    "price": 300,
    "estado": "Usado",
@@ -1447,6 +1513,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Lenovo ThinkPad L13|13.3\"FullHD|i7-10510u Quad Core|16Gb Ram|Ssd Nvme 500Gb|Portatil Leve",
    "price": 490,
    "estado": "Usado",
@@ -1471,6 +1538,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Lenovo ThinkPad P16|i7-12800HX 16+24Cores|64G Ram DDR5|SSD Nvme 1TB|RTX A2000 8Gb",
    "price": 1390,
    "estado": "Não indicado",
@@ -1488,6 +1556,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Lenovo IdeaPad L340-15IWL 81LG",
    "price": 230,
    "estado": "Usado",
@@ -1505,6 +1574,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Toshiba",
    "device": "Portátil Toshiba AMD 4GB RAM, 500GB disco",
    "price": 120,
    "estado": "Usado",
@@ -1522,6 +1592,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Lenovo Yoga 500 i5",
    "price": 200,
    "estado": "Usado",
@@ -1539,6 +1610,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Apple",
    "device": "Macboock pro 13 core I7",
    "price": 140,
    "estado": "Não indicado",
@@ -1556,6 +1628,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Huawei",
    "device": "computador portátil Huawei",
    "price": 250,
    "estado": "Usado",
@@ -1573,6 +1646,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "HP",
    "device": "HP OMEN Transcend 14 OLED Gaming Ultra 7 255H RTX 5060 32GB 1TB Novo",
    "price": 1799,
    "estado": "Novo",
@@ -1590,6 +1664,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Toshiba",
    "device": "Bom preço - Laptop Toshiba Portege M800-103",
    "price": 140,
    "estado": "Usado",
@@ -1607,6 +1682,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Dell",
    "device": "Dell Precision 5540|15.6\"FullHD|i7-9850H|32Gb Ram|Ssd Nvme 1Tb|Quadro T1000 4Gb|Bateria NOVA",
    "price": 750,
    "estado": "Não indicado",
@@ -1624,6 +1700,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Lenovo Yoga pro 9i Nividia RTX 5070",
    "price": 2490,
    "estado": "Usado",
@@ -1641,6 +1718,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Dell",
    "device": "Dell Latitude 7200|Ecran 12.3\"FullHD+|i5-8365u Quad Core|8Gb Ram|Ssd Nvme 256Gb",
    "price": 190,
    "estado": "Usado",
@@ -1665,6 +1743,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Microsoft",
    "device": "Microsoft Surface Pro de 5.ª",
    "price": 260,
    "estado": "Usado",
@@ -1682,6 +1761,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Apple",
    "device": "MacBook Pro Recondicionados | Compre Usados Premium em 3X Sem Juros",
    "price": 225,
    "estado": "Recondicionado",
@@ -1699,6 +1779,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Lenovo ThinkPad E14 14.1\"FullHD/i7-10510u Quad Core/16Gb Ram/2 Discos",
    "price": 450,
    "estado": "Usado",
@@ -1723,6 +1804,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Dell",
    "device": "Dell Latitude E7250 i7 | 16GB RAM | SSD 256GB | 12,5”",
    "price": 250,
    "estado": "Usado",
@@ -1747,6 +1829,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Lenovo Thinkpad Core i5 8gb 256gb ssd 14\"",
    "price": 230,
    "estado": "Não indicado",
@@ -1764,6 +1847,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "HP",
    "device": "Portátil HP",
    "price": 200,
    "estado": "Usado",
@@ -1781,6 +1865,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Thinkpad 64gb de ram",
    "price": 599,
    "estado": "Não indicado",
@@ -1798,6 +1883,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Outra",
    "device": "CHROMEBOOK como novo",
    "price": 75,
    "estado": "Usado",
@@ -1815,6 +1901,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Quero vender meu notebook",
    "price": 200,
    "estado": "Não indicado",
@@ -1832,6 +1919,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Insys",
    "device": "Portátil Insys G. Force W76SUA 100% funcional",
    "price": 130,
    "estado": "Usado",
@@ -1849,6 +1937,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Microsoft",
    "device": "Microsoft Surface Pro 5 com carregador original + Caneta oficial + Teclado oficial",
    "price": 120,
    "estado": "Usado",
@@ -1866,6 +1955,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Insys",
    "device": "Portátil Insys branco bem estimado como novo",
    "price": 70,
    "estado": "Usado",
@@ -1883,6 +1973,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Apple",
    "device": "Apple MacBook Pro 14\" (2023) – Chip M2 Pro | 16GB RAM | 512GB SSD",
    "price": 1050,
    "estado": "Usado",
@@ -1907,6 +1998,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "HP",
    "device": "HP Probook 440 g8 - i5 1145g7 16g 256gb",
    "price": 290,
    "estado": "Usado",
@@ -1931,6 +2023,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "HP",
    "device": "HP Probook 4 G1i 16 AI PC|16\"FullHD+|Ultra 5-225u c/16Gb Ram+Garantia",
    "price": 840,
    "estado": "Não indicado",
@@ -1948,6 +2041,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "HP",
    "device": "HP Elitebook 8 G1a AI|Ryzen AI 5 PRO 230|24G|512G|Radeon 4Gb|Garantia",
    "price": 950,
    "estado": "Não indicado",
@@ -1965,6 +2059,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "PC portátil LENOVO 256Gb",
    "price": 500,
    "estado": "Usado",
@@ -1982,6 +2077,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Acer",
    "device": "Acer Aspire Switch 10",
    "price": 110,
    "estado": "Usado",
@@ -1999,6 +2095,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Acer",
    "device": "Portátil Acer com processador AMD",
    "price": 25,
    "estado": "Não indicado",
@@ -2016,6 +2113,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Dell",
    "device": "Dell Latitude 3450 i7-1355U 16gb DDR5 512gb SSD NVMe",
    "price": 500,
    "estado": "Recondicionado",
@@ -2033,6 +2131,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Lenovo",
    "device": "Lenovo Yoga 6 2 em 1 tátil 13,3\" Ryzen 5, 16GB RAM, Windows 11",
    "price": 450,
    "estado": "Usado",
@@ -2050,6 +2149,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "ASUS",
    "device": "Computador Portatil Asus F507L",
    "price": 150,
    "estado": "Não indicado",
@@ -2067,6 +2167,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Dell",
    "device": "Dell Latitude 5400 - Inte Core i5 / 16Gb / SSD 256Gb / Full HD / Windows 11",
    "price": 329,
    "estado": "Usado",
@@ -2091,6 +2192,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "Acer",
    "device": "Avariado PC computador portátil avariado Acer Aspire 5710z",
    "price": 20,
    "estado": "Para peças",
@@ -2108,6 +2210,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "ASUS",
    "device": "Portátil ASUS Vivobook 16 – Core Ultra 7 – 32 GB RAM – SSD 1 TB",
    "price": 665,
    "estado": "Usado",
@@ -2125,6 +2228,7 @@ window.OLX_DATA = {
   },
   {
    "type": "portatil",
+   "brand": "HP",
    "device": "Portátil HP Omen 015 - Gamer",
    "price": 450,
    "estado": "Usado",
@@ -2148,6 +2252,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Vivo",
      "device": "VIVO X500 Pro Max",
      "price": 1049,
      "estado": "Novo",
@@ -2170,6 +2275,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Vivo",
      "device": "Vivo X500 Pro Max Silver 16GB/512GB como novo",
      "price": 1050,
      "estado": "Usado",
@@ -2194,6 +2300,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Vivo",
      "device": "Vivo X500 Pro Max 16/512GB Cinza Titânio",
      "price": 1100,
      "estado": "Usado",
@@ -2222,6 +2329,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone XR 128gb como novo",
      "price": 120,
      "estado": "Usado",
@@ -2246,6 +2354,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone XR 128 gb",
      "price": 125,
      "estado": "Usado",
@@ -2270,6 +2379,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone XR 128Gb",
      "price": 139,
      "estado": "Usado",
@@ -2294,6 +2404,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone XR 128Gb como novo",
      "price": 139,
      "estado": "Usado",
@@ -2318,6 +2429,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone XR 128GB black",
      "price": 180,
      "estado": "Usado",
@@ -2342,6 +2454,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone XR 128GB Branco",
      "price": 190,
      "estado": "Recondicionado",
@@ -2366,6 +2479,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone XR 128 GB Branco em excelente estado",
      "price": 220,
      "estado": "Usado",
@@ -2396,6 +2510,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro 512GB",
      "price": 1530,
      "estado": "Novo",
@@ -2420,6 +2535,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro 512GB",
      "price": 1530,
      "estado": "Usado",
@@ -2444,6 +2560,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "18 Pro Burgundy 512 Gb",
      "price": 1559,
      "estado": "Novo",
@@ -2474,6 +2591,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 pro 128gb",
      "price": 200,
      "estado": "Usado",
@@ -2496,6 +2614,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 Pro 128Gb",
      "price": 260,
      "estado": "Usado",
@@ -2518,6 +2637,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 pro de 128 bateria 84",
      "price": 280,
      "estado": "Novo",
@@ -2540,6 +2660,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 pro 128GB exelente estado",
      "price": 290,
      "estado": "Usado",
@@ -2562,6 +2683,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 Pro Graphite 128GB + cabo lightning + auriculares lightning",
      "price": 300,
      "estado": "Usado",
@@ -2584,6 +2706,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 Pro 128GB - Excelente estado",
      "price": 330,
      "estado": "Usado",
@@ -2606,6 +2729,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 Pro 128GB Dourado | Garantia Worten até 2029",
      "price": 349,
      "estado": "Recondicionado",
@@ -2628,6 +2752,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13PRO 128GB. 100% Bateria Excelente",
      "price": 350,
      "estado": "Usado",
@@ -2652,6 +2777,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13PRO 128GB. 100% Bateria. Muito bom",
      "price": 350,
      "estado": "Usado",
@@ -2676,6 +2802,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13Pro 128Gb. 100% Bateria. Muito bom",
      "price": 350,
      "estado": "Usado",
@@ -2704,6 +2831,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 pro 128gb",
      "price": 150,
      "estado": "Usado",
@@ -2726,6 +2854,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 Pro 128GB",
      "price": 180,
      "estado": "Usado",
@@ -2748,6 +2877,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro 128GB Preto Sideral",
      "price": 185,
      "estado": "Novo",
@@ -2772,6 +2902,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro 128 GB",
      "price": 190,
      "estado": "Usado",
@@ -2794,6 +2925,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 12 Pro 128GB Grafite, com cabo de carregar",
      "price": 195,
      "estado": "Usado",
@@ -2816,6 +2948,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 pro (128 gb)",
      "price": 200,
      "estado": "Usado",
@@ -2838,6 +2971,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro 128gb",
      "price": 200,
      "estado": "Usado",
@@ -2860,6 +2994,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro 128GB Branco – Bom Estado",
      "price": 220,
      "estado": "Usado",
@@ -2882,6 +3017,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12PRO 128GB. 100% Bateria. Excelente",
      "price": 260,
      "estado": "Usado",
@@ -2904,6 +3040,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12PRO 128GB. 100% Bateria. Muito bom",
      "price": 260,
      "estado": "Usado",
@@ -2934,6 +3071,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi Redmi Note 12 5G - 4GB + 2 / 128GB",
      "price": 70,
      "estado": "Usado",
@@ -2956,6 +3094,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi Redmi Note 12 4G NFC – 128GB",
      "price": 90,
      "estado": "Usado",
@@ -2980,6 +3119,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Redmi note 12 5G 128gb \"SELADO\"",
      "price": 100,
      "estado": "Novo",
@@ -3002,6 +3142,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi Redmi Note 12 5G 128 GB PRATICAMENTE NOVO(contactem me chat olx",
      "price": 120,
      "estado": "Novo",
@@ -3030,6 +3171,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy S23 Ultra 256 GB / 8 GB RAM",
      "price": 250,
      "estado": "Usado",
@@ -3052,6 +3194,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung S23 Ultra",
      "price": 350,
      "estado": "Usado",
@@ -3074,6 +3217,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Smartphone Samsung Galaxy S23 Ultra 5g - 256gb",
      "price": 350,
      "estado": "Usado",
@@ -3098,6 +3242,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy S23 Ultra 512GB",
      "price": 399,
      "estado": "Usado",
@@ -3120,6 +3265,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Galaxy s23 ultra 256/8gb",
      "price": 400,
      "estado": "Usado",
@@ -3142,6 +3288,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Samsung S23 Ultra | Pague em 3x | Retomamos o seu Apple usado",
      "price": 429,
      "estado": "Usado",
@@ -3164,6 +3311,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy S23 Ultra 5G | Como Novo",
      "price": 430,
      "estado": "Novo",
@@ -3188,6 +3336,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy S23 Ultra - 512GB",
      "price": 450,
      "estado": "Usado",
@@ -3210,6 +3359,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung s23 ultra 256gb",
      "price": 450,
      "estado": "Usado",
@@ -3232,6 +3382,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung S23 Ultra 256GB",
      "price": 450,
      "estado": "Recondicionado",
@@ -3254,6 +3405,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung s23 ultra 256gb black",
      "price": 450,
      "estado": "Usado",
@@ -3276,6 +3428,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung S23 Ultra",
      "price": 450,
      "estado": "Usado",
@@ -3298,6 +3451,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung S23 Ultra",
      "price": 480,
      "estado": "Usado",
@@ -3320,6 +3474,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung s23 ultra 1tb",
      "price": 500,
      "estado": "Usado",
@@ -3342,6 +3497,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Android Samsung S23 Ultra",
      "price": 550,
      "estado": "Usado",
@@ -3370,6 +3526,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "16pro max usado",
      "price": 600,
      "estado": "Usado",
@@ -3394,6 +3551,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max 256GB, 16 Pro NOVO. Troca/retoma. Fatura, Garantia",
      "price": 625,
      "estado": "Novo",
@@ -3416,6 +3574,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro max",
      "price": 650,
      "estado": "Usado",
@@ -3438,6 +3597,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro max 256gb 88%bateria",
      "price": 660,
      "estado": "Usado",
@@ -3460,6 +3620,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro max 256",
      "price": 670,
      "estado": "Usado",
@@ -3482,6 +3643,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 Pro Max 256GB",
      "price": 680,
      "estado": "Usado",
@@ -3504,6 +3666,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro max",
      "price": 680,
      "estado": "Usado",
@@ -3526,6 +3689,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro max, 256 gb vai com a caixa original e com cabo de carregamento",
      "price": 700,
      "estado": "Usado",
@@ -3548,6 +3712,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max – 256GB",
      "price": 700,
      "estado": "Usado",
@@ -3570,6 +3735,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPhone 16 Pro max [256GB]",
      "price": 700,
      "estado": "Usado",
@@ -3592,6 +3758,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro max 512gb",
      "price": 700,
      "estado": "Usado",
@@ -3614,6 +3781,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max 256GB Natural Titanium",
      "price": 710,
      "estado": "Usado",
@@ -3636,6 +3804,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 Pro Max de 512gb",
      "price": 720,
      "estado": "Novo",
@@ -3658,6 +3827,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro max 256gb",
      "price": 730,
      "estado": "Usado",
@@ -3680,6 +3850,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max 265 GB - Preto Titânio",
      "price": 740,
      "estado": "Usado",
@@ -3702,6 +3873,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max 256 gb Titânio Preto",
      "price": 750,
      "estado": "Usado",
@@ -3724,6 +3896,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max 256GB c/garantia",
      "price": 750,
      "estado": "Usado",
@@ -3746,6 +3919,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max 256GB Titânio Branco – Impecável",
      "price": 750,
      "estado": "Usado",
@@ -3768,6 +3942,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max",
      "price": 750,
      "estado": "Usado",
@@ -3790,6 +3965,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro max",
      "price": 750,
      "estado": "Usado",
@@ -3812,6 +3988,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 Pro Max",
      "price": 750,
      "estado": "Usado",
@@ -3834,6 +4011,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iphone 16 pro max",
      "price": 750,
      "estado": "Usado",
@@ -3858,6 +4036,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iphone 16 pro max 512gb",
      "price": 760,
      "estado": "Usado",
@@ -3880,6 +4059,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro max",
      "price": 780,
      "estado": "Usado",
@@ -3902,6 +4082,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 Pro Max 256",
      "price": 790,
      "estado": "Usado",
@@ -3924,6 +4105,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max",
      "price": 790,
      "estado": "Usado",
@@ -3946,6 +4128,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 pro Max 256gb",
      "price": 800,
      "estado": "Usado",
@@ -3968,6 +4151,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 Pro Max 256GB",
      "price": 800,
      "estado": "Usado",
@@ -3990,6 +4174,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro max",
      "price": 800,
      "estado": "Usado",
@@ -4012,6 +4197,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 Pro Max 512gb",
      "price": 820,
      "estado": "Usado",
@@ -4034,6 +4220,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 Pro Max",
      "price": 820,
      "estado": "Usado",
@@ -4056,6 +4243,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro Max, 512 GB",
      "price": 850,
      "estado": "Usado",
@@ -4078,6 +4266,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPHONE 16 Pro Max 1TB",
      "price": 950,
      "estado": "Usado",
@@ -4106,6 +4295,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 15 Pro 256GB",
      "price": 350,
      "estado": "Usado",
@@ -4128,6 +4318,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 15 pro 256GB",
      "price": 440,
      "estado": "Novo",
@@ -4150,6 +4341,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 15 pro titanium 256gb",
      "price": 499,
      "estado": "Usado",
@@ -4172,6 +4364,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPhone 15 Pro 256gb",
      "price": 500,
      "estado": "Usado",
@@ -4194,6 +4387,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 15 pro 256GB",
      "price": 550,
      "estado": "Usado",
@@ -4216,6 +4410,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 15 pro 256gb",
      "price": 550,
      "estado": "Usado",
@@ -4238,6 +4433,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 15 pro 256g",
      "price": 580,
      "estado": "Usado",
@@ -4260,6 +4456,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 15 pro 256GB *NOVO*",
      "price": 750,
      "estado": "Novo",
@@ -4284,6 +4481,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 15 pro 256 gb preto",
      "price": 900,
      "estado": "Novo",
@@ -4314,6 +4512,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi 15t pro 1T",
      "price": 375,
      "estado": "Usado",
@@ -4338,6 +4537,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi 15T pro 1tb",
      "price": 400,
      "estado": "Usado",
@@ -4360,6 +4560,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi 15T Pro 1 TB - Como novo e com Garantia",
      "price": 520,
      "estado": "Novo",
@@ -4382,6 +4583,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi 15T Pro 5G - 1TB Preto Novo e Selado",
      "price": 595,
      "estado": "Novo",
@@ -4410,6 +4612,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 Air 256gb black praticamente novo",
      "price": 690,
      "estado": "Usado",
@@ -4432,6 +4635,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 air 256gb 92%bateria",
      "price": 695,
      "estado": "Usado",
@@ -4454,6 +4658,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 Air branco 256 gigas",
      "price": 700,
      "estado": "Novo",
@@ -4478,6 +4683,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 air 256gb",
      "price": 800,
      "estado": "Usado",
@@ -4506,6 +4712,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 15 pro max 512 GB",
      "price": 550,
      "estado": "Usado",
@@ -4528,6 +4735,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 15 pro max 512GB titanio azul",
      "price": 550,
      "estado": "Usado",
@@ -4550,6 +4758,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Troco/Vendo iPhone 15 Pro Max 512gb azul com fatura e garantia!",
      "price": 600,
      "estado": "Usado",
@@ -4574,6 +4783,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 15 Pro Max 512Gb",
      "price": 615,
      "estado": "Usado",
@@ -4596,6 +4806,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 15 pro Max de 512 g",
      "price": 650,
      "estado": "Novo",
@@ -4618,6 +4829,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 15 Pro Max 512GB | White Titanium",
      "price": 829,
      "estado": "Usado",
@@ -4640,6 +4852,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 15 pro Max 512 azul titanium",
      "price": 1000,
      "estado": "Usado",
@@ -4670,6 +4883,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Pro 256 GB – MEO - Silver - optimo excepto ecrã danificado – Bateria 92%",
      "price": 480,
      "estado": "Usado",
@@ -4692,6 +4906,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro 256Gb Branco",
      "price": 620,
      "estado": "Usado",
@@ -4714,6 +4929,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 PRO - 256GB white",
      "price": 620,
      "estado": "Usado",
@@ -4736,6 +4952,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 pro 256GB",
      "price": 650,
      "estado": "Usado",
@@ -4758,6 +4975,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro 256GB",
      "price": 680,
      "estado": "Usado",
@@ -4780,6 +4998,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 Pro 256gb",
      "price": 680,
      "estado": "Usado",
@@ -4802,6 +5021,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro 256gb",
      "price": 730,
      "estado": "Usado",
@@ -4826,6 +5046,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 pro 256GB IMPECÁVEL",
      "price": 750,
      "estado": "Usado",
@@ -4848,6 +5069,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Oportunidade Iphone 16 pro 256 novo na caixa com seguro Apple",
      "price": 840,
      "estado": "Novo",
@@ -4878,6 +5100,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 Pro Max 1TB, 512GB SELADO, 256, 17 Pro NOVO. Troca/retoma. Fatura,garantia",
      "price": 985,
      "estado": "Novo",
@@ -4902,6 +5125,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 Pro Max 1TB ESIM",
      "price": 1000,
      "estado": "Usado",
@@ -4926,6 +5150,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 pro max 1 T de memória",
      "price": 1100,
      "estado": "Usado",
@@ -4950,6 +5175,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 Pro Max 1tb Laranja ( 17 Ciclos de bateria )",
      "price": 1150,
      "estado": "Usado",
@@ -4974,6 +5200,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 pro max 1 tb",
      "price": 1500,
      "estado": "Usado",
@@ -5004,6 +5231,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 - 128gb",
      "price": 400,
      "estado": "Usado",
@@ -5026,6 +5254,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 128gb troco",
      "price": 450,
      "estado": "Usado",
@@ -5048,6 +5277,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "ou troco meu iphone 16 preto de 128 gigas estado da bateria 94",
      "price": 490,
      "estado": "Usado",
@@ -5072,6 +5302,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 128gb 100%bateria",
      "price": 500,
      "estado": "Usado",
@@ -5094,6 +5325,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 128gb",
      "price": 500,
      "estado": "Usado",
@@ -5116,6 +5348,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 128gb",
      "price": 500,
      "estado": "Usado",
@@ -5140,6 +5373,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 128gb , 90% de bateria",
      "price": 550,
      "estado": "Usado",
@@ -5162,6 +5396,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 128gb , 90% de bateria",
      "price": 550,
      "estado": "Usado",
@@ -5184,6 +5419,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 128gb com garantia Fnac",
      "price": 550,
      "estado": "Usado",
@@ -5206,6 +5442,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 128gb como novo",
      "price": 550,
      "estado": "Usado",
@@ -5228,6 +5465,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 16 128g..",
      "price": 600,
      "estado": "Usado",
@@ -5250,6 +5488,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 16 Black 128Gb [Novo/Selado)",
      "price": 640,
      "estado": "Novo",
@@ -5278,6 +5517,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 nornal de 256gb",
      "price": 150,
      "estado": "Usado",
@@ -5300,6 +5540,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 256GB",
      "price": 160,
      "estado": "Usado",
@@ -5322,6 +5563,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 funcionando",
      "price": 160,
      "estado": "Usado",
@@ -5344,6 +5586,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128 GB",
      "price": 180,
      "estado": "Usado",
@@ -5366,6 +5609,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 13 Meia-noite 128GB, 75% bateria",
      "price": 185,
      "estado": "Usado",
@@ -5388,6 +5632,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 como novo 512 GB",
      "price": 190,
      "estado": "Usado",
@@ -5410,6 +5655,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128gb 1 ano e 10 meses de uso",
      "price": 200,
      "estado": "Usado",
@@ -5434,6 +5680,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128gb",
      "price": 200,
      "estado": "Usado",
@@ -5456,6 +5703,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128GB sem danos",
      "price": 200,
      "estado": "Usado",
@@ -5478,6 +5726,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 256 GB",
      "price": 200,
      "estado": "Usado",
@@ -5500,6 +5749,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 256GB",
      "price": 200,
      "estado": "Usado",
@@ -5522,6 +5772,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 com 264bg em ótimo estado",
      "price": 200,
      "estado": "Usado",
@@ -5544,6 +5795,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 em bom estado",
      "price": 200,
      "estado": "Usado",
@@ -5566,6 +5818,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 usado Disponível Setembro/Outubro",
      "price": 200,
      "estado": "Usado",
@@ -5588,6 +5841,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128GB Verde – Bateria 94% – Totalmente Funcional",
      "price": 205,
      "estado": "Usado",
@@ -5610,6 +5864,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128gb 100% bateria",
      "price": 215,
      "estado": "Usado",
@@ -5632,6 +5887,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13, 128gb",
      "price": 220,
      "estado": "Usado",
@@ -5654,6 +5910,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128GB Preto - Excelente estado",
      "price": 220,
      "estado": "Usado",
@@ -5676,6 +5933,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 256G como novo",
      "price": 220,
      "estado": "Usado",
@@ -5698,6 +5956,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 - 256GB",
      "price": 230,
      "estado": "Usado",
@@ -5720,6 +5979,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPHONE 13 azul / 128g / 100% bateria",
      "price": 230,
      "estado": "Usado",
@@ -5742,6 +6002,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 com garantia e fatura",
      "price": 230,
      "estado": "Usado",
@@ -5764,6 +6025,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iphone 13 | 128GB | bateria a 100%",
      "price": 240,
      "estado": "Usado",
@@ -5786,6 +6048,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128 Gb",
      "price": 250,
      "estado": "Usado",
@@ -5808,6 +6071,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128GB semi novo",
      "price": 250,
      "estado": "Usado",
@@ -5830,6 +6094,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128GB Semi novo Saúde da bateria: 88%",
      "price": 250,
      "estado": "Usado",
@@ -5852,6 +6117,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 256gb",
      "price": 250,
      "estado": "Usado",
@@ -5874,6 +6140,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPHONE 13 verde 256gb em ótimo estado",
      "price": 250,
      "estado": "Usado",
@@ -5898,6 +6165,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 ótimo estado",
      "price": 320,
      "estado": "Usado",
@@ -5928,6 +6196,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iphone 6 64gb ..",
      "price": 25,
      "estado": "Para peças",
@@ -5952,6 +6221,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 6 – 64GB – Bom estado de conservação",
      "price": 35,
      "estado": "Usado",
@@ -5974,6 +6244,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 6 64gb Cinzento APPLE usado, excelentes condições.",
      "price": 50,
      "estado": "Usado",
@@ -5998,6 +6269,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 6 64GB space grey",
      "price": 55,
      "estado": "Usado",
@@ -6028,6 +6300,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 pro 256GB",
      "price": 900,
      "estado": "Usado",
@@ -6050,6 +6323,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 Pro 256GB - Prateado",
      "price": 900,
      "estado": "Novo",
@@ -6074,6 +6348,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 Pro 256Gb",
      "price": 919,
      "estado": "Usado",
@@ -6096,6 +6371,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 Pro Azul Intenso 256GB",
      "price": 930,
      "estado": "Usado",
@@ -6120,6 +6396,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 Pro 256Gb livre laranja fatura e garantia",
      "price": 939,
      "estado": "Usado",
@@ -6144,6 +6421,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 Pro 256gb",
      "price": 950,
      "estado": "Novo",
@@ -6168,6 +6446,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 pro 256g prateado selado com fatura",
      "price": 1000,
      "estado": "Novo",
@@ -6190,6 +6469,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 17 Pro 256GB | Silver",
      "price": 1019,
      "estado": "Usado",
@@ -6212,6 +6492,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 Pro 256Gb Troca/retoma",
      "price": 1050,
      "estado": "Usado",
@@ -6242,6 +6523,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Redmi Note 11s 6/128 GB ( Ler Texto )",
      "price": 65,
      "estado": "Usado",
@@ -6264,6 +6546,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Telemovel Xiaomi Redmi Note 11",
      "price": 65,
      "estado": "Usado",
@@ -6286,6 +6569,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "redmi note 11s 5G",
      "price": 80,
      "estado": "Usado",
@@ -6308,6 +6592,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi redmi note 11",
      "price": 80,
      "estado": "Usado",
@@ -6332,6 +6617,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi Redmi Note 11",
      "price": 85,
      "estado": "Usado",
@@ -6354,6 +6640,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi Redmi Note 11 – 128 GB | Excelente estado",
      "price": 99,
      "estado": "Usado",
@@ -6376,6 +6663,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi Redmi Note 11S",
      "price": 110,
      "estado": "Usado",
@@ -6398,6 +6686,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi redmi note 11s",
      "price": 130,
      "estado": "Usado",
@@ -6426,6 +6715,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 nornal de 256gb",
      "price": 150,
      "estado": "Usado",
@@ -6448,6 +6738,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 256GB",
      "price": 160,
      "estado": "Usado",
@@ -6470,6 +6761,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 256 GB",
      "price": 200,
      "estado": "Usado",
@@ -6492,6 +6784,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 256GB",
      "price": 200,
      "estado": "Usado",
@@ -6514,6 +6807,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 256G como novo",
      "price": 220,
      "estado": "Usado",
@@ -6536,6 +6830,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 - 256GB",
      "price": 230,
      "estado": "Usado",
@@ -6558,6 +6853,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 256gb",
      "price": 250,
      "estado": "Usado",
@@ -6580,6 +6876,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPHONE 13 verde 256gb em ótimo estado",
      "price": 250,
      "estado": "Usado",
@@ -6610,6 +6907,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 pro 256gb",
      "price": 1150,
      "estado": "Novo",
@@ -6634,6 +6932,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Preto 256GB - Como Novo",
      "price": 1150,
      "estado": "Usado",
@@ -6658,6 +6957,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro 256 gb",
      "price": 1200,
      "estado": "Novo",
@@ -6682,6 +6982,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPhone 18 Pro 256 GB",
      "price": 1200,
      "estado": "Novo",
@@ -6706,6 +7007,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro 256GB prateado",
      "price": 1200,
      "estado": "Usado",
@@ -6730,6 +7032,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro 256gb preto",
      "price": 1250,
      "estado": "Novo",
@@ -6754,6 +7057,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro black 256gb",
      "price": 1250,
      "estado": "Usado",
@@ -6778,6 +7082,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro 256Gb Black",
      "price": 1275,
      "estado": "Novo",
@@ -6802,6 +7107,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPHONE 18 Pro 256GB",
      "price": 1290,
      "estado": "Novo",
@@ -6826,6 +7132,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro 256gb SELADO",
      "price": 1300,
      "estado": "Novo",
@@ -6850,6 +7157,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro 256Gb",
      "price": 1315,
      "estado": "Usado",
@@ -6874,6 +7182,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro Azul Nevoa 256Gigas",
      "price": 1320,
      "estado": "Novo",
@@ -6898,6 +7207,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro 256GB",
      "price": 1330,
      "estado": "Novo",
@@ -6922,6 +7232,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro 256 GB — Novo na Caixa",
      "price": 1350,
      "estado": "Novo",
@@ -6946,6 +7257,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPhone 18 pro 256gb",
      "price": 1350,
      "estado": "Usado",
@@ -6970,6 +7282,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro 256Gb Azul selado",
      "price": 1375,
      "estado": "Novo",
@@ -6994,6 +7307,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro silver 256 GB",
      "price": 1385,
      "estado": "Novo",
@@ -7018,6 +7332,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro 256GB Burgundy Selado !",
      "price": 1389,
      "estado": "Novo",
@@ -7042,6 +7357,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro 256gb Preto Selado .",
      "price": 1389,
      "estado": "Novo",
@@ -7072,6 +7388,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone xs max 64gb",
      "price": 88,
      "estado": "Usado",
@@ -7096,6 +7413,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone XS Max 64gb como novo",
      "price": 120,
      "estado": "Usado",
@@ -7120,6 +7438,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone xs max de 64Gb",
      "price": 150,
      "estado": "Usado",
@@ -7144,6 +7463,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone XS MAX 64 GB",
      "price": 170,
      "estado": "Usado",
@@ -7174,6 +7494,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone DUO 256GB BRANCO",
      "price": 1800,
      "estado": "Novo",
@@ -7198,6 +7519,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone DUO Azul Escuro 256GB SEM FATURA",
      "price": 1850,
      "estado": "Novo",
@@ -7222,6 +7544,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iphone duo 256gb - selado - aproveita",
      "price": 2100,
      "estado": "Novo",
@@ -7246,6 +7569,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone Duo Night Sky 256GB - Como Novo",
      "price": 2100,
      "estado": "Usado",
@@ -7270,6 +7594,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone duo 256gb c garantia",
      "price": 2150,
      "estado": "Usado",
@@ -7294,6 +7619,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone Duo 256 GB Branco – como novo, com fatura e garantia",
      "price": 2180,
      "estado": "Usado",
@@ -7318,6 +7644,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256GB Novo selado",
      "price": 2200,
      "estado": "Novo",
@@ -7342,6 +7669,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone duo 256gb Novo Selado Fatura",
      "price": 2200,
      "estado": "Novo",
@@ -7366,6 +7694,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone duo silver 256gb 1 semana de uso com fatura nacional",
      "price": 2200,
      "estado": "Usado",
@@ -7390,6 +7719,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone Duo 256GB Branco selado !",
      "price": 2249,
      "estado": "Usado",
@@ -7414,6 +7744,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256GB Branco selado !",
      "price": 2249,
      "estado": "Novo",
@@ -7438,6 +7769,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256Gb Star White ( Branco) selado",
      "price": 2249,
      "estado": "Novo",
@@ -7462,6 +7794,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256Gb Star White ( Branco) selado !",
      "price": 2249,
      "estado": "Novo",
@@ -7486,6 +7819,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256Gb Star White ( Branco) selado !",
      "price": 2249,
      "estado": "Novo",
@@ -7510,6 +7844,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256Gb Star White selado .",
      "price": 2249,
      "estado": "Usado",
@@ -7534,6 +7869,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone DUO 256GB Silver - Fatura e garantia",
      "price": 2250,
      "estado": "Usado",
@@ -7558,6 +7894,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256GB Star White Selado",
      "price": 2250,
      "estado": "Novo",
@@ -7582,6 +7919,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256gb Azul",
      "price": 2275,
      "estado": "Novo",
@@ -7606,6 +7944,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone Duo 256GB Night Sky",
      "price": 2299,
      "estado": "Usado",
@@ -7630,6 +7969,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone Duo Star White 256gb selado.",
      "price": 2299,
      "estado": "Novo",
@@ -7654,6 +7994,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "troco iPhone Duo 256Gb NOVO/SELADO C/Fatura e Garantia Apple",
      "price": 2299,
      "estado": "Novo",
@@ -7676,6 +8017,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "troco iPhone Duo 256Gb NOVO/SELADO C/Fatura e Garantia Apple",
      "price": 2299,
      "estado": "Novo",
@@ -7698,6 +8040,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "troco iPhone Duo 256Gb NOVO/SELADO C/Fatura e Garantia Apple",
      "price": 2299,
      "estado": "Novo",
@@ -7720,6 +8063,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256gb White",
      "price": 2399,
      "estado": "Não indicado",
@@ -7742,6 +8086,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone Duo 256GB",
      "price": 2400,
      "estado": "Não indicado",
@@ -7764,6 +8109,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256gb Noturno SELADO",
      "price": 2450,
      "estado": "Novo",
@@ -7786,6 +8132,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone Duo 256gb White SELADO",
      "price": 2450,
      "estado": "Novo",
@@ -7808,6 +8155,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone Duo 256Gb Livre Novo/Selado Fatura e Garantia",
      "price": 2499,
      "estado": "Novo",
@@ -7830,6 +8178,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone Duo Nigth SKY 256 GB Selado !",
      "price": 2600,
      "estado": "Novo",
@@ -7858,6 +8207,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone SE 2020 64GB Preto – Funciona bem",
      "price": 58,
      "estado": "Usado",
@@ -7880,6 +8230,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone SE 2020 64 GB. COMO NOVO!",
      "price": 75,
      "estado": "Usado",
@@ -7902,6 +8253,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple Iphone SE 2 64GB",
      "price": 80,
      "estado": "Usado",
@@ -7924,6 +8276,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "• iPhone SE 2020 64GB Vermelho – Semi-Novo e Tudo a Funcionar",
      "price": 80,
      "estado": "Novo",
@@ -7952,6 +8305,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB ESTREAR/SELADO, 18 Pro NOVO. Troca/retoma. Fatura,garantia",
      "price": 1295,
      "estado": "Novo",
@@ -7974,6 +8328,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max - 256GB",
      "price": 1350,
      "estado": "Novo",
@@ -7996,6 +8351,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPhone 18 Pro Max - 256 GB - bordo",
      "price": 1390,
      "estado": "Não indicado",
@@ -8018,6 +8374,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256GB Glacier",
      "price": 1400,
      "estado": "Novo",
@@ -8042,6 +8399,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB ROXO 2 Unidades SEM FATURA",
      "price": 1400,
      "estado": "Novo",
@@ -8066,6 +8424,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256GB silver",
      "price": 1400,
      "estado": "Não indicado",
@@ -8088,6 +8447,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256Gb Livre Preto Fatura e Garantia",
      "price": 1449,
      "estado": "Não indicado",
@@ -8110,6 +8470,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "18 pro max 256GB",
      "price": 1450,
      "estado": "Novo",
@@ -8132,6 +8493,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256gb",
      "price": 1450,
      "estado": "Não indicado",
@@ -8154,6 +8516,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Bordô SELADO",
      "price": 1450,
      "estado": "Novo",
@@ -8176,6 +8539,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro Max Bordô 256gb !",
      "price": 1475,
      "estado": "Não indicado",
@@ -8198,6 +8562,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB NOVO",
      "price": 1479,
      "estado": "Novo",
@@ -8220,6 +8585,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB NOVO SELADO",
      "price": 1479,
      "estado": "Novo",
@@ -8242,6 +8608,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB Azul .",
      "price": 1485,
      "estado": "Não indicado",
@@ -8264,6 +8631,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Azul",
      "price": 1499,
      "estado": "Não indicado",
@@ -8286,6 +8654,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Black ( 0 Ciclos )",
      "price": 1499,
      "estado": "Não indicado",
@@ -8308,6 +8677,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256 preto SELADO com fatura",
      "price": 1500,
      "estado": "Novo",
@@ -8330,6 +8700,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256gb factura",
      "price": 1500,
      "estado": "Não indicado",
@@ -8352,6 +8723,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "troco iPhone 18 Pro Max 256Gb NOVO/SELADO C/Fatura e Garantia Apple",
      "price": 1519,
      "estado": "Novo",
@@ -8374,6 +8746,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb",
      "price": 1550,
      "estado": "Não indicado",
@@ -8396,6 +8769,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Bordo SELADO",
      "price": 1550,
      "estado": "Novo",
@@ -8418,6 +8792,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Silver SELADO",
      "price": 1550,
      "estado": "Novo",
@@ -8440,6 +8815,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256GB Preto selado",
      "price": 1569,
      "estado": "Novo",
@@ -8462,6 +8838,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256GB Burgundy lacrado",
      "price": 1575,
      "estado": "Não indicado",
@@ -8484,6 +8861,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256GB Burgundy selado .",
      "price": 1590,
      "estado": "Novo",
@@ -8506,6 +8884,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max 256GB | Glacier | SELADO | 3 ANOS DE GARANTIA",
      "price": 1599,
      "estado": "Novo",
@@ -8528,6 +8907,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max 256GB | Silver | SELADO | 3 ANOS DE GARANTIA",
      "price": 1599,
      "estado": "Novo",
@@ -8550,6 +8930,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro max 256GB Novo",
      "price": 1650,
      "estado": "Novo",
@@ -8578,6 +8959,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 pro 128gb",
      "price": 150,
      "estado": "Usado",
@@ -8600,6 +8982,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 Pro usado",
      "price": 170,
      "estado": "Usado",
@@ -8622,6 +9005,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 Pro 128GB",
      "price": 180,
      "estado": "Usado",
@@ -8644,6 +9028,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro 128GB Preto Sideral",
      "price": 185,
      "estado": "Novo",
@@ -8668,6 +9053,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro 128 GB",
      "price": 190,
      "estado": "Usado",
@@ -8690,6 +9076,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 pro original",
      "price": 190,
      "estado": "Usado",
@@ -8712,6 +9099,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 12 Pro 128GB Grafite, com cabo de carregar",
      "price": 195,
      "estado": "Usado",
@@ -8734,6 +9122,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 pro (128 gb)",
      "price": 200,
      "estado": "Usado",
@@ -8756,6 +9145,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro 128gb",
      "price": 200,
      "estado": "Usado",
@@ -8778,6 +9168,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 Pro | 256GB | Dourado",
      "price": 200,
      "estado": "Usado",
@@ -8800,6 +9191,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 pro recondicionado",
      "price": 200,
      "estado": "Recondicionado",
@@ -8822,6 +9214,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro 256GB Azul Pacífico com Cabo de Carregamento",
      "price": 205,
      "estado": "Usado",
@@ -8844,6 +9237,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 Pro - Azul",
      "price": 210,
      "estado": "Usado",
@@ -8866,6 +9260,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro 128GB Branco – Bom Estado",
      "price": 220,
      "estado": "Usado",
@@ -8888,6 +9283,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 Pro – 256 GB | Bom estado",
      "price": 220,
      "estado": "Usado",
@@ -8910,6 +9306,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Telemóvel iPhone 12 pro",
      "price": 220,
      "estado": "Não indicado",
@@ -8932,6 +9329,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iphone 12 pro, 256Gb",
      "price": 230,
      "estado": "Usado",
@@ -8954,6 +9352,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 Pro 256 GB",
      "price": 250,
      "estado": "Usado",
@@ -8976,6 +9375,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 pro 256 gb",
      "price": 250,
      "estado": "Usado",
@@ -8998,6 +9398,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 Pro 256GB, estado: excelente",
      "price": 250,
      "estado": "Usado",
@@ -9020,6 +9421,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 pro sem marcas de uso",
      "price": 250,
      "estado": "Usado",
@@ -9042,6 +9444,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12PRO 128GB. 100% Bateria. Excelente",
      "price": 260,
      "estado": "Usado",
@@ -9064,6 +9467,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12PRO 128GB. 100% Bateria. Muito bom",
      "price": 260,
      "estado": "Usado",
@@ -9088,6 +9492,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "SEM RISCOS Iphone 12 pro 256gb dourado",
      "price": 275,
      "estado": "Não indicado",
@@ -9110,6 +9515,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 Pro 256GB",
      "price": 300,
      "estado": "Recondicionado",
@@ -9132,6 +9538,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 pro com garantia bem estimado",
      "price": 300,
      "estado": "Usado",
@@ -9162,6 +9569,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB ESTREAR/SELADO, 18 Pro NOVO. Troca/retoma. Fatura,garantia",
      "price": 1295,
      "estado": "Novo",
@@ -9184,6 +9592,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max - 256GB",
      "price": 1350,
      "estado": "Novo",
@@ -9206,6 +9615,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPhone 18 Pro Max - 256 GB - bordo",
      "price": 1390,
      "estado": "Não indicado",
@@ -9228,6 +9638,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256GB Glacier",
      "price": 1400,
      "estado": "Novo",
@@ -9252,6 +9663,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB ROXO 2 Unidades SEM FATURA",
      "price": 1400,
      "estado": "Novo",
@@ -9276,6 +9688,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256GB silver",
      "price": 1400,
      "estado": "Não indicado",
@@ -9298,6 +9711,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max",
      "price": 1400,
      "estado": "Não indicado",
@@ -9320,6 +9734,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max",
      "price": 1425,
      "estado": "Novo",
@@ -9344,6 +9759,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256Gb Livre Preto Fatura e Garantia",
      "price": 1449,
      "estado": "Não indicado",
@@ -9366,6 +9782,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "18 pro max 256GB",
      "price": 1450,
      "estado": "Novo",
@@ -9388,6 +9805,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256gb",
      "price": 1450,
      "estado": "Não indicado",
@@ -9410,6 +9828,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Bordô SELADO",
      "price": 1450,
      "estado": "Novo",
@@ -9432,6 +9851,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro Max Bordô 256gb !",
      "price": 1475,
      "estado": "Não indicado",
@@ -9454,6 +9874,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max",
      "price": 1479,
      "estado": "Novo",
@@ -9476,6 +9897,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB NOVO",
      "price": 1479,
      "estado": "Novo",
@@ -9498,6 +9920,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB NOVO SELADO",
      "price": 1479,
      "estado": "Novo",
@@ -9520,6 +9943,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 256GB Azul .",
      "price": 1485,
      "estado": "Não indicado",
@@ -9542,6 +9966,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Azul",
      "price": 1499,
      "estado": "Não indicado",
@@ -9564,6 +9989,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Black ( 0 Ciclos )",
      "price": 1499,
      "estado": "Não indicado",
@@ -9586,6 +10012,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256 preto SELADO com fatura",
      "price": 1500,
      "estado": "Novo",
@@ -9608,6 +10035,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256gb factura",
      "price": 1500,
      "estado": "Não indicado",
@@ -9630,6 +10058,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max",
      "price": 1500,
      "estado": "Não indicado",
@@ -9652,6 +10081,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max burgundy selado - bateria com duração extendida",
      "price": 1500,
      "estado": "Novo",
@@ -9674,6 +10104,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max selado",
      "price": 1500,
      "estado": "Novo",
@@ -9696,6 +10127,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "troco iPhone 18 Pro Max 256Gb NOVO/SELADO C/Fatura e Garantia Apple",
      "price": 1519,
      "estado": "Novo",
@@ -9718,6 +10150,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb",
      "price": 1550,
      "estado": "Não indicado",
@@ -9740,6 +10173,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Bordo SELADO",
      "price": 1550,
      "estado": "Novo",
@@ -9762,6 +10196,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256gb Silver SELADO",
      "price": 1550,
      "estado": "Novo",
@@ -9784,6 +10219,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max selado",
      "price": 1550,
      "estado": "Novo",
@@ -9806,6 +10242,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256GB Preto selado",
      "price": 1569,
      "estado": "Novo",
@@ -9828,6 +10265,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 256GB Burgundy lacrado",
      "price": 1575,
      "estado": "Não indicado",
@@ -9850,6 +10288,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max - Prateado",
      "price": 1580,
      "estado": "Não indicado",
@@ -9872,6 +10311,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 256GB Burgundy selado .",
      "price": 1590,
      "estado": "Novo",
@@ -9894,6 +10334,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max 256GB | Glacier | SELADO | 3 ANOS DE GARANTIA",
      "price": 1599,
      "estado": "Novo",
@@ -9916,6 +10357,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max 256GB | Silver | SELADO | 3 ANOS DE GARANTIA",
      "price": 1599,
      "estado": "Novo",
@@ -9938,6 +10380,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro max 256GB Novo",
      "price": 1650,
      "estado": "Novo",
@@ -9960,6 +10403,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 18 Pro Max 512 GB Silver",
      "price": 1699,
      "estado": "Não indicado",
@@ -9982,6 +10426,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 512gb Bordo SELADO",
      "price": 1699,
      "estado": "Novo",
@@ -10004,6 +10449,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max 512gb",
      "price": 1700,
      "estado": "Não indicado",
@@ -10026,6 +10472,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 Pro Max 512gb Burgundy Selado .",
      "price": 1749,
      "estado": "Novo",
@@ -10048,6 +10495,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max 512GB | Black | SELADO | 3 ANOS DE GARANTIA",
      "price": 1849,
      "estado": "Novo",
@@ -10070,6 +10518,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max 512GB | Glacier | SELADO | 3 ANOS DE GARANTIA",
      "price": 1849,
      "estado": "Novo",
@@ -10092,6 +10541,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 18 Pro Max 512GB | Silver | SELADO | 3 ANOS DE GARANTIA",
      "price": 1849,
      "estado": "Novo",
@@ -10114,6 +10564,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 18 pro max glaciar 1TB Selado",
      "price": 2199,
      "estado": "Novo",
@@ -10142,6 +10593,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung galaxy z fold 6 de 256gb",
      "price": 400,
      "estado": "Usado",
@@ -10164,6 +10616,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "100% testado num centro técnico Samsung Z Fold 6 512GB // Preço Negociável // Garantia até 02/2028",
      "price": 650,
      "estado": "Usado",
@@ -10188,6 +10641,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung galasy z fold6",
      "price": 650,
      "estado": "Usado",
@@ -10210,6 +10664,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy Z Fold 6",
      "price": 650,
      "estado": "Usado",
@@ -10232,6 +10687,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy Z Fold 6 novo na caixa",
      "price": 700,
      "estado": "Novo",
@@ -10254,6 +10710,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy Z fold6 256gb + Buds3 Pro",
      "price": 780,
      "estado": "Usado",
@@ -10282,6 +10739,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Plus 256GB roxo",
      "price": 280,
      "estado": "Usado",
@@ -10306,6 +10764,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 plus 256 gg como novo usado",
      "price": 400,
      "estado": "Usado",
@@ -10328,6 +10787,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 plus 256g midnightblue",
      "price": 400,
      "estado": "Usado",
@@ -10350,6 +10810,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPHONE 14 PLUS NOVO 256GB na caixa",
      "price": 400,
      "estado": "Usado",
@@ -10372,6 +10833,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 plus 256GB",
      "price": 500,
      "estado": "Usado",
@@ -10400,6 +10862,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 256GB.",
      "price": 700,
      "estado": "Usado",
@@ -10422,6 +10885,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 256GB",
      "price": 700,
      "estado": "Usado",
@@ -10444,6 +10908,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 256GB Branco",
      "price": 700,
      "estado": "Usado",
@@ -10466,6 +10931,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 256GB Preto – Excelente estado",
      "price": 700,
      "estado": "Usado",
@@ -10490,6 +10956,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 | 256GB | Preto",
      "price": 730,
      "estado": "Usado",
@@ -10512,6 +10979,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 256gb - Lavanda NOVO",
      "price": 749,
      "estado": "Novo",
@@ -10534,6 +11002,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 256GB Branco | NOVO | NUNCA ATIVADO",
      "price": 750,
      "estado": "Novo",
@@ -10556,6 +11025,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 256GB White c/novo",
      "price": 750,
      "estado": "Novo",
@@ -10578,6 +11048,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17, 256Gb, novo",
      "price": 800,
      "estado": "Novo",
@@ -10600,6 +11071,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 256 GB Selado em caixa",
      "price": 810,
      "estado": "Novo",
@@ -10622,6 +11094,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 Green 256GB",
      "price": 849,
      "estado": "Recondicionado",
@@ -10644,6 +11117,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 17 256gb preto",
      "price": 870,
      "estado": "Não indicado",
@@ -10666,6 +11140,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 17 256GB | Sage",
      "price": 889,
      "estado": "Usado",
@@ -10688,6 +11163,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 17 256GB Branco | Selado",
      "price": 899,
      "estado": "Novo",
@@ -10716,6 +11192,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi 17T Pro de 512gb NOVO",
      "price": 550,
      "estado": "Novo",
@@ -10740,6 +11217,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Telem Xiaomi 17T Pro 5G 12_1TB Black",
      "price": 750,
      "estado": "Novo",
@@ -10762,6 +11240,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Telemóvel Xiaomi 17t pro 12-512gb",
      "price": 750,
      "estado": "Novo",
@@ -10784,6 +11263,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Xiaomi",
      "device": "Xiaomi 17T pro novo",
      "price": 750,
      "estado": "Usado",
@@ -10812,6 +11292,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128 GB",
      "price": 180,
      "estado": "Usado",
@@ -10834,6 +11315,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 13 Meia-noite 128GB, 75% bateria",
      "price": 185,
      "estado": "Usado",
@@ -10856,6 +11338,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128gb 1 ano e 10 meses de uso",
      "price": 200,
      "estado": "Usado",
@@ -10880,6 +11363,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128gb",
      "price": 200,
      "estado": "Usado",
@@ -10902,6 +11386,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128GB sem danos",
      "price": 200,
      "estado": "Usado",
@@ -10924,6 +11409,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128GB Verde – Bateria 94% – Totalmente Funcional",
      "price": 205,
      "estado": "Usado",
@@ -10946,6 +11432,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128gb 100% bateria",
      "price": 215,
      "estado": "Usado",
@@ -10968,6 +11455,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13, 128gb",
      "price": 220,
      "estado": "Usado",
@@ -10990,6 +11478,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128GB Preto - Excelente estado",
      "price": 220,
      "estado": "Usado",
@@ -11012,6 +11501,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "IPHONE 13 azul / 128g / 100% bateria",
      "price": 230,
      "estado": "Usado",
@@ -11034,6 +11524,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iphone 13 | 128GB | bateria a 100%",
      "price": 240,
      "estado": "Usado",
@@ -11056,6 +11547,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128 Gb",
      "price": 250,
      "estado": "Usado",
@@ -11078,6 +11570,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 13 128GB semi novo",
      "price": 250,
      "estado": "Usado",
@@ -11100,6 +11593,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 13 128GB Semi novo Saúde da bateria: 88%",
      "price": 250,
      "estado": "Usado",
@@ -11128,6 +11622,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Pro Max 128GB | Excelente estado",
      "price": 350,
      "estado": "Usado",
@@ -11150,6 +11645,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max",
      "price": 350,
      "estado": "Usado",
@@ -11172,6 +11668,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 PRO MAX 128GB",
      "price": 380,
      "estado": "Usado",
@@ -11194,6 +11691,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max",
      "price": 380,
      "estado": "Usado",
@@ -11216,6 +11714,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Pro Max",
      "price": 380,
      "estado": "Usado",
@@ -11238,6 +11737,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Pro Max – 128 GB",
      "price": 399,
      "estado": "Usado",
@@ -11260,6 +11760,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 Pro max 128Gb",
      "price": 400,
      "estado": "Usado",
@@ -11282,6 +11783,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Pro Max 128gb",
      "price": 400,
      "estado": "Usado",
@@ -11304,6 +11806,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Pro Max 128GB - Excelente Estado + Caixa Original",
      "price": 400,
      "estado": "Usado",
@@ -11326,6 +11829,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 Pro Max 256GB 77% bateria duradora",
      "price": 400,
      "estado": "Usado",
@@ -11348,6 +11852,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max 256gb",
      "price": 400,
      "estado": "Usado",
@@ -11370,6 +11875,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 pro max",
      "price": 400,
      "estado": "Usado",
@@ -11392,6 +11898,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max",
      "price": 400,
      "estado": "Usado",
@@ -11414,6 +11921,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max",
      "price": 420,
      "estado": "Usado",
@@ -11436,6 +11944,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max",
      "price": 420,
      "estado": "Usado",
@@ -11458,6 +11967,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 Pro Max",
      "price": 420,
      "estado": "Usado",
@@ -11482,6 +11992,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Pro Max",
      "price": 429,
      "estado": "Usado",
@@ -11504,6 +12015,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max com fatura da worten",
      "price": 430,
      "estado": "Usado",
@@ -11526,6 +12038,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max",
      "price": 440,
      "estado": "Usado",
@@ -11548,6 +12061,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 Pro max dourado",
      "price": 441,
      "estado": "Usado",
@@ -11570,6 +12084,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max 128 GB",
      "price": 450,
      "estado": "Usado",
@@ -11592,6 +12107,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max 256gigas",
      "price": 450,
      "estado": "Usado",
@@ -11614,6 +12130,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 pro max",
      "price": 450,
      "estado": "Usado",
@@ -11636,6 +12153,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Pro Max – 128 GB | Gold",
      "price": 450,
      "estado": "Não indicado",
@@ -11658,6 +12176,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max 256 preto",
      "price": 500,
      "estado": "Usado",
@@ -11680,6 +12199,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 Pro Max de 1TB ( Como Novo )",
      "price": 520,
      "estado": "Usado",
@@ -11702,6 +12222,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14 pro max",
      "price": 530,
      "estado": "Usado",
@@ -11724,6 +12245,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Pro Max 128gb NOVO",
      "price": 549,
      "estado": "Novo",
@@ -11746,6 +12268,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 14 Pro Max 128 Gb Preto",
      "price": 600,
      "estado": "Usado",
@@ -11768,6 +12291,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 14Pro Max 128gb dourado",
      "price": 600,
      "estado": "Usado",
@@ -11796,6 +12320,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy A22 - 4G",
      "price": 70,
      "estado": "Usado",
@@ -11818,6 +12343,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy A22 5G 64GB (com garantia)",
      "price": 70,
      "estado": "Novo",
@@ -11840,6 +12366,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung galaxy A22",
      "price": 70,
      "estado": "Usado",
@@ -11862,6 +12389,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy A22 4G 128 GB",
      "price": 75,
      "estado": "Usado",
@@ -11884,6 +12412,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "SAMSUNG A22 - 5G - 128GB - Preto",
      "price": 99,
      "estado": "Usado",
@@ -11906,6 +12435,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung A22 5G",
      "price": 100,
      "estado": "Usado",
@@ -11928,6 +12458,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy A22 5G",
      "price": 100,
      "estado": "Usado",
@@ -11950,6 +12481,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung Galaxy A22 5G Branco 128GB (SM-A226B/DSN) – Como Novo / Operadora Livre",
      "price": 120,
      "estado": "Usado",
@@ -11972,6 +12504,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung A22 5G Lilás",
      "price": 135,
      "estado": "Usado",
@@ -11994,6 +12527,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung A22 c/garantia",
      "price": 140,
      "estado": "Usado",
@@ -12016,6 +12550,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Samsung",
      "device": "Samsung A22 5G novo",
      "price": 179,
      "estado": "Novo",
@@ -12046,6 +12581,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 128gb Bateria 79",
      "price": 125,
      "estado": "Usado",
@@ -12068,6 +12604,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 128GB Azul – Bateria 100%",
      "price": 130,
      "estado": "Usado",
@@ -12090,6 +12627,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Apple iPhone 12 128GB azul, bateria 77%",
      "price": 145,
      "estado": "Usado",
@@ -12112,6 +12650,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 128 GB – Roxo – Funciona perfeitamente, ecrã trincado",
      "price": 150,
      "estado": "Usado",
@@ -12134,6 +12673,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 128GB Azul - Preço Fixo",
      "price": 150,
      "estado": "Usado",
@@ -12156,6 +12696,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 128gb estado bom",
      "price": 150,
      "estado": "Usado",
@@ -12178,6 +12719,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 128gb",
      "price": 160,
      "estado": "Novo",
@@ -12202,6 +12744,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 com 128 GB Branco excelente estado",
      "price": 165,
      "estado": "Usado",
@@ -12224,6 +12767,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "Iphone 12 preto midnight 128gb",
      "price": 180,
      "estado": "Usado",
@@ -12246,6 +12790,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "Apple",
      "device": "iPhone 12 128GB",
      "price": 200,
      "estado": "Usado",
@@ -12274,6 +12819,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "telemovel",
+     "brand": "OPPO",
      "device": "o OPPO A17",
      "price": 45,
      "estado": "Usado",
@@ -12296,6 +12842,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "OPPO",
      "device": "Telemóvel OPPO A17 (CPH2477) 64Gb rom - 4GB ram",
      "price": 70,
      "estado": "Usado",
@@ -12320,6 +12867,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "OPPO",
      "device": "Telemovel Oppo A17",
      "price": 80,
      "estado": "Novo",
@@ -12342,6 +12890,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "OPPO",
      "device": "Telemovel Oppo A17",
      "price": 90,
      "estado": "Novo",
@@ -12364,6 +12913,7 @@ window.OLX_DATA = {
     },
     {
      "type": "telemovel",
+     "brand": "OPPO",
      "device": "Telemovel Oppo A17",
      "price": 100,
      "estado": "Usado",
@@ -12392,6 +12942,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Hp Elitebook 830 G7 - I5 10310u,16Gb Ram,Nvme 256gb,13.3\" Fhd",
      "price": 200,
      "estado": "Usado",
@@ -12414,6 +12965,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Elitebook 830 g6 16gb, 512ssd",
      "price": 230,
      "estado": "Usado",
@@ -12436,6 +12988,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Elitebook 830 G7 - i5 10310u 8g/16g 256g/512g",
      "price": 240,
      "estado": "Não indicado",
@@ -12460,6 +13013,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP EliteBook 830 G6 – i5 vPro | 16GB RAM | SSD 256GB",
      "price": 270,
      "estado": "Usado",
@@ -12482,6 +13036,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP EliteBook 830 G7 – i5 10.ª Geração | 16GB RAM | SSD 256GB",
      "price": 270,
      "estado": "Usado",
@@ -12504,6 +13059,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP EliteBook 830 G7 – i5 10.ª Geração | 16GB RAM | SSD 256GB",
      "price": 290,
      "estado": "Usado",
@@ -12526,6 +13082,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Elitebook 830",
      "price": 299,
      "estado": "Usado",
@@ -12548,6 +13105,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP EliteBook 830 G5 | Intel Core i5 | 16GB | SSD 256GB | Retro iluminado | Full HD | Win 11",
      "price": 320,
      "estado": "Não indicado",
@@ -12570,6 +13128,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Hp EliteBook 830 G8 i7-11th",
      "price": 330,
      "estado": "Não indicado",
@@ -12592,6 +13151,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Elitebook 830 G7",
      "price": 350,
      "estado": "Usado",
@@ -12614,6 +13174,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Excelente Oportunidade - Portátil HP Elitebook 830 G6 I7-8665U 16Gb 5",
      "price": 495,
      "estado": "Usado",
@@ -12642,6 +13203,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Portátil HP eliteBook 850 G6,15\"",
      "price": 200,
      "estado": "Usado",
@@ -12664,6 +13226,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP EliteBook 850 - portatil",
      "price": 220,
      "estado": "Usado",
@@ -12686,6 +13249,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Elitebook 850 G6|15.6\"FullHD|i7-8565U Quad Core|16Gb Ram|Ssd 256Gb",
      "price": 290,
      "estado": "Usado",
@@ -12708,6 +13272,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "!!! Incrível !!! HP Elitebook 850 G7 15,6\" FHD - i5 10gen 16gb RAM",
      "price": 299,
      "estado": "Usado",
@@ -12730,6 +13295,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Portátil HP EliteBook 850G7 | 10.ª Gen | 15,6\" FHD IPS | i5-10210U | 16GB DDR4 | NVMe 512GB | Mala | W11",
      "price": 369,
      "estado": "Recondicionado",
@@ -12752,6 +13318,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Portátil HP EliteBook 850 G8",
      "price": 375,
      "estado": "Usado",
@@ -12774,6 +13341,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Portátil HP Elitebook 850 G7",
      "price": 399,
      "estado": "Não indicado",
@@ -12796,6 +13364,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Elitebook 850 G7 15.6\"FullHD/i5-10310u/16Gb Ram/Ssd 512Gb",
      "price": 440,
      "estado": "Usado",
@@ -12818,6 +13387,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Hp elitebook 850 g7",
      "price": 450,
      "estado": "Não indicado",
@@ -12840,6 +13410,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Elitebook 850 G7 c/Ecran 15.6\" Tactil/i5-10310U/16Gb Ram/Ssd 512Gb",
      "price": 480,
      "estado": "Usado",
@@ -12870,6 +13441,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Portátil Acer Aspire 3",
      "price": 100,
      "estado": "Usado",
@@ -12892,6 +13464,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "aser aspire 315 24p",
      "price": 120,
      "estado": "Não indicado",
@@ -12914,6 +13487,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Portátil Acer Aspire 3",
      "price": 140,
      "estado": "Usado",
@@ -12936,6 +13510,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Acer Aspire 3 A315 41 series + bolsa + rato",
      "price": 150,
      "estado": "Não indicado",
@@ -12958,6 +13533,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Acer aspire 3 usado",
      "price": 150,
      "estado": "Usado",
@@ -12980,6 +13556,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Pc Acer Aspire 3",
      "price": 150,
      "estado": "Usado",
@@ -13002,6 +13579,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Portatil acer aspire 3 A314-22-A9Y6",
      "price": 160,
      "estado": "Usado",
@@ -13024,6 +13602,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Acer Aspire 3 A315-51G | Intel Core i5 8ª Gen | 8GB RAM | SSD 256GB NVMe | NVIDIA MX130 2GB | Office 365 | Windows 11",
      "price": 170,
      "estado": "Usado",
@@ -13046,6 +13625,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Computador Portátil Acer Aspire 3 - i5 / 8GB / 256GB SSD - 15.6\" + smartwatch oferta",
      "price": 229,
      "estado": "Usado",
@@ -13068,6 +13648,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Portátil Acer Aspire 3 A315-55G",
      "price": 230,
      "estado": "Não indicado",
@@ -13092,6 +13673,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Notebook acer aspire 3",
      "price": 250,
      "estado": "Não indicado",
@@ -13114,6 +13696,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Notebook acer aspire 3",
      "price": 280,
      "estado": "Não indicado",
@@ -13136,6 +13719,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Portátil Acer Aspire 3 – Intel Core i5 | 16GB RAM",
      "price": 280,
      "estado": "Usado",
@@ -13158,6 +13742,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Acer Aspire 3 15\"",
      "price": 350,
      "estado": "Usado",
@@ -13180,6 +13765,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Acer",
      "device": "Portátil acer aspire 315-44p",
      "price": 350,
      "estado": "Usado",
@@ -13208,6 +13794,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Portátil Dell Latitude 5440 Intel Core i5 4200U / 14\"",
      "price": 299,
      "estado": "Usado",
@@ -13230,6 +13817,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 5440 i7-1365U vPro | 16GB RAM | 512GB SSD | 14\"",
      "price": 550,
      "estado": "Usado",
@@ -13252,6 +13840,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 5440|14\"FullHD+|i7-1365u c/10 Cores|32Gb Ram|Ssd 512Gb",
      "price": 790,
      "estado": "Usado",
@@ -13282,6 +13871,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkBook 14 (Core i7-11Gen, 16GB, NVMe 512GB, iRIS Xe) 14\" FHD",
      "price": 300,
      "estado": "Usado",
@@ -13304,6 +13894,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkBook 14 G3 - Ryzen 5500u, 16g, nvme 256gb",
      "price": 300,
      "estado": "Usado",
@@ -13328,6 +13919,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkBook 14 G2 ITL – i5 / 16GB / 512GB SSD – Como Novo",
      "price": 359,
      "estado": "Usado",
@@ -13350,6 +13942,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Portátil Lenovo Thinkbook 14 G3 | 14\" IPS | Ryzen 5 5500U | 16GB | 512GB | Mala+Rato | W11",
      "price": 369,
      "estado": "Recondicionado",
@@ -13372,6 +13965,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo Thinkbook 14 G2 ITL|i7-1165G7 Quad Core|16Gb Ram|Ssd 512Gb",
      "price": 470,
      "estado": "Usado",
@@ -13394,6 +13988,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "ThinkBook 14 G4+ IAP como novo",
      "price": 600,
      "estado": "Usado",
@@ -13416,6 +14011,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkBook 14 2 in 1 G4 Intel Core Ultra 7 16 GB 512 GB SSD como novo",
      "price": 700,
      "estado": "Usado",
@@ -13444,6 +14040,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo Thinkpad l13 yoga em bom estado e barato",
      "price": 180,
      "estado": "Usado",
@@ -13466,6 +14063,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "LenovoThinkPad L13 Ultrabook FHD 10th Gen Intel Dual Core I5-10310U",
      "price": 200,
      "estado": "Usado",
@@ -13488,6 +14086,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkPad L13 Yoga|13.3\"FullHD táctil|i7-10510u Quad Core|16Gb Ram|Ssd Nvme 500Gb|Portatil 2 em 1 Leve e em muito bom estado.",
      "price": 398,
      "estado": "Usado",
@@ -13510,6 +14109,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkPad L13|13.3\"FullHD|i7-10510u Quad Core|16Gb Ram|Ssd Nvme 500Gb|Portatil Leve",
      "price": 490,
      "estado": "Usado",
@@ -13534,6 +14134,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "ThinkPad L13 Gen 5 (13\" Intel)",
      "price": 740,
      "estado": "Usado",
@@ -13562,6 +14163,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 7200|Ecran 12.3\"FullHD+|i5-8365u Quad Core|8Gb Ram|Ssd Nvme 256Gb",
      "price": 190,
      "estado": "Usado",
@@ -13586,6 +14188,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 7200 2 em 1",
      "price": 280,
      "estado": "Não indicado",
@@ -13608,6 +14211,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 7200 2 em 1 Hibrido|Ecran Tactil|i5-8365u|8Gb Ram|256Gb",
      "price": 350,
      "estado": "Usado",
@@ -13630,6 +14234,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Portatil Dell Latitude 7200 2-1",
      "price": 350,
      "estado": "Não indicado",
@@ -13658,6 +14263,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkPad E14 Gen 2 | Intel Core i5 11.ª Geração | 8GB RAM | SSD 256GB",
      "price": 285,
      "estado": "Usado",
@@ -13680,6 +14286,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Portátil Lenovo ThinkPad E14 Gen 1 | 10.ª Gen | 14.1\" IPS | i5-10210U | 16GB | 512GB | Mala+Rato | W11",
      "price": 309,
      "estado": "Recondicionado",
@@ -13702,6 +14309,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkPad E14 14.1\"FullHD/i7-10510u Quad Core/16Gb Ram/2 Discos",
      "price": 450,
      "estado": "Usado",
@@ -13726,6 +14334,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkPad E14 Gen2|14\"FullHD|i5-1135G7|16Gb Ram|Ssd 512Gb|PT-PT",
      "price": 450,
      "estado": "Usado",
@@ -13748,6 +14357,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkPad E14 Gen 4 | i5 12ª Gen | 16GB RAM | Igual a Novo",
      "price": 500,
      "estado": "Novo",
@@ -13770,6 +14380,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkPad E14 Gen5-i7 1355u/16Gb Ram/Ssd 512Gb/Garantia Abr2027",
      "price": 790,
      "estado": "Usado",
@@ -13792,6 +14403,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Lenovo",
      "device": "Lenovo ThinkPad E14 (Gen 6)",
      "price": 800,
      "estado": "Usado",
@@ -13820,6 +14432,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude E7250 i7 8Gb SSD 256Gb // bateria 95%",
      "price": 200,
      "estado": "Não indicado",
@@ -13842,6 +14455,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude E7250 i7 | 16GB RAM | SSD 256GB | 12,5”",
      "price": 250,
      "estado": "Usado",
@@ -13866,6 +14480,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell latitude e7250 i5 ultrabook",
      "price": 280,
      "estado": "Usado",
@@ -13894,6 +14509,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "MacBook Pro 13\" M2 2022 – 8GB RAM – 512GB SSD",
      "price": 550,
      "estado": "Usado",
@@ -13916,6 +14532,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "MacBook Pro 16 M2 Pro 16/512GB",
      "price": 750,
      "estado": "Usado",
@@ -13938,6 +14555,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "Macbook Pro M2 (2022) 13'",
      "price": 750,
      "estado": "Usado",
@@ -13960,6 +14578,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "MacBook Pro 13” M2 (2022) | Como novo | Bateria 100% | 64 ciclos",
      "price": 830,
      "estado": "Usado",
@@ -13982,6 +14601,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "Macbook Pro 14’ M2 Pro • 512SSD • 16Gb RAM • Fatura Fnac",
      "price": 939,
      "estado": "Usado",
@@ -14004,6 +14624,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "Apple MacBook Pro 14\" (2023) – Chip M2 Pro | 16GB RAM | 512GB SSD",
      "price": 1050,
      "estado": "Usado",
@@ -14028,6 +14649,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "Apple MacBook Pro 16 M2 Pro 16GB RAM 512GB SSD | 16\" Liquid Retina | Cinzento Sideral (2023) | Recondicionado c/ Garantia 18 Meses",
      "price": 1149,
      "estado": "Recondicionado",
@@ -14050,6 +14672,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "Apple MacBook Pro 16 M2 Pro 16GB RAM 512GB SSD | 16\" Liquid Retina | Prateado (2023) | Recondicionado c/ Garantia 18 Meses",
      "price": 1169,
      "estado": "Recondicionado",
@@ -14072,6 +14695,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "Portátil Apple MacBook Pro M2 Pro 16GB/512GB",
      "price": 1199,
      "estado": "Não indicado",
@@ -14094,6 +14718,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "MacBook Pro 16” M2 Pro 2023 | 16GB/512GB | Excelente Estado",
      "price": 1300,
      "estado": "Usado",
@@ -14116,6 +14741,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "Apple MacBook Pro 16 M2 Pro 32GB RAM 1TB SSD | 16\" Liquid Retina | Cinzento Sideral (2023) | Recondicionado c/ Garantia 18 Meses",
      "price": 1399,
      "estado": "Recondicionado",
@@ -14138,6 +14764,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "Macbook Pro 14” M2 Pro [2023] 1Tb 16Gb RAM",
      "price": 1435,
      "estado": "Usado",
@@ -14160,6 +14787,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "MacBook Pro 16” M2 Pro 1 Tb SSD",
      "price": 1600,
      "estado": "Não indicado",
@@ -14182,6 +14810,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Apple",
      "device": "MacBook Pro M2 16GB 512 SSD 16 polegadas",
      "price": 1700,
      "estado": "Usado",
@@ -14210,6 +14839,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP PROBOOK 440 G5 16gb/256gb",
      "price": 200,
      "estado": "Não indicado",
@@ -14232,6 +14862,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP ProBook 440 G7 i5-10210U-8GB-256GB SSD+500GB- Win 11 /Office vitalício",
      "price": 255,
      "estado": "Não indicado",
@@ -14254,6 +14885,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Probook 440 G6 - Intel Core i5 / 8Gb / SSD 240Gb",
      "price": 269,
      "estado": "Usado",
@@ -14276,6 +14908,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Probook 440 G5 - Intel Core i5 / 8Gb / SSD 256GB / Full HD / Windows 11",
      "price": 289,
      "estado": "Usado",
@@ -14298,6 +14931,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Probook 440 g8 - i5 1145g7 16g 256gb",
      "price": 290,
      "estado": "Usado",
@@ -14322,6 +14956,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Portátil HP ProBook 440G6 | 8.ª Gen | 14.1\" FHD | i5-8265U | 16GB | 512GB | Mala+Rato | W11",
      "price": 299,
      "estado": "Recondicionado",
@@ -14344,6 +14979,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Portátil HP Probook 440 G8",
      "price": 300,
      "estado": "Usado",
@@ -14366,6 +15002,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP Probook 440 G6 - Intel Core i5 / 16Gb / SSD 256Gb / Full HD / Windows 11",
      "price": 319,
      "estado": "Usado",
@@ -14388,6 +15025,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP ProBook 440 G8 | i5 11.ª Gen | 16GB RAM | SSD 512GB | Impecável",
      "price": 320,
      "estado": "Usado",
@@ -14410,6 +15048,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Portátil HP ProBook 440G7 | 10.ª Gen | 14.1\" IPS | i5-10210U | 16GB | 512GB | Mala+Rato | W11",
      "price": 349,
      "estado": "Recondicionado",
@@ -14432,6 +15071,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Portátil HP ProBook 440 G8 14\" (Intel Core i5-1135G7 / 8GB RAM / 256GB SSD) – Novo e Selado na Caixa",
      "price": 375,
      "estado": "Novo",
@@ -14454,6 +15094,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Portátil HP ProBook 440G8 | 11.ª Gen | 14\" FHD | i5-1135G7 | 16GB | 512GB | Mala+Rato | W11",
      "price": 379,
      "estado": "Recondicionado",
@@ -14476,6 +15117,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP ProBook 440 G8 14″ | i5-1135G7 | 16GB RAM | 256GB NVMe | W11 Pro | Recondicionado | Loja Física e Web Site",
      "price": 399,
      "estado": "Recondicionado",
@@ -14498,6 +15140,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP ProBook 440 G8",
      "price": 460,
      "estado": "Usado",
@@ -14520,6 +15163,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "HP ProBook 440 G11",
      "price": 620,
      "estado": "Usado",
@@ -14542,6 +15186,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "HP",
      "device": "Hp probook 440 G11",
      "price": 650,
      "estado": "Usado",
@@ -14570,6 +15215,7 @@ window.OLX_DATA = {
    "members": [
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Portátil Dell Latitude 5400",
      "price": 190,
      "estado": "Usado",
@@ -14592,6 +15238,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 5400+ oferta Office",
      "price": 199,
      "estado": "Não indicado",
@@ -14614,6 +15261,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 5400 i7-8665U",
      "price": 200,
      "estado": "Não indicado",
@@ -14636,6 +15284,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 5400 Intel Core i7 1.9 GH",
      "price": 230,
      "estado": "Usado",
@@ -14658,6 +15307,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 5400|i5-8365u Quad Core|8Gb Ram |Ssd Nvme 256Gb",
      "price": 250,
      "estado": "Usado",
@@ -14680,6 +15330,7 @@ window.OLX_DATA = {
     },
     {
      "type": "portatil",
+     "brand": "Dell",
      "device": "Dell Latitude 5400 - Inte Core i5 / 16Gb / SSD 256Gb / Full HD / Windows 11",
      "price": 329,
      "estado": "Usado",
