@@ -22,7 +22,7 @@
   }
   .wrap{ max-width:1180px; margin:0 auto; padding:0 clamp(16px,4vw,40px); }
 
-  .topbar{ display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:36px 0 22px; border-bottom:1px solid var(--line); }
+  .topbar{ display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:36px 0 10px; }
   .wordmark{ font-family:'Bebas Neue', sans-serif; font-size:40px; letter-spacing:0.02em; line-height:1; }
   .wordmark span{ color:var(--teal); }
   .topbar-meta{ text-align:right; color:var(--text-dim); font-size:13px; line-height:1.6; }
@@ -60,6 +60,16 @@
   .group-banner p{ margin:0; font-size:12.5px; color:var(--text-dim); }
   .group-banner .big{ font-family:'Bebas Neue', sans-serif; font-size:30px; color:var(--gold); line-height:1; text-align:right; }
   .group-banner .big small{ display:block; font-family:'IBM Plex Sans', sans-serif; font-size:11px; color:var(--text-faint); }
+  .tabs{ display:flex; gap:4px; border-bottom:1px solid var(--line); margin-top:4px; }
+  .tabs a{ padding:14px 18px 12px; font-size:14px; font-weight:600; color:var(--text-dim); text-decoration:none; border-bottom:3px solid transparent; margin-bottom:-1px; }
+  .tabs a:hover{ color:var(--text); }
+  .tabs a.on{ color:var(--teal); border-bottom-color:var(--teal); }
+  .placeholder{ padding:40px 0 60px; }
+  .placeholder h2{ margin:0 0 8px; font-size:20px; }
+  .placeholder p{ margin:0 0 18px; color:var(--text-dim); font-size:14px; }
+  .placeholder ul{ list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; }
+  .placeholder li{ background:var(--panel); border:1px dashed var(--gold-dim); border-radius:10px; padding:16px; font-size:13px; color:var(--text-dim); }
+  .placeholder li b{ display:block; color:var(--text); font-size:14px; margin-bottom:4px; }
   .back{ font-family:inherit; font-size:12.5px; color:var(--teal); background:none; border:none; padding:0; cursor:pointer; font-weight:600; margin-top:18px; }
   .card.current{ border-color:var(--teal); box-shadow:0 0 0 2px rgba(37,99,235,0.15); }
   .tag-current{ display:inline-block; font-size:10px; font-weight:700; letter-spacing:0.06em; color:#FFFFFF; background:var(--teal); padding:2px 6px; border-radius:4px; margin-left:8px; vertical-align:1px; }
@@ -118,6 +128,24 @@
     <div class="topbar-meta">Odivelas <b>+20 km</b> · Telemóveis e portáteis<br>Recolhido a <b id="updated"></b></div>
   </div>
 
+  <nav class="tabs" aria-label="Secções">
+    <a href="#" id="tabAnuncios" class="on">Anúncios</a>
+    <a href="#analise" id="tabAnalise">Análise</a>
+  </nav>
+
+  <div id="viewAnalise" class="placeholder" hidden>
+    <h2>Análise</h2>
+    <p>Em breve: um resumo do mercado de telemóveis e portáteis na zona de Odivelas (+20 km).</p>
+    <ul>
+      <li><b>Preço médio por modelo</b>Média, mais barato e número de anúncios de cada modelo.</li>
+      <li><b>Melhores negócios</b>Os anúncios mais abaixo da média.</li>
+      <li><b>Modelos mais anunciados</b>O que mais aparece à venda na zona.</li>
+      <li><b>Novo vs. usado</b>Quanto se poupa a comprar usado.</li>
+      <li><b>Distribuição de preços</b>Telemóveis e portáteis por faixa de preço.</li>
+    </ul>
+  </div>
+
+  <div id="viewAnuncios">
   <div id="groupHead"></div>
   <div class="controls">
     <div class="seg" id="typeSeg">
@@ -156,6 +184,7 @@
       </select>
     </div>
     <div class="pager-nav" id="pagerNav"></div>
+  </div>
   </div>
 
   <footer>
@@ -315,12 +344,21 @@ function openGroup(gid, from){
   render();
   window.scrollTo(0, 0);
 }
+function setView(v){
+  document.getElementById('viewAnuncios').hidden = v !== 'anuncios';
+  document.getElementById('viewAnalise').hidden = v !== 'analise';
+  document.getElementById('tabAnuncios').classList.toggle('on', v === 'anuncios');
+  document.getElementById('tabAnalise').classList.toggle('on', v === 'analise');
+  document.title = (v === 'analise' ? 'Análise' : 'Anúncios') + ' — TecHugo';
+}
 function fromHash(){
+  if (location.hash === '#analise'){ setView('analise'); window.scrollTo(0, 0); return; }
+  setView('anuncios');
   const h = new URLSearchParams(location.hash.slice(1));
   openGroup(h.get('media'), h.get('de'));
 }
 window.addEventListener('hashchange', fromHash);
-if (location.hash) fromHash(); else render();
+if (location.hash) fromHash(); else { setView('anuncios'); render(); }
 </script>
 </body>
 </html>
