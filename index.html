@@ -45,7 +45,7 @@
   .count b{ color:var(--teal); font-family:'Bebas Neue', sans-serif; font-size:17px; font-weight:400; margin-right:3px; }
 
   .list{ display:flex; flex-direction:column; gap:10px; padding:22px 0 18px; }
-  .card.card-row{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1.3fr) 130px; gap:22px; align-items:center; }
+  .card.card-row{ display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,2fr) 120px; gap:22px; align-items:center; }
   .c-side{ display:flex; flex-direction:column; align-items:flex-end; gap:10px; }
   .c-side a{ color:var(--teal); text-decoration:none; font-weight:600; font-size:12px; white-space:nowrap; }
   .c-side a:hover{ text-decoration:underline; }
@@ -54,6 +54,8 @@
     .card.card-row{ grid-template-columns:1fr auto; gap:12px; }
     .card-row .facts{ grid-column:1 / -1; grid-row:2; }
     .c-side{ grid-column:2; grid-row:1; align-self:start; }
+    .card-row .facts{ grid-template-columns:repeat(3, 1fr); }
+    .card-row .fact:last-child{ grid-column:span 2; }
   }
   .pager{ display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:6px 0 40px; font-size:12.5px; color:var(--text-dim); }
   .pager-nav{ display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
@@ -74,9 +76,8 @@
   .price{ font-family:'Bebas Neue', sans-serif; font-size:28px; color:var(--gold); line-height:1; white-space:nowrap; }
   .price.trade{ color:var(--teal); font-size:22px; }
 
-  .facts{ display:grid; grid-template-columns:repeat(3, 1fr); border:1px solid var(--line); border-radius:7px; overflow:hidden; }
+  .facts{ display:grid; grid-template-columns:repeat(5, 1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:7px; overflow:hidden; }
   .fact{ padding:9px 10px; background:#F8FAFC; }
-  .fact + .fact{ border-left:1px solid var(--line); }
   .fact-label{ font-size:9.5px; letter-spacing:0.07em; color:var(--text-faint); margin-bottom:4px; }
   .fact-value{ font-size:12.5px; font-weight:600; }
   .yes{ color:var(--win); } .no{ color:var(--loss); } .unk{ color:var(--text-faint); font-weight:500; }
@@ -107,6 +108,8 @@
     </div>
     <button class="toggle" id="fRetoma">Aceita retoma</button>
     <button class="toggle" id="fNeg">Negociável</button>
+    <button class="toggle" id="fFatura">Com fatura</button>
+    <button class="toggle" id="fGarantia">Com garantia</button>
     <select id="fEstado">
       <option value="">Qualquer estado</option>
       <option>Novo</option><option>Usado</option><option>Recondicionado</option><option>Para peças</option><option>Não indicado</option>
@@ -135,7 +138,7 @@
   </div>
 
   <footer>
-    Dados recolhidos das páginas públicas do OLX.pt (pesquisa “Odivelas, +20 km”). O estado, a retoma e a negociação vêm dos campos do anúncio
+    Dados recolhidos das páginas públicas do OLX.pt (pesquisa “Odivelas, +20 km”). O estado, a retoma, a fatura, a garantia e a negociação vêm dos campos do anúncio
     ou do texto que o vendedor escreveu; “Não indicado” quer dizer que o anúncio não fala nisso. Confirma sempre com o vendedor.
   </footer>
 </div>
@@ -145,7 +148,7 @@
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
 
-const state = { type:'all', retoma:false, neg:false, estado:'', sort:'recent', q:'', page:1, size:10 };
+const state = { type:'all', retoma:false, neg:false, fatura:false, garantia:false, estado:'', sort:'recent', q:'', page:1, size:10 };
 const eur = (n) => n.toLocaleString('pt-PT') + ' €';
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
@@ -164,6 +167,8 @@ function render(){
     (state.type === 'all' || i.type === state.type) &&
     (!state.retoma || i.retoma === 'Sim') &&
     (!state.neg || i.negociavel === 'Sim') &&
+    (!state.fatura || i.fatura === 'Sim') &&
+    (!state.garantia || i.garantia === 'Sim') &&
     (!state.estado || i.estado === state.estado) &&
     (!q || i.device.toLowerCase().includes(q))
   );
@@ -193,6 +198,8 @@ function render(){
         <div class="fact"><div class="fact-label">ESTADO</div><div class="fact-value ${estadoClass(i.estado)}">${esc(i.estado)}</div></div>
         <div class="fact"><div class="fact-label">NEGOCIÁVEL</div><div class="fact-value">${yn(i.negociavel)}</div></div>
         <div class="fact"><div class="fact-label">RETOMA</div><div class="fact-value">${yn(i.retoma)}</div></div>
+        <div class="fact"><div class="fact-label">FATURA</div><div class="fact-value">${yn(i.fatura)}</div></div>
+        <div class="fact"><div class="fact-label">GARANTIA</div><div class="fact-value">${yn(i.garantia)}</div></div>
       </div>
       <div class="c-side">
         ${i.price != null ? `<div class="price">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
@@ -226,6 +233,8 @@ document.getElementById('typeSeg').addEventListener('click', e => {
 });
 document.getElementById('fRetoma').addEventListener('click', e => { state.retoma = !state.retoma; state.page = 1; e.target.classList.toggle('on', state.retoma); render(); });
 document.getElementById('fNeg').addEventListener('click', e => { state.neg = !state.neg; state.page = 1; e.target.classList.toggle('on', state.neg); render(); });
+document.getElementById('fFatura').addEventListener('click', e => { state.fatura = !state.fatura; state.page = 1; e.target.classList.toggle('on', state.fatura); render(); });
+document.getElementById('fGarantia').addEventListener('click', e => { state.garantia = !state.garantia; state.page = 1; e.target.classList.toggle('on', state.garantia); render(); });
 document.getElementById('fEstado').addEventListener('change', e => { state.estado = e.target.value; state.page = 1; render(); });
 document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; state.page = 1; render(); });
 document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; state.page = 1; render(); });
