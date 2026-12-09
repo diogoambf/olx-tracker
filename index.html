@@ -70,6 +70,18 @@
   .placeholder ul{ list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; }
   .placeholder li{ background:var(--panel); border:1px dashed var(--gold-dim); border-radius:10px; padding:16px; font-size:13px; color:var(--text-dim); }
   .placeholder li b{ display:block; color:var(--text); font-size:14px; margin-bottom:4px; }
+  .an-head{ display:flex; justify-content:space-between; align-items:flex-start; gap:20px; flex-wrap:wrap; padding:26px 0 6px; }
+  .an-head h2{ margin:0 0 6px; font-size:20px; }
+  .an-head p{ margin:0; color:var(--text-dim); font-size:13.5px; max-width:560px; line-height:1.5; }
+  .how{ background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 14px; font-size:12.5px; color:var(--text-dim); max-width:420px; }
+  .how summary{ cursor:pointer; color:var(--teal); font-weight:600; }
+  .how ul{ margin:10px 0 2px; padding-left:18px; line-height:1.6; }
+  .how b{ color:var(--text); }
+  .rank{ display:flex; align-items:center; gap:10px; margin-bottom:8px; flex-wrap:wrap; }
+  .rank-n{ font-family:'Bebas Neue', sans-serif; font-size:22px; color:var(--text-faint); line-height:1; }
+  .score{ font-size:12px; font-weight:700; color:#FFFFFF; background:var(--teal); padding:3px 8px; border-radius:5px; }
+  .pts{ display:flex; flex-wrap:wrap; gap:5px; }
+  .pts span{ font-size:10.5px; font-weight:600; color:var(--win); background:rgba(4,120,87,0.08); border:1px solid rgba(4,120,87,0.18); padding:2px 6px; border-radius:4px; }
   .back{ font-family:inherit; font-size:12.5px; color:var(--teal); background:none; border:none; padding:0; cursor:pointer; font-weight:600; margin-top:18px; }
   .card.current{ border-color:var(--teal); box-shadow:0 0 0 2px rgba(37,99,235,0.15); }
   .tag-current{ display:inline-block; font-size:10px; font-weight:700; letter-spacing:0.06em; color:#FFFFFF; background:var(--teal); padding:2px 6px; border-radius:4px; margin-left:8px; vertical-align:1px; }
@@ -133,16 +145,35 @@
     <a href="#analise" id="tabAnalise">Análise</a>
   </nav>
 
-  <div id="viewAnalise" class="placeholder" hidden>
-    <h2>Análise</h2>
-    <p>Em breve: um resumo do mercado de telemóveis e portáteis na zona de Odivelas (+20 km).</p>
-    <ul>
-      <li><b>Preço médio por modelo</b>Média, mais barato e número de anúncios de cada modelo.</li>
-      <li><b>Melhores negócios</b>Os anúncios mais abaixo da média.</li>
-      <li><b>Modelos mais anunciados</b>O que mais aparece à venda na zona.</li>
-      <li><b>Novo vs. usado</b>Quanto se poupa a comprar usado.</li>
-      <li><b>Distribuição de preços</b>Telemóveis e portáteis por faixa de preço.</li>
-    </ul>
+  <div id="viewAnalise" hidden>
+    <div class="an-head">
+      <div>
+        <h2>Melhores negócios</h2>
+        <p>Anúncios abaixo da média do seu modelo, com o estado indicado, ordenados por pontuação. Garantia e fatura dão pontos extra.</p>
+      </div>
+      <details class="how">
+        <summary>Como é calculada a pontuação?</summary>
+        <ul>
+          <li><b>Preço abaixo da média: até 45 pontos.</b> 40% ou mais abaixo dá os 45 pontos.</li>
+          <li><b>Estado: até 25 pontos.</b> Novo 25 · Recondicionado 18 · Usado "como novo" 15 · Usado 10.</li>
+          <li><b>Garantia: 18 pontos.</b></li>
+          <li><b>Fatura: 12 pontos.</b></li>
+          <li>Só entram anúncios com o estado indicado (sem peças nem avarias) e pelo menos 3% abaixo da média.</li>
+        </ul>
+      </details>
+    </div>
+    <div class="controls" style="border-bottom:none; padding-bottom:0">
+      <div class="seg" id="anSeg">
+        <button data-v="all" class="on">Tudo</button>
+        <button data-v="telemovel">Telemóveis</button>
+        <button data-v="portatil">Portáteis</button>
+      </div>
+      <button class="toggle" id="anGar">Só com garantia</button>
+      <button class="toggle" id="anFat">Só com fatura</button>
+      <div class="count"><b id="anCount">0</b>negócios</div>
+    </div>
+    <div class="list" id="anList"></div>
+    <div style="text-align:center; padding:0 0 40px"><button class="toggle" id="anMore">Mostrar mais</button></div>
   </div>
 
   <div id="viewAnuncios">
@@ -193,7 +224,7 @@
   </footer>
 </div>
 
-<script src="data.js?v=20261209-0230"></script>
+<script src="data.js?v=20261209-0225"></script>
 <script>
 const DATA = window.OLX_DATA || {items:[], updated:''};
 document.getElementById('updated').textContent = DATA.updated;
@@ -207,6 +238,30 @@ function yn(v){
   if (v === 'Sim') return '<span class="yes">Sim</span>';
   if (v === 'Não') return '<span class="no">Não</span>';
   return '<span class="unk">Não indicado</span>';
+}
+function cardHtml(i, o = {}){
+  return `
+    <div class="card card-row${o.current ? ' current' : ''}">
+      <div>
+        ${o.top || ''}<div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
+        <div class="device">${esc(i.device)}${o.current ? '<span class="tag-current">ESTE ANÚNCIO</span>' : ''}</div>
+        ${i.note ? `<div class="note" style="margin-top:5px">${esc(i.note)}</div>` : ''}
+        ${[i.location, i.date].filter(Boolean).length ? `<div class="meta">📍 ${[i.location, i.date].filter(Boolean).map(esc).join(' · ')}</div>` : ''}
+        ${i.cmp ? (o.grp ? `<div class="avg">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b></div>` : `<div class="avg"><a class="avg-link" href="#media=${encodeURIComponent(i.cmp.g)}&de=${encodeURIComponent(i.url)}">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b> · ver os ${i.cmp.n} anúncios →</a></div>`) : (i.price != null ? `<div class="avg">Poucos anúncios parecidos para calcular a média.</div>` : '')}
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="fact-label">ESTADO</div><div class="fact-value ${estadoClass(i.estado)}">${esc(i.estado)}</div></div>
+        <div class="fact"><div class="fact-label">NEGOCIÁVEL</div><div class="fact-value">${yn(i.negociavel)}</div></div>
+        <div class="fact"><div class="fact-label">RETOMA</div><div class="fact-value">${yn(i.retoma)}</div></div>
+        <div class="fact"><div class="fact-label">FATURA</div><div class="fact-value">${yn(i.fatura)}</div></div>
+        <div class="fact"><div class="fact-label">GARANTIA</div><div class="fact-value">${yn(i.garantia)}</div></div>
+      </div>
+      <div class="c-side">
+        ${i.price != null ? `<div class="price">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
+        ${o.side || ''}${vsHtml(i)}
+        <a href="${esc(i.url)}" target="_blank" rel="noopener">Ver no OLX →</a>
+      </div>
+    </div>`;
 }
 function vsHtml(i){
   if (!i.cmp) return '';
@@ -257,28 +312,7 @@ function render(){
   document.getElementById('total').textContent = total;
   document.getElementById('range').textContent = total ? `${start + 1}–${start + pageItems.length}` : '0';
 
-  document.getElementById('list').innerHTML = pageItems.length ? pageItems.map(i => `
-    <div class="card card-row${grp && i.url === state.from ? ' current' : ''}">
-      <div>
-        <div class="type">${i.type === 'telemovel' ? 'TELEMÓVEL' : 'PORTÁTIL'}</div>
-        <div class="device">${esc(i.device)}${grp && i.url === state.from ? '<span class="tag-current">ESTE ANÚNCIO</span>' : ''}</div>
-        ${i.note ? `<div class="note" style="margin-top:5px">${esc(i.note)}</div>` : ''}
-        ${[i.location, i.date].filter(Boolean).length ? `<div class="meta">📍 ${[i.location, i.date].filter(Boolean).map(esc).join(' · ')}</div>` : ''}
-        ${i.cmp ? (grp ? `<div class="avg">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b></div>` : `<div class="avg"><a class="avg-link" href="#media=${encodeURIComponent(i.cmp.g)}&de=${encodeURIComponent(i.url)}">Média de <b>${esc(i.cmp.label)}</b>: <b>${eur(i.cmp.avg)}</b> · ver os ${i.cmp.n} anúncios →</a></div>`) : (i.price != null ? `<div class="avg">Poucos anúncios parecidos para calcular a média.</div>` : '')}
-      </div>
-      <div class="facts">
-        <div class="fact"><div class="fact-label">ESTADO</div><div class="fact-value ${estadoClass(i.estado)}">${esc(i.estado)}</div></div>
-        <div class="fact"><div class="fact-label">NEGOCIÁVEL</div><div class="fact-value">${yn(i.negociavel)}</div></div>
-        <div class="fact"><div class="fact-label">RETOMA</div><div class="fact-value">${yn(i.retoma)}</div></div>
-        <div class="fact"><div class="fact-label">FATURA</div><div class="fact-value">${yn(i.fatura)}</div></div>
-        <div class="fact"><div class="fact-label">GARANTIA</div><div class="fact-value">${yn(i.garantia)}</div></div>
-      </div>
-      <div class="c-side">
-        ${i.price != null ? `<div class="price">${eur(i.price)}</div>` : `<div class="price trade">Troca</div>`}
-        ${vsHtml(i)}
-        <a href="${esc(i.url)}" target="_blank" rel="noopener">Ver no OLX →</a>
-      </div>
-    </div>`).join('') : '<div class="empty">Nenhum anúncio com estes filtros.</div>';
+  document.getElementById('list').innerHTML = pageItems.length ? pageItems.map(i => cardHtml(i, {grp, current: grp && i.url === state.from})).join('') : '<div class="empty">Nenhum anúncio com estes filtros.</div>';
 
   renderPager(pages);
 }
@@ -344,7 +378,50 @@ function openGroup(gid, from){
   render();
   window.scrollTo(0, 0);
 }
+const POOL = (() => {
+  const m = new Map();
+  for (const i of DATA.items) m.set(i.url, i);
+  for (const g of Object.values(GROUPS)) for (const i of g.members) if (!m.has(i.url)) m.set(i.url, i);
+  return [...m.values()];
+})();
+const EST_PTS = {Novo:25, Recondicionado:18};
+function dealScore(i){
+  if (!i.cmp || i.price == null || i.cmp.pct > -3) return null;
+  let est = EST_PTS[i.estado];
+  if (est == null && i.estado === 'Usado') est = /como novo/i.test(i.note || '') ? 15 : 10;
+  if (est == null) return null;
+  const disc = Math.round(Math.min(-i.cmp.pct, 40) / 40 * 45);
+  const gar = i.garantia === 'Sim' ? 18 : 0, fat = i.fatura === 'Sim' ? 12 : 0;
+  const parts = [[`${i.cmp.pct}% vs média`, disc], [i.estado === 'Usado' && est === 15 ? 'Usado como novo' : i.estado, est]];
+  if (gar) parts.push(['Garantia', gar]);
+  if (fat) parts.push(['Fatura', fat]);
+  return {total: disc + est + gar + fat, parts};
+}
+const DEALS = POOL.map(i => ({i, s: dealScore(i)})).filter(x => x.s)
+  .sort((a, b) => b.s.total - a.s.total || a.i.cmp.pct - b.i.cmp.pct);
+const an = {type:'all', gar:false, fat:false, shown:20};
+function renderAnalise(){
+  const list = DEALS.filter(({i}) => (an.type === 'all' || i.type === an.type) && (!an.gar || i.garantia === 'Sim') && (!an.fat || i.fatura === 'Sim'));
+  document.getElementById('anCount').textContent = list.length;
+  document.getElementById('anList').innerHTML = list.length ? list.slice(0, an.shown).map(({i, s}, k) => cardHtml(i, {
+    top: `<div class="rank"><span class="rank-n">#${k + 1}</span><span class="score">${s.total} pontos</span><span class="pts">${s.parts.map(([l, p]) => `<span>${esc(l)} +${p}</span>`).join('')}</span></div>`
+  })).join('') : '<div class="empty">Nenhum negócio com estes filtros.</div>';
+  const more = document.getElementById('anMore');
+  more.hidden = list.length <= an.shown;
+  more.textContent = `Mostrar mais (${Math.max(0, list.length - an.shown)} restantes)`;
+}
+document.getElementById('anSeg').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  an.type = b.dataset.v; an.shown = 20;
+  document.querySelectorAll('#anSeg button').forEach(x => x.classList.toggle('on', x === b));
+  renderAnalise();
+});
+document.getElementById('anGar').addEventListener('click', e => { an.gar = !an.gar; an.shown = 20; e.target.classList.toggle('on', an.gar); renderAnalise(); });
+document.getElementById('anFat').addEventListener('click', e => { an.fat = !an.fat; an.shown = 20; e.target.classList.toggle('on', an.fat); renderAnalise(); });
+document.getElementById('anMore').addEventListener('click', () => { an.shown += 20; renderAnalise(); });
+
 function setView(v){
+  if (v === 'analise') renderAnalise();
   document.getElementById('viewAnuncios').hidden = v !== 'anuncios';
   document.getElementById('viewAnalise').hidden = v !== 'analise';
   document.getElementById('tabAnuncios').classList.toggle('on', v === 'anuncios');
